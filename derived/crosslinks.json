@@ -1,0 +1,3313 @@
+{
+ "1": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-4",
+   "source": "turkicacademy",
+   "title": "Şiveet Ulaan Damgalı Taşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Shiveet Ulaan tamga stone; same site (Bayan-Agt sum, Bulgan)"
+  }
+ ],
+ "2": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-1",
+   "source": "turkicacademy",
+   "title": "Tatbar Kağan Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Tatpar/Tatbar kagan = Bugut inscription (bitig names list 'The Bugut inscription')"
+  }
+ ],
+ "3": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-2",
+   "source": "turkicacademy",
+   "title": "Hüis Tolgoy I (Niri Kağan) Bitigtaşı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'huis tolgoy' ~ 'huis tolgoy'"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-3",
+   "source": "turkicacademy",
+   "title": "Hüis Tolgoy II (Niri Kağan) Bitigtaşı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'huis tolgoy' ~ 'huis tolgoy'"
+  }
+ ],
+ "4": [
+  {
+   "work_id": "runiform:Uyuk_Tarlak",
+   "source": "runiform",
+   "title": "Uyuk Tarlak",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [1]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-487",
+   "source": "turkicacademy",
+   "title": "Uyuk Tarlak Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [1]"
+  }
+ ],
+ "5": [
+  {
+   "work_id": "runiform:Uyuk_Arzhan",
+   "source": "runiform",
+   "title": "Uyuk Arzhan",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [2]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-488",
+   "source": "turkicacademy",
+   "title": "Uyuk Arjan Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [2]"
+  }
+ ],
+ "6": [
+  {
+   "work_id": "runiform:Uyuk_Turan",
+   "source": "runiform",
+   "title": "Uyuk Turan",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [3]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-489",
+   "source": "turkicacademy",
+   "title": "Uyuk Turan Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [3]"
+  }
+ ],
+ "7": [
+  {
+   "work_id": "runiform:Baryk_I",
+   "source": "runiform",
+   "title": "Baryk I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [5]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-491",
+   "source": "turkicacademy",
+   "title": "Barık I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [5]"
+  }
+ ],
+ "8": [
+  {
+   "work_id": "runiform:Baryk_II",
+   "source": "runiform",
+   "title": "Baryk II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [6]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-492",
+   "source": "turkicacademy",
+   "title": "Barık II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [6]"
+  }
+ ],
+ "9": [
+  {
+   "work_id": "runiform:Baryk_III",
+   "source": "runiform",
+   "title": "Baryk III",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [7]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-493",
+   "source": "turkicacademy",
+   "title": "Barık III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [7]"
+  }
+ ],
+ "10": [
+  {
+   "work_id": "runiform:Elegest_I",
+   "source": "runiform",
+   "title": "Elegest I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [10]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-496",
+   "source": "turkicacademy",
+   "title": "Elegeşt I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [10]"
+  }
+ ],
+ "11": [
+  {
+   "work_id": "runiform:Begre",
+   "source": "runiform",
+   "title": "Begre",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [11]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-497",
+   "source": "turkicacademy",
+   "title": "Begre Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [11]"
+  }
+ ],
+ "12": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-236",
+   "source": "turkicacademy",
+   "title": "Talas I",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [1]"
+  }
+ ],
+ "13": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-237",
+   "source": "turkicacademy",
+   "title": "Talas II Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [2]"
+  }
+ ],
+ "14": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-6",
+   "source": "turkicacademy",
+   "title": "El Etmiş Yabğu Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "El Etmiš Yabgu = Ongin monument (bitig names); TB-7 is the inscription on its balbal"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-7",
+   "source": "turkicacademy",
+   "title": "El Etmiş Yabğu Anıtının Balbalındaki Yazıt",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "El Etmiš Yabgu = Ongin monument (bitig names); TB-7 is the inscription on its balbal"
+  }
+ ],
+ "15": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-8",
+   "source": "turkicacademy",
+   "title": "Kültegin Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig Texts include the stone-turtle inscription (TB-9); Kültegin's main stele TB-8 (bitig 'The Kultegin Inscription'; lines match, e.g. bitig:oid15 vs TB-8 line readings)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-9",
+   "source": "turkicacademy",
+   "title": "Kültegin Bitigtaşının Taş Kaplumbağasındaki Yazıt",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig Texts include the stone-turtle inscription (TB-9); Kültegin's main stele TB-8 (bitig 'The Kultegin Inscription'; lines match, e.g. bitig:oid15 vs TB-8 line readings)"
+  }
+ ],
+ "16": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-10",
+   "source": "turkicacademy",
+   "title": "Bilge Kağan Bitigtaşı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bilge kagan' ~ 'bilge kagan'"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-11",
+   "source": "turkicacademy",
+   "title": "Bilge Kağan Anıt-Külliyesi Balbaldaki Yazıt",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "inscription on a balbal of the Bilge Kagan complex"
+  }
+ ],
+ "17": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-12",
+   "source": "turkicacademy",
+   "title": "Tonıkuk Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Tonyukuk = Tonıkuk Bitigtaşı (bitig:oid17:36 = TB-12 line 36 'on tümen sü tirilti')"
+  }
+ ],
+ "18": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-13",
+   "source": "turkicacademy",
+   "title": "Küli Çur Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Kuli Chor stele = Küli Çur Bitigtaşı"
+  }
+ ],
+ "19": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-38",
+   "source": "turkicacademy",
+   "title": "Altan Tamğan Tarkan Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Altyn Tamgan Tarhan = Altan Tamğan Tarkan Bitigtaşı"
+  }
+ ],
+ "20": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-37",
+   "source": "turkicacademy",
+   "title": "Çoyr",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Choir = Çoyr"
+  }
+ ],
+ "21": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-61",
+   "source": "turkicacademy",
+   "title": "Kül Tarkan Yazıtı",
+   "method": "name",
+   "score": 0.93,
+   "evidence": "name 'arhanana' ~ 'arhanan'"
+  }
+ ],
+ "22": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-39",
+   "source": "turkicacademy",
+   "title": "İh Hanuy Nuur Yazıtı",
+   "method": "name",
+   "score": 0.96,
+   "evidence": "name 'ikh hanuy nuur' ~ 'ih hanuy nuur'"
+  }
+ ],
+ "23": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-18",
+   "source": "turkicacademy",
+   "title": "El Etmiş Bilge Kağan I Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Moyun Čor = Selenge / Mogoyn Shine Us stone (both sides list these names)"
+  }
+ ],
+ "24": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-19",
+   "source": "turkicacademy",
+   "title": "El Etmiş Bilge Kağan II Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Tariat / Terkh inscriptions (catalogue treats them as two entries)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-20",
+   "source": "turkicacademy",
+   "title": "El Etmiş Bilge Kağan Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Tariat / Terkh inscriptions (catalogue treats them as two entries)"
+  }
+ ],
+ "25": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-21",
+   "source": "turkicacademy",
+   "title": "Tes Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Tes stele"
+  }
+ ],
+ "26": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-22",
+   "source": "turkicacademy",
+   "title": "Karabalgas I Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Ordu-balyq I = Karabalgas I"
+  }
+ ],
+ "27": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-23",
+   "source": "turkicacademy",
+   "title": "Karabalgas II Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Ordu-Balyq II = Karabalgas II (Ordu-Balyq I = Karabalgas I is oid 26 -> TB-22)"
+  }
+ ],
+ "28": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-56",
+   "source": "turkicacademy",
+   "title": "Tevş Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'tevsh' ~ 'tevsh'"
+  }
+ ],
+ "29": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-43",
+   "source": "turkicacademy",
+   "title": "Kutlug Mühürü Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bronze seal in the Dundgovi aimag museum (both sources)"
+  }
+ ],
+ "30": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-55",
+   "source": "turkicacademy",
+   "title": "Madeni Paradaki yazıt",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "coin found in Dornod aimag (both sources)"
+  }
+ ],
+ "31": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-59",
+   "source": "turkicacademy",
+   "title": "Tayhir Yazıtları",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Hoyt Tamir / Taihar rock (both name lists)"
+  }
+ ],
+ "32": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-31",
+   "source": "turkicacademy",
+   "title": "Doloodoy Bitigtaşı",
+   "method": "name",
+   "score": 0.94,
+   "evidence": "name 'doloodoyn' ~ 'doloodoy'"
+  }
+ ],
+ "33": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-24",
+   "source": "turkicacademy",
+   "title": "Süüj Bitigtaşı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Sudzi = Süüj (Suji)"
+  }
+ ],
+ "34": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-26",
+   "source": "turkicacademy",
+   "title": "Sevrey Bitigtaşı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'sevrey' ~ 'sevrey'"
+  }
+ ],
+ "35": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-62",
+   "source": "turkicacademy",
+   "title": "Darvi Yazıtları",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'darvi' ~ 'darvi'"
+  }
+ ],
+ "36": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-499",
+   "source": "turkicacademy",
+   "title": "Çaa Hol I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [13]"
+  }
+ ],
+ "37": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-510",
+   "source": "turkicacademy",
+   "title": "Oznaçennoye I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [25]"
+  }
+ ],
+ "38": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-512",
+   "source": "turkicacademy",
+   "title": "Oya Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [27]"
+  }
+ ],
+ "39": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-513",
+   "source": "turkicacademy",
+   "title": "Altın Köl I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [28]"
+  }
+ ],
+ "40": [
+  {
+   "work_id": "runiform:Uibat_I",
+   "source": "runiform",
+   "title": "Uibat I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [30]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-515",
+   "source": "turkicacademy",
+   "title": "Uybat I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [30]"
+  }
+ ],
+ "41": [
+  {
+   "work_id": "runiform:Uibat_III",
+   "source": "runiform",
+   "title": "Uibat III",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [32]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-517",
+   "source": "turkicacademy",
+   "title": "Uybat III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [32]"
+  }
+ ],
+ "42": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-519",
+   "source": "turkicacademy",
+   "title": "Tuba III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [37]"
+  }
+ ],
+ "43": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-521",
+   "source": "turkicacademy",
+   "title": "Hemçik Çırgakı Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [41]"
+  }
+ ],
+ "44": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-522",
+   "source": "turkicacademy",
+   "title": "Bay Bulun I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [42]"
+  }
+ ],
+ "45": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-523",
+   "source": "turkicacademy",
+   "title": "Kızıl Çıra I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [43]"
+  }
+ ],
+ "46": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-524",
+   "source": "turkicacademy",
+   "title": "Kızıl Çıra II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [44]"
+  }
+ ],
+ "47": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-525",
+   "source": "turkicacademy",
+   "title": "Köjeliig Hovu Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [45]"
+  }
+ ],
+ "48": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-526",
+   "source": "turkicacademy",
+   "title": "Telee Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [46]"
+  }
+ ],
+ "49": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-527",
+   "source": "turkicacademy",
+   "title": "Abakan Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [48]"
+  }
+ ],
+ "50": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-528",
+   "source": "turkicacademy",
+   "title": "Bay Bulun II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [49]"
+  }
+ ],
+ "51": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-530",
+   "source": "turkicacademy",
+   "title": "Tuba D Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [51]"
+  }
+ ],
+ "52": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-532",
+   "source": "turkicacademy",
+   "title": "Elegeşt III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [53]"
+  }
+ ],
+ "53": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-536",
+   "source": "turkicacademy",
+   "title": "Saygın Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [57]"
+  }
+ ],
+ "54": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-538",
+   "source": "turkicacademy",
+   "title": "Herbis Baarı Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [59]"
+  }
+ ],
+ "55": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-540",
+   "source": "turkicacademy",
+   "title": "Şançi I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [61]"
+  }
+ ],
+ "56": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-541",
+   "source": "turkicacademy",
+   "title": "Kanmııldıg Hovu Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [62]"
+  }
+ ],
+ "57": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-585",
+   "source": "turkicacademy",
+   "title": "Şançi II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [152]"
+  }
+ ],
+ "58": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-544",
+   "source": "turkicacademy",
+   "title": "Kara Bulun I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [65]"
+  }
+ ],
+ "59": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-545",
+   "source": "turkicacademy",
+   "title": "Kara Bulun II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [66]"
+  }
+ ],
+ "60": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-547",
+   "source": "turkicacademy",
+   "title": "El Bajı A Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [68]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-548",
+   "source": "turkicacademy",
+   "title": "El Bajı B Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [68]"
+  }
+ ],
+ "61": [
+  {
+   "work_id": "runiform:Uibat_VI",
+   "source": "runiform",
+   "title": "Uibat VI",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [98]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-563",
+   "source": "turkicacademy",
+   "title": "Uybat VI Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [98]"
+  }
+ ],
+ "62": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-566",
+   "source": "turkicacademy",
+   "title": "Oznaçennoye II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [104]"
+  }
+ ],
+ "63": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-600",
+   "source": "turkicacademy",
+   "title": "Ayna II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [77]"
+  }
+ ],
+ "64": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-601",
+   "source": "turkicacademy",
+   "title": "Sikke I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [78]"
+  }
+ ],
+ "65": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-602",
+   "source": "turkicacademy",
+   "title": "Sikke II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [79]"
+  }
+ ],
+ "66": [],
+ "67": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-238",
+   "source": "turkicacademy",
+   "title": "Talas III Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [3]"
+  }
+ ],
+ "68": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-239",
+   "source": "turkicacademy",
+   "title": "Talas IV Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [4]"
+  }
+ ],
+ "69": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-240",
+   "source": "turkicacademy",
+   "title": "Talas V Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [5]"
+  }
+ ],
+ "70": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-256",
+   "source": "turkicacademy",
+   "title": "Talas VI Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [6]"
+  }
+ ],
+ "71": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-251",
+   "source": "turkicacademy",
+   "title": "Talas VII Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [7]"
+  }
+ ],
+ "72": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-241",
+   "source": "turkicacademy",
+   "title": "Talas VIII Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [8]"
+  }
+ ],
+ "73": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-242",
+   "source": "turkicacademy",
+   "title": "Talas IX Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [9]"
+  }
+ ],
+ "74": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-243",
+   "source": "turkicacademy",
+   "title": "Talas X Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [10]"
+  }
+ ],
+ "75": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-244",
+   "source": "turkicacademy",
+   "title": "Talas XI Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [11]"
+  }
+ ],
+ "76": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-245",
+   "source": "turkicacademy",
+   "title": "Talas XII Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [12]"
+  }
+ ],
+ "77": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-252",
+   "source": "turkicacademy",
+   "title": "Talas XIII Yazıtı",
+   "method": "code",
+   "score": 0.95,
+   "evidence": "Talas [13]"
+  }
+ ],
+ "78": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-257",
+   "source": "turkicacademy",
+   "title": "Talas XV Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Kuru-Bakaiyr I and II"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-258",
+   "source": "turkicacademy",
+   "title": "Talas XVI Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Kuru-Bakaiyr I and II"
+  }
+ ],
+ "79": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-259",
+   "source": "turkicacademy",
+   "title": "Koçkor I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-260",
+   "source": "turkicacademy",
+   "title": "Koçkor II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-261",
+   "source": "turkicacademy",
+   "title": "Koçkor III Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-262",
+   "source": "turkicacademy",
+   "title": "Koçkor IV Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-263",
+   "source": "turkicacademy",
+   "title": "Koçkor V Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-264",
+   "source": "turkicacademy",
+   "title": "Koçkor VI Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-265",
+   "source": "turkicacademy",
+   "title": "Koçkor VII Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-266",
+   "source": "turkicacademy",
+   "title": "Koçkor VIII Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-267",
+   "source": "turkicacademy",
+   "title": "Koçkor IX Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-268",
+   "source": "turkicacademy",
+   "title": "Koçkor X Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-269",
+   "source": "turkicacademy",
+   "title": "Koçkor XI Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+  }
+ ],
+ "80": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-170",
+   "source": "turkicacademy",
+   "title": "Irk Bitig Fal Kitabı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Irk Bitig, British Library Or.8212(161)"
+  },
+  {
+   "work_id": "vatec:Irk Bitig",
+   "source": "vatec",
+   "title": "Irk Bitig",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Irk Bitig, British Library Or.8212(161)"
+  }
+ ],
+ "81": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-189",
+   "source": "turkicacademy",
+   "title": "Toyok El Yazması II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz167']"
+  }
+ ],
+ "82": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-25",
+   "source": "turkicacademy",
+   "title": "Bömbögör Bitigtaşı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bombogor' ~ 'bombogor'"
+  }
+ ],
+ "83": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-115",
+   "source": "turkicacademy",
+   "title": "Züriin Oboo Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Zuryin ovoo = Züriin Oboo"
+  }
+ ],
+ "84": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-68",
+   "source": "turkicacademy",
+   "title": "Züün Oroyn Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Zuun oroyn ovoljoo (Aq shoqy) = Züün Oroyn"
+  }
+ ],
+ "85": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-190",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XIV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz169']"
+  }
+ ],
+ "86": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-191",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz171', 'tm340']"
+  }
+ ],
+ "87": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-535",
+   "source": "turkicacademy",
+   "title": "Malinovka Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [56]"
+  }
+ ],
+ "88": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-612",
+   "source": "turkicacademy",
+   "title": "Kemik Ağızlık Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [102]"
+  }
+ ],
+ "89": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-613",
+   "source": "turkicacademy",
+   "title": "Kemer Toka II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [103]"
+  }
+ ],
+ "90": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-570",
+   "source": "turkicacademy",
+   "title": "Uyuk Oorzak Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [108]"
+  }
+ ],
+ "91": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-571",
+   "source": "turkicacademy",
+   "title": "Uyuk Oorzak II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [109]"
+  }
+ ],
+ "92": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-572",
+   "source": "turkicacademy",
+   "title": "Uyuk Oorzak III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [110]"
+  }
+ ],
+ "93": [
+  {
+   "work_id": "runiform:Ottuk_Dash_I",
+   "source": "runiform",
+   "title": "Ottuk Dash I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [4]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-490",
+   "source": "turkicacademy",
+   "title": "Ottuk Daş I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [4]"
+  }
+ ],
+ "94": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-543",
+   "source": "turkicacademy",
+   "title": "Ottuk Daş II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [64]"
+  }
+ ],
+ "95": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-533",
+   "source": "turkicacademy",
+   "title": "Ottuk Daş III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [54]"
+  }
+ ],
+ "96": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-60",
+   "source": "turkicacademy",
+   "title": "Gurvaljin Uul Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Gurvaljin uul"
+  }
+ ],
+ "97": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-32",
+   "source": "turkicacademy",
+   "title": "Ereen Harganatiin Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Ereen Kharganat"
+  }
+ ],
+ "98": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-65",
+   "source": "turkicacademy",
+   "title": "Baga Oygır I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Baga Oygor rock: catalogue splits it into I and II"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-66",
+   "source": "turkicacademy",
+   "title": "Baga Oygır II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Baga Oygor rock: catalogue splits it into I and II"
+  }
+ ],
+ "99": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-113",
+   "source": "turkicacademy",
+   "title": "İh Biçigt Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'ih bichigt' ~ 'ih bichigt'"
+  }
+ ],
+ "100": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-105",
+   "source": "turkicacademy",
+   "title": "Del Uul I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig describes four inscriptions on the Del Uul rock; catalogue lists Del Uul I-V"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-106",
+   "source": "turkicacademy",
+   "title": "Del Uul II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig describes four inscriptions on the Del Uul rock; catalogue lists Del Uul I-V"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-107",
+   "source": "turkicacademy",
+   "title": "Del Uul III Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig describes four inscriptions on the Del Uul rock; catalogue lists Del Uul I-V"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-108",
+   "source": "turkicacademy",
+   "title": "Del Uul IV Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig describes four inscriptions on the Del Uul rock; catalogue lists Del Uul I-V"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-109",
+   "source": "turkicacademy",
+   "title": "Del Uul V Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig describes four inscriptions on the Del Uul rock; catalogue lists Del Uul I-V"
+  }
+ ],
+ "101": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-101",
+   "source": "turkicacademy",
+   "title": "Şaahar Tolgoy I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Shaahar Tolgoy: catalogue splits it into I-III"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-102",
+   "source": "turkicacademy",
+   "title": "Şaahar Tolgoy II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Shaahar Tolgoy: catalogue splits it into I-III"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-103",
+   "source": "turkicacademy",
+   "title": "Şaahar Tolgoy III Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Shaahar Tolgoy: catalogue splits it into I-III"
+  }
+ ],
+ "102": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-79",
+   "source": "turkicacademy",
+   "title": "Dalt Yazıtı",
+   "method": "name",
+   "score": 0.88,
+   "evidence": "name 'gurvan mandal dund mandal' ~ 'gurvan mandal adag mandal'"
+  }
+ ],
+ "103": [
+  {
+   "work_id": "runiform:Aldy_Bel_I",
+   "source": "runiform",
+   "title": "Aldy Bel I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [12]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-498",
+   "source": "turkicacademy",
+   "title": "Aldıı Bel I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [12]"
+  }
+ ],
+ "104": [
+  {
+   "work_id": "runiform:Baryk_IV",
+   "source": "runiform",
+   "title": "Baryk IV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [8]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-494",
+   "source": "turkicacademy",
+   "title": "Barık IV Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [8]"
+  }
+ ],
+ "105": [
+  {
+   "work_id": "runiform:Kara_Sug",
+   "source": "runiform",
+   "title": "Kara Sug",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [9]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-495",
+   "source": "turkicacademy",
+   "title": "Kara Sug Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [9]"
+  }
+ ],
+ "106": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-500",
+   "source": "turkicacademy",
+   "title": "Çaa Hol II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [14]"
+  }
+ ],
+ "107": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-501",
+   "source": "turkicacademy",
+   "title": "Çaa Hol III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [15]"
+  }
+ ],
+ "108": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-502",
+   "source": "turkicacademy",
+   "title": "Çaa Hol IV Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [16]"
+  }
+ ],
+ "109": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-503",
+   "source": "turkicacademy",
+   "title": "Çaa Hol V Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [17]"
+  }
+ ],
+ "110": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-504",
+   "source": "turkicacademy",
+   "title": "Çaa Hol VI Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [18]"
+  }
+ ],
+ "111": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-505",
+   "source": "turkicacademy",
+   "title": "Çaa Hol VII Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [19]"
+  }
+ ],
+ "112": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-511",
+   "source": "turkicacademy",
+   "title": "Oçurı I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [26]"
+  }
+ ],
+ "113": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-537",
+   "source": "turkicacademy",
+   "title": "Kezek Hure Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [58]"
+  }
+ ],
+ "114": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-507",
+   "source": "turkicacademy",
+   "title": "Çaa Hol IX Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [21]"
+  }
+ ],
+ "115": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-508",
+   "source": "turkicacademy",
+   "title": "Çaa Hol X Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [22]"
+  }
+ ],
+ "116": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-514",
+   "source": "turkicacademy",
+   "title": "Altın Köl II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [29]"
+  }
+ ],
+ "117": [
+  {
+   "work_id": "runiform:Uibat_II",
+   "source": "runiform",
+   "title": "Uibat II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [31]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-516",
+   "source": "turkicacademy",
+   "title": "Uybat II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [31]"
+  }
+ ],
+ "118": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-520",
+   "source": "turkicacademy",
+   "title": "Taşeba Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [40]"
+  }
+ ],
+ "119": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-550",
+   "source": "turkicacademy",
+   "title": "Elegeşt IV Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [70]"
+  }
+ ],
+ "120": [
+  {
+   "work_id": "runiform:Elegest_II",
+   "source": "runiform",
+   "title": "Elegest II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [52]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-531",
+   "source": "turkicacademy",
+   "title": "Elegeşt II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [52]"
+  }
+ ],
+ "121": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-509",
+   "source": "turkicacademy",
+   "title": "Çaa Hol XI Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [23]"
+  }
+ ],
+ "122": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-506",
+   "source": "turkicacademy",
+   "title": "Çaa Hol VIII Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [20]"
+  }
+ ],
+ "123": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-193",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XVII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz173']"
+  }
+ ],
+ "124": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-194",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XVIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz174']"
+  }
+ ],
+ "125": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-195",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XIX",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz175', 'tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-198",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-203",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-204",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  }
+ ],
+ "126": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-202",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVI",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz400']"
+  }
+ ],
+ "127": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-177",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm342']"
+  }
+ ],
+ "128": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-196",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XX",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz377']"
+  }
+ ],
+ "129": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-197",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXI",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz383']"
+  }
+ ],
+ "130": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-195",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XIX",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-198",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz385', 'tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-203",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-204",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  }
+ ],
+ "131": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-199",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz386', 'tm333']"
+  }
+ ],
+ "132": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-200",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXIV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz387']"
+  }
+ ],
+ "133": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-201",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz388', 'tm326']"
+  }
+ ],
+ "134": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-195",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XIX",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-198",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-203",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm337']"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-204",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXVIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['mainz403', 'tm335', 'tm337']"
+  }
+ ],
+ "135": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-178",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması III",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u171']"
+  }
+ ],
+ "136": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-179",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması IV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u172']"
+  }
+ ],
+ "137": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-180",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması V",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u173']"
+  }
+ ],
+ "138": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-181",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması VI",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm336', 'u174']"
+  }
+ ],
+ "139": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-182",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması VII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm339', 'u175']"
+  }
+ ],
+ "140": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-183",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması VIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u176']"
+  }
+ ],
+ "141": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-186",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XI",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u179']"
+  }
+ ],
+ "142": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-187",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u180']"
+  }
+ ],
+ "143": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-188",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XIII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u181']"
+  }
+ ],
+ "144": [],
+ "145": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-212",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXXV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm332']"
+  }
+ ],
+ "146": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-184",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması IX",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u177']"
+  }
+ ],
+ "147": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-185",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması X",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['u178']"
+  }
+ ],
+ "149": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-206",
+   "source": "turkicacademy",
+   "title": "Turfan El Yazması XXIX",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['tm327']"
+  }
+ ],
+ "151": [],
+ "153": [],
+ "157": [],
+ "158": [],
+ "159": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-173",
+   "source": "turkicacademy",
+   "title": "Dunhuan El Yazması II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['or8212/78', 'or8212/79']"
+  }
+ ],
+ "160": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-171",
+   "source": "turkicacademy",
+   "title": "Miran El Yazması",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['or8212/76']"
+  }
+ ],
+ "161": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-172",
+   "source": "turkicacademy",
+   "title": "Dunhuan El Yazması I",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['or8212/77']"
+  }
+ ],
+ "162": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-217",
+   "source": "turkicacademy",
+   "title": "Urjar Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bronze mirror from Urjar district (both sources)"
+  }
+ ],
+ "163": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-218",
+   "source": "turkicacademy",
+   "title": "Ertiş Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bronze mirror from the Irtysh valley (both sources)"
+  }
+ ],
+ "164": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-216",
+   "source": "turkicacademy",
+   "title": "İlek Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bronze mirror from Aktobe region (catalogue: İlek valley, Aktöbe)"
+  }
+ ],
+ "165": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-57",
+   "source": "turkicacademy",
+   "title": "Övörhangay Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Övörkhangai museum inscription"
+  }
+ ],
+ "166": [],
+ "173": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-174",
+   "source": "turkicacademy",
+   "title": "Dunhuan El Yazması III",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['or8212/104']"
+  }
+ ],
+ "175": [],
+ "176": [],
+ "177": [],
+ "178": [],
+ "179": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-393",
+   "source": "turkicacademy",
+   "title": "Köpçegen (A 49) Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Köpchegen (A 49)"
+  }
+ ],
+ "182": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-404",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom II/1 Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom ii 1' ~ 'bichiktu boom ii 1'"
+  }
+ ],
+ "183": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-409",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş I Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak i' ~ 'kalbak i'"
+  }
+ ],
+ "184": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-435",
+   "source": "turkicacademy",
+   "title": "Karban Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'karban' ~ 'karban'"
+  }
+ ],
+ "185": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-406",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom III Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom iii' ~ 'bichiktu boom iii'"
+  }
+ ],
+ "186": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-439",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom IV Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom iv' ~ 'bichiktu boom iv'"
+  }
+ ],
+ "187": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-407",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom VI Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig Bichiktu-Boom V's description is nearly word for word Frankfurt A-17 'Bičiktu-Boom VI' (Seydakmatov's 1964 photo) = TB-407; TB-440 is a different line found 1994 (Opus research 2026-11-29)"
+  }
+ ],
+ "188": [],
+ "189": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-454",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom VII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom vii' ~ 'bichiktu boom vii'"
+  }
+ ],
+ "190": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-461",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom VIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom viii' ~ 'bichiktu boom viii'"
+  }
+ ],
+ "191": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-464",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom IX Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom ix' ~ 'bichiktu boom ix'"
+  }
+ ],
+ "192": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-462",
+   "source": "turkicacademy",
+   "title": "Biçiktu Boom X Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bichiktu boom x' ~ 'bichiktu boom x'"
+  }
+ ],
+ "193": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-457",
+   "source": "turkicacademy",
+   "title": "Üstügi Sarı Kobı Yazıtı",
+   "method": "name",
+   "score": 0.97,
+   "evidence": "name 'ustyugi sary koby' ~ 'ustugi sary koby'"
+  }
+ ],
+ "194": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-449",
+   "source": "turkicacademy",
+   "title": "Manırlu Kobı I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Manyrloo-Qoby I and II"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-450",
+   "source": "turkicacademy",
+   "title": "Manırlu Kobı II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Manyrloo-Qoby I and II"
+  }
+ ],
+ "195": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-453",
+   "source": "turkicacademy",
+   "title": "Çirik Taş Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'chirik' ~ 'chirik'"
+  }
+ ],
+ "196": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-451",
+   "source": "turkicacademy",
+   "title": "Sogodek Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'sogodek' ~ 'sogodek'"
+  }
+ ],
+ "197": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-452",
+   "source": "turkicacademy",
+   "title": "Tekpenek Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'tekpenek' ~ 'tekpenek'"
+  }
+ ],
+ "198": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-389",
+   "source": "turkicacademy",
+   "title": "Tuekta I (A 3) Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Tuekta I (A 3)"
+  }
+ ],
+ "199": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-436",
+   "source": "turkicacademy",
+   "title": "Tuekta II Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'tuekta ii' ~ 'tuekta ii'"
+  }
+ ],
+ "200": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-437",
+   "source": "turkicacademy",
+   "title": "Tuekta III Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'tuekta iii' ~ 'tuekta iii'"
+  }
+ ],
+ "201": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-436",
+   "source": "turkicacademy",
+   "title": "Tuekta II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bitig numbers the two halves of the Tuekta jug as I and II, so its IV is Miklashevich's 1989 horizontal rock line = TB-436 (A 51); TB-470 is a fragment found 2006 (Opus research 2026-11-29)"
+  }
+ ],
+ "202": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-465",
+   "source": "turkicacademy",
+   "title": "Büyük Yaloman Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Big Jaloman = Büyük Yaloman"
+  }
+ ],
+ "203": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-467",
+   "source": "turkicacademy",
+   "title": "İnegen I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "'The Lower Inegen' = İnegen I: Matochkin 2005, 18.5 cm line, signs 2-5.5 cm (Opus research 2026-11-29)"
+  }
+ ],
+ "204": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-408",
+   "source": "turkicacademy",
+   "title": "Adır Kaya Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Adir Kan / Adir-Kaya"
+  }
+ ],
+ "205": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-459",
+   "source": "turkicacademy",
+   "title": "Sakıyla Kobı I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "White Bum I = Sakyila-Koby I (bitig names)"
+  }
+ ],
+ "206": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-460",
+   "source": "turkicacademy",
+   "title": "Sakıyla Kobı II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "White Bum II = Sakyila-Koby II (bitig names)"
+  }
+ ],
+ "207": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-455",
+   "source": "turkicacademy",
+   "title": "Kara Boom (Semisart) Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Black Bum = Kara Boom (Semisart)"
+  }
+ ],
+ "208": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-396",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon I Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon i' ~ 'mondur sokkon i'"
+  }
+ ],
+ "209": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-400",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon II Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon ii' ~ 'mondur sokkon ii'"
+  }
+ ],
+ "210": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-401",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon III Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon iii' ~ 'mondur sokkon iii'"
+  }
+ ],
+ "211": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-402",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon IV Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon iv' ~ 'mondur sokkon iv'"
+  }
+ ],
+ "212": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-422",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon V Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon v' ~ 'mondur sokkon v'"
+  }
+ ],
+ "213": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-458",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon VI Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon vi' ~ 'mondur sokkon vi'"
+  }
+ ],
+ "214": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-456",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon VII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon vii' ~ 'mondur sokkon vii'"
+  }
+ ],
+ "215": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-386",
+   "source": "turkicacademy",
+   "title": "Möndür Sokkon VIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'mondur sokkon viii' ~ 'mondur sokkon viii'"
+  }
+ ],
+ "216": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-466",
+   "source": "turkicacademy",
+   "title": "Yabogan Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'yabogan' ~ 'yabogan'"
+  }
+ ],
+ "217": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-388",
+   "source": "turkicacademy",
+   "title": "Katanda Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'katanda' ~ 'katanda'"
+  }
+ ],
+ "218": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-390",
+   "source": "turkicacademy",
+   "title": "Kuray I (A 4) Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Kurai I (A 4)"
+  }
+ ],
+ "219": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-391",
+   "source": "turkicacademy",
+   "title": "Kuray II (A 5) Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Kurai II (A 5)"
+  }
+ ],
+ "220": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-381",
+   "source": "turkicacademy",
+   "title": "Bar Burgazı I Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bar burgazy i' ~ 'bar burgazy i'"
+  }
+ ],
+ "221": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-383",
+   "source": "turkicacademy",
+   "title": "Bar Burgazı II Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'bar burgazy ii' ~ 'bar burgazy ii'"
+  }
+ ],
+ "222": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-392",
+   "source": "turkicacademy",
+   "title": "Bar Burgazı III (A 22) Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Bar-Burgazy III (A 22)"
+  }
+ ],
+ "223": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-382",
+   "source": "turkicacademy",
+   "title": "Taldu Ayrı Yazıtı",
+   "method": "name",
+   "score": 0.95,
+   "evidence": "name 'talduayry' ~ 'taldu ayry'"
+  }
+ ],
+ "224": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-420",
+   "source": "turkicacademy",
+   "title": "Calgız Töbö I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Jalgyz-Tebe I = Calgız Töbö I"
+  }
+ ],
+ "225": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-421",
+   "source": "turkicacademy",
+   "title": "Calgız Töbö II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Jalgyz-Tebe II = Calgız Töbö II"
+  }
+ ],
+ "226": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-463",
+   "source": "turkicacademy",
+   "title": "Kurgak I Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kurgak i' ~ 'kurgak i'"
+  }
+ ],
+ "227": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-469",
+   "source": "turkicacademy",
+   "title": "Kurgak II Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kurgak ii' ~ 'kurgak ii'"
+  }
+ ],
+ "228": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-384",
+   "source": "turkicacademy",
+   "title": "Kızıl Kabak I Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kyzyl kabak i' ~ 'kyzyl kabak i'"
+  }
+ ],
+ "229": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-385",
+   "source": "turkicacademy",
+   "title": "Kızıl Kabak II Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kyzyl kabak ii' ~ 'kyzyl kabak ii'"
+  }
+ ],
+ "230": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-438",
+   "source": "turkicacademy",
+   "title": "Teke Turu Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'teke turu' ~ 'teke turu'"
+  }
+ ],
+ "231": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-441",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XIV Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xiv' ~ 'kalbak xiv'"
+  }
+ ],
+ "232": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-442",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XVI Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xvi' ~ 'kalbak xvi'"
+  }
+ ],
+ "233": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-410",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş III Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak iii' ~ 'kalbak iii'"
+  }
+ ],
+ "234": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-411",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş IV/VI Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak iv vi' ~ 'kalbak iv vi'"
+  }
+ ],
+ "235": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-412",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş V Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak v' ~ 'kalbak v'"
+  }
+ ],
+ "236": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-413",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş VII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak vii' ~ 'kalbak vii'"
+  }
+ ],
+ "237": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-414",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş VIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak viii' ~ 'kalbak viii'"
+  }
+ ],
+ "238": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-415",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş IX Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak ix' ~ 'kalbak ix'"
+  }
+ ],
+ "239": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-416",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş X Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak x' ~ 'kalbak x'"
+  }
+ ],
+ "240": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-417",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XI Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xi' ~ 'kalbak xi'"
+  }
+ ],
+ "241": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-418",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xii' ~ 'kalbak xii'"
+  }
+ ],
+ "242": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-425",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xiii' ~ 'kalbak xiii'"
+  }
+ ],
+ "243": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-419",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş II/XV Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak ii xv' ~ 'kalbak ii xv'"
+  }
+ ],
+ "244": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-443",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXX Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxx' ~ 'kalbak xxx'"
+  }
+ ],
+ "245": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-444",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXXI Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxxi' ~ 'kalbak xxxi'"
+  }
+ ],
+ "246": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-426",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XVII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xvii' ~ 'kalbak xvii'"
+  }
+ ],
+ "247": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-427",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XVIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xviii' ~ 'kalbak xviii'"
+  }
+ ],
+ "248": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-428",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XIX Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xix' ~ 'kalbak xix'"
+  }
+ ],
+ "249": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-429",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XX Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xx' ~ 'kalbak xx'"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-430",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XX Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xx' ~ 'kalbak xx'"
+  }
+ ],
+ "250": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-430",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XX Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Jalbak-Tash XXI = TB-430: 64 cm, 25 signs, local no. A 44 = Frankfurt Kalbak-Tash XXI; the catalogue's title 'XX' is an error (Opus research 2026-11-29)"
+  }
+ ],
+ "251": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-431",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxii' ~ 'kalbak xxii'"
+  }
+ ],
+ "252": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-432",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxiii' ~ 'kalbak xxiii'"
+  }
+ ],
+ "253": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-433",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXIV Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxiv' ~ 'kalbak xxiv'"
+  }
+ ],
+ "254": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-445",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXV Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxv' ~ 'kalbak xxv'"
+  }
+ ],
+ "255": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-434",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXVI Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxvi' ~ 'kalbak xxvi'"
+  }
+ ],
+ "256": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-446",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXVII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxvii' ~ 'kalbak xxvii'"
+  }
+ ],
+ "257": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-447",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXVIII Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'kalbak xxviii' ~ 'kalbak xxviii'"
+  }
+ ],
+ "258": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-448",
+   "source": "turkicacademy",
+   "title": "Kalbak Taş XXVIX Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Jalbak-Tash XXIX (catalogue prints 'XXVIX')"
+  }
+ ],
+ "259": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-46",
+   "source": "turkicacademy",
+   "title": "Nalayh Yazıtı",
+   "method": "name",
+   "score": 0.86,
+   "evidence": "name 'nalayhyn' ~ 'nalayh'"
+  }
+ ],
+ "260": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-564",
+   "source": "turkicacademy",
+   "title": "Ortaa Tey Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [99]"
+  }
+ ],
+ "261": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-567",
+   "source": "turkicacademy",
+   "title": "Tıva Müzesi Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [105]"
+  }
+ ],
+ "262": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-565",
+   "source": "turkicacademy",
+   "title": "Bayan Köl Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [100]"
+  }
+ ],
+ "263": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-549",
+   "source": "turkicacademy",
+   "title": "Çer Çarık Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [69]"
+  }
+ ],
+ "264": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-69",
+   "source": "turkicacademy",
+   "title": "Örtöön Bulag Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Ortenbulak = Örtöön Bulag"
+  }
+ ],
+ "265": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-580",
+   "source": "turkicacademy",
+   "title": "Eerbek I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [147]"
+  }
+ ],
+ "266": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-582",
+   "source": "turkicacademy",
+   "title": "Eerbek II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [149]"
+  }
+ ],
+ "267": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-40",
+   "source": "turkicacademy",
+   "title": "Olon Nuur Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'olon nuur' ~ 'olon nuur'"
+  }
+ ],
+ "268": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-215",
+   "source": "turkicacademy",
+   "title": "Esik Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'esik' ~ 'esik'"
+  }
+ ],
+ "269": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-27",
+   "source": "turkicacademy",
+   "title": "Açıt Nuur I Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Achit Lake stones A and B (Shanagan hev)"
+  },
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-28",
+   "source": "turkicacademy",
+   "title": "Açıt Nuur II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Achit Lake stones A and B (Shanagan hev)"
+  }
+ ],
+ "270": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-29",
+   "source": "turkicacademy",
+   "title": "Höh Hötöl Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Kok Kotil = Höh Hötöl"
+  }
+ ],
+ "271": [],
+ "272": [],
+ "273": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-75",
+   "source": "turkicacademy",
+   "title": "Şiveet Hayrhan II Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Khar-Salaa IV = Şiveet Hayrhan II"
+  }
+ ],
+ "274": [],
+ "275": [],
+ "276": [],
+ "277": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-175",
+   "source": "turkicacademy",
+   "title": "Kara Hoca El Yazması",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "shelf mark ['or8212/1692']"
+  }
+ ],
+ "278": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-i-bolum:TB-67",
+   "source": "turkicacademy",
+   "title": "Zürh Uul Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Zurkh uul"
+  }
+ ],
+ "279": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-630",
+   "source": "turkicacademy",
+   "title": "Haya Uju Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [24]"
+  }
+ ],
+ "280": [
+  {
+   "work_id": "runiform:Uibat_IV",
+   "source": "runiform",
+   "title": "Uibat IV",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [33]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-591",
+   "source": "turkicacademy",
+   "title": "Uzun Oba I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [33]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-592",
+   "source": "turkicacademy",
+   "title": "Uzun Oba I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [33]"
+  }
+ ],
+ "281": [
+  {
+   "work_id": "runiform:Uibat_V",
+   "source": "runiform",
+   "title": "Uibat V",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [34]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-593",
+   "source": "turkicacademy",
+   "title": "Uybat V Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [34]"
+  }
+ ],
+ "282": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-i-bolum:TB-518",
+   "source": "turkicacademy",
+   "title": "Tuba I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [35]"
+  }
+ ],
+ "283": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-631",
+   "source": "turkicacademy",
+   "title": "Tuba II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [36]"
+  }
+ ],
+ "284": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-632",
+   "source": "turkicacademy",
+   "title": "Ak Yüs Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [38]"
+  }
+ ],
+ "285": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-633",
+   "source": "turkicacademy",
+   "title": "Kara Yüs Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [39]"
+  }
+ ],
+ "286": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-534",
+   "source": "turkicacademy",
+   "title": "Tuba G Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [55]"
+  }
+ ],
+ "287": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-539",
+   "source": "turkicacademy",
+   "title": "Sargal Aksı Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [60]"
+  }
+ ],
+ "288": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-542",
+   "source": "turkicacademy",
+   "title": "Orta Hem Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [63]"
+  }
+ ],
+ "289": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-546",
+   "source": "turkicacademy",
+   "title": "Kara Bulun III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [67]"
+  }
+ ],
+ "290": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-551",
+   "source": "turkicacademy",
+   "title": "Podkununskoye Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [71]"
+  }
+ ],
+ "291": [
+  {
+   "work_id": "runiform:Aldy_Bel_II",
+   "source": "runiform",
+   "title": "Aldy Bel II",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [72]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-552",
+   "source": "turkicacademy",
+   "title": "Aldıı Bel II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [72]"
+  }
+ ],
+ "292": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-553",
+   "source": "turkicacademy",
+   "title": "İyme I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [73]"
+  }
+ ],
+ "293": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-554",
+   "source": "turkicacademy",
+   "title": "Samagaltay Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [74]"
+  }
+ ],
+ "294": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-594",
+   "source": "turkicacademy",
+   "title": "Kötön Bulak Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [75]"
+  }
+ ],
+ "295": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-599",
+   "source": "turkicacademy",
+   "title": "Ayna I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [76]"
+  }
+ ],
+ "296": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-603",
+   "source": "turkicacademy",
+   "title": "Kemer Toka I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [80]"
+  }
+ ],
+ "297": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-604",
+   "source": "turkicacademy",
+   "title": "Köpen Altın Kap I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [81]"
+  }
+ ],
+ "298": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-605",
+   "source": "turkicacademy",
+   "title": "Köpen Altın Kap II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [82]"
+  }
+ ],
+ "299": [
+  {
+   "work_id": "runiform:Uibat_VII",
+   "source": "runiform",
+   "title": "Uibat VII",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [83]"
+  },
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-606",
+   "source": "turkicacademy",
+   "title": "Uybat VII Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [83]"
+  }
+ ],
+ "300": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-607",
+   "source": "turkicacademy",
+   "title": "Ayna III Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [84]"
+  }
+ ],
+ "301": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-608",
+   "source": "turkicacademy",
+   "title": "Ayna IV Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [85]"
+  }
+ ],
+ "302": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-609",
+   "source": "turkicacademy",
+   "title": "Taş Muska Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [86]"
+  }
+ ],
+ "303": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-610",
+   "source": "turkicacademy",
+   "title": "Taş Ağırşak Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [87]"
+  }
+ ],
+ "304": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-611",
+   "source": "turkicacademy",
+   "title": "Taş Mühür Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [88]"
+  }
+ ],
+ "305": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-555",
+   "source": "turkicacademy",
+   "title": "Ovyur I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [89]"
+  }
+ ],
+ "306": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-556",
+   "source": "turkicacademy",
+   "title": "Ovyur II Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [90]"
+  }
+ ],
+ "307": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-557",
+   "source": "turkicacademy",
+   "title": "Bedelig Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [91]"
+  }
+ ],
+ "308": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-558",
+   "source": "turkicacademy",
+   "title": "Demir Sug Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [92]"
+  }
+ ],
+ "309": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-559",
+   "source": "turkicacademy",
+   "title": "Yur Sayır I Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [93]"
+  }
+ ],
+ "311": [
+  {
+   "work_id": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-529",
+   "source": "turkicacademy",
+   "title": "Tuba B Yazıtı",
+   "method": "code",
+   "score": 1.0,
+   "evidence": "E-number [50]"
+  }
+ ],
+ "312": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-147",
+   "source": "turkicacademy",
+   "title": "Niri Kağan Bediz Taşı Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "inscription on the statue of Niri kagan"
+  }
+ ],
+ "313": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-307",
+   "source": "turkicacademy",
+   "title": "Fergana Mug Hok Yüzük Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "bronze finger ring from Fergana (Mug(h)on / Mug Hok); match by object type and place"
+  }
+ ],
+ "314": [],
+ "315": [],
+ "316": [
+  {
+   "work_id": "turkicacademy:katalog:i-cilt-ii-bolum:TB-138",
+   "source": "turkicacademy",
+   "title": "Raşaan Had Yazıtı",
+   "method": "name",
+   "score": 1.0,
+   "evidence": "name 'rashaan had' ~ 'rashaan had'"
+  }
+ ],
+ "317": [
+  {
+   "work_id": "turkicacademy:katalog:ii-cilt:TB-222",
+   "source": "turkicacademy",
+   "title": "Koytübek Yazıtı",
+   "method": "manual",
+   "score": 1.0,
+   "evidence": "Koytübek"
+  }
+ ]
+}

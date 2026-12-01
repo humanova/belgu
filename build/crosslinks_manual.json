@@ -1,0 +1,406 @@
+{
+ "_about": "Hand-checked cross-links (bitig oid -> other corpus works). 'add' takes catalogue numbers (TB-n), runiform or vatec work_ids; 'veto' removes an automatic link. Each note says what was checked.",
+ "1": {
+  "add": [
+   "TB-4"
+  ],
+  "note": "Shiveet Ulaan tamga stone; same site (Bayan-Agt sum, Bulgan)"
+ },
+ "2": {
+  "add": [
+   "TB-1"
+  ],
+  "veto": [
+   "TB-5"
+  ],
+  "note": "Tatpar/Tatbar kagan = Bugut inscription (bitig names list 'The Bugut inscription')"
+ },
+ "14": {
+  "add": [
+   "TB-6",
+   "TB-7"
+  ],
+  "note": "El Etmiš Yabgu = Ongin monument (bitig names); TB-7 is the inscription on its balbal"
+ },
+ "15": {
+  "add": [
+   "TB-9",
+   "TB-8"
+  ],
+  "note": "bitig Texts include the stone-turtle inscription (TB-9); Kültegin's main stele TB-8 (bitig 'The Kultegin Inscription'; lines match, e.g. bitig:oid15 vs TB-8 line readings)"
+ },
+ "16": {
+  "add": [
+   "TB-11"
+  ],
+  "note": "inscription on a balbal of the Bilge Kagan complex"
+ },
+ "20": {
+  "add": [
+   "TB-37"
+  ],
+  "note": "Choir = Çoyr"
+ },
+ "23": {
+  "add": [
+   "TB-18"
+  ],
+  "note": "Moyun Čor = Selenge / Mogoyn Shine Us stone (both sides list these names)"
+ },
+ "24": {
+  "add": [
+   "TB-19",
+   "TB-20"
+  ],
+  "note": "Tariat / Terkh inscriptions (catalogue treats them as two entries)"
+ },
+ "25": {
+  "add": [
+   "TB-21"
+  ],
+  "note": "Tes stele"
+ },
+ "26": {
+  "add": [
+   "TB-22"
+  ],
+  "veto": [
+   "TB-23"
+  ],
+  "note": "Ordu-balyq I = Karabalgas I"
+ },
+ "29": {
+  "add": [
+   "TB-43"
+  ],
+  "note": "bronze seal in the Dundgovi aimag museum (both sources)"
+ },
+ "30": {
+  "add": [
+   "TB-55"
+  ],
+  "note": "coin found in Dornod aimag (both sources)"
+ },
+ "31": {
+  "add": [
+   "TB-59"
+  ],
+  "note": "Hoyt Tamir / Taihar rock (both name lists)"
+ },
+ "33": {
+  "add": [
+   "TB-24"
+  ],
+  "note": "Sudzi = Süüj (Suji)"
+ },
+ "83": {
+  "add": [
+   "TB-115"
+  ],
+  "note": "Zuryin ovoo = Züriin Oboo"
+ },
+ "84": {
+  "add": [
+   "TB-68"
+  ],
+  "note": "Zuun oroyn ovoljoo (Aq shoqy) = Züün Oroyn"
+ },
+ "96": {
+  "add": [
+   "TB-60"
+  ],
+  "note": "Gurvaljin uul"
+ },
+ "97": {
+  "add": [
+   "TB-32"
+  ],
+  "note": "Ereen Kharganat"
+ },
+ "98": {
+  "add": [
+   "TB-65",
+   "TB-66"
+  ],
+  "note": "Baga Oygor rock: catalogue splits it into I and II"
+ },
+ "100": {
+  "add": [
+   "TB-105",
+   "TB-106",
+   "TB-107",
+   "TB-108",
+   "TB-109"
+  ],
+  "note": "bitig describes four inscriptions on the Del Uul rock; catalogue lists Del Uul I-V"
+ },
+ "101": {
+  "add": [
+   "TB-101",
+   "TB-102",
+   "TB-103"
+  ],
+  "note": "Shaahar Tolgoy: catalogue splits it into I-III"
+ },
+ "162": {
+  "add": [
+   "TB-217"
+  ],
+  "note": "bronze mirror from Urjar district (both sources)"
+ },
+ "163": {
+  "add": [
+   "TB-218"
+  ],
+  "note": "bronze mirror from the Irtysh valley (both sources)"
+ },
+ "164": {
+  "add": [
+   "TB-216"
+  ],
+  "note": "bronze mirror from Aktobe region (catalogue: İlek valley, Aktöbe)"
+ },
+ "165": {
+  "add": [
+   "TB-57"
+  ],
+  "note": "Övörkhangai museum inscription"
+ },
+ "179": {
+  "add": [
+   "TB-393"
+  ],
+  "note": "Köpchegen (A 49)"
+ },
+ "194": {
+  "add": [
+   "TB-449",
+   "TB-450"
+  ],
+  "note": "Manyrloo-Qoby I and II"
+ },
+ "198": {
+  "add": [
+   "TB-389"
+  ],
+  "note": "Tuekta I (A 3)"
+ },
+ "202": {
+  "add": [
+   "TB-465"
+  ],
+  "note": "Big Jaloman = Büyük Yaloman"
+ },
+ "204": {
+  "add": [
+   "TB-408"
+  ],
+  "note": "Adir Kan / Adir-Kaya"
+ },
+ "205": {
+  "add": [
+   "TB-459"
+  ],
+  "note": "White Bum I = Sakyila-Koby I (bitig names)"
+ },
+ "206": {
+  "add": [
+   "TB-460"
+  ],
+  "note": "White Bum II = Sakyila-Koby II (bitig names)"
+ },
+ "207": {
+  "add": [
+   "TB-455"
+  ],
+  "note": "Black Bum = Kara Boom (Semisart)"
+ },
+ "218": {
+  "add": [
+   "TB-390"
+  ],
+  "note": "Kurai I (A 4)"
+ },
+ "219": {
+  "add": [
+   "TB-391"
+  ],
+  "note": "Kurai II (A 5)"
+ },
+ "222": {
+  "add": [
+   "TB-392"
+  ],
+  "veto": [
+   "TB-381",
+   "TB-383"
+  ],
+  "note": "Bar-Burgazy III (A 22)"
+ },
+ "224": {
+  "add": [
+   "TB-420"
+  ],
+  "note": "Jalgyz-Tebe I = Calgız Töbö I"
+ },
+ "225": {
+  "add": [
+   "TB-421"
+  ],
+  "note": "Jalgyz-Tebe II = Calgız Töbö II"
+ },
+ "258": {
+  "add": [
+   "TB-448"
+  ],
+  "note": "Jalbak-Tash XXIX (catalogue prints 'XXVIX')"
+ },
+ "264": {
+  "add": [
+   "TB-69"
+  ],
+  "note": "Ortenbulak = Örtöön Bulag"
+ },
+ "269": {
+  "add": [
+   "TB-27",
+   "TB-28"
+  ],
+  "note": "Achit Lake stones A and B (Shanagan hev)"
+ },
+ "270": {
+  "add": [
+   "TB-29"
+  ],
+  "note": "Kok Kotil = Höh Hötöl"
+ },
+ "273": {
+  "add": [
+   "TB-75"
+  ],
+  "note": "Khar-Salaa IV = Şiveet Hayrhan II"
+ },
+ "278": {
+  "add": [
+   "TB-67"
+  ],
+  "note": "Zurkh uul"
+ },
+ "312": {
+  "add": [
+   "TB-147"
+  ],
+  "note": "inscription on the statue of Niri kagan"
+ },
+ "313": {
+  "add": [
+   "TB-307"
+  ],
+  "note": "bronze finger ring from Fergana (Mug(h)on / Mug Hok); match by object type and place"
+ },
+ "317": {
+  "add": [
+   "TB-222"
+  ],
+  "note": "Koytübek"
+ },
+ "78": {
+  "add": [
+   "TB-257",
+   "TB-258"
+  ],
+  "note": "Kuru-Bakaiyr I and II"
+ },
+ "79": {
+  "add": [
+   "TB-259",
+   "TB-260",
+   "TB-261",
+   "TB-262",
+   "TB-263",
+   "TB-264",
+   "TB-265",
+   "TB-266",
+   "TB-267",
+   "TB-268",
+   "TB-269"
+  ],
+  "note": "bitig groups the Kök-Say inscriptions; catalogue lists Kök-Say I-XI (Koçkor I-XI)"
+ },
+ "80": {
+  "add": [
+   "TB-170",
+   "vatec:Irk Bitig"
+  ],
+  "note": "Irk Bitig, British Library Or.8212(161)"
+ },
+ "283": {
+  "veto": [
+   "TB-518"
+  ],
+  "note": "Tuba II is E-36 (TB-631); TB-518 is Tuba I (E 35), mentioned only in bitig's notes"
+ },
+ "60": {
+  "note": "El-Bazhy E-68: catalogue splits into A and B (E 68/1, 68/2); both kept"
+ },
+ "17": {
+  "add": [
+   "TB-12"
+  ],
+  "note": "Tonyukuk = Tonıkuk Bitigtaşı (bitig:oid17:36 = TB-12 line 36 'on tümen sü tirilti')"
+ },
+ "18": {
+  "add": [
+   "TB-13"
+  ],
+  "note": "Kuli Chor stele = Küli Çur Bitigtaşı"
+ },
+ "19": {
+  "add": [
+   "TB-38"
+  ],
+  "note": "Altyn Tamgan Tarhan = Altan Tamğan Tarkan Bitigtaşı"
+ },
+ "27": {
+  "add": [
+   "TB-23"
+  ],
+  "note": "Ordu-Balyq II = Karabalgas II (Ordu-Balyq I = Karabalgas I is oid 26 -> TB-22)"
+ },
+ "187": {
+  "add": [
+   "TB-407"
+  ],
+  "veto": [
+   "TB-440"
+  ],
+  "note": "bitig Bichiktu-Boom V's description is nearly word for word Frankfurt A-17 'Bičiktu-Boom VI' (Seydakmatov's 1964 photo) = TB-407; TB-440 is a different line found 1994 (Opus research 2026-11-29)"
+ },
+ "188": {
+  "veto": [
+   "TB-407"
+  ],
+  "note": "bitig Bichiktu-Boom VI is an Okladnikov-archive record without a reading; TB-407 is the 'Bitidim' inscription (now linked to oid 187); right entry unsettled (Opus research 2026-11-29)"
+ },
+ "201": {
+  "add": [
+   "TB-436"
+  ],
+  "veto": [
+   "TB-470"
+  ],
+  "note": "bitig numbers the two halves of the Tuekta jug as I and II, so its IV is Miklashevich's 1989 horizontal rock line = TB-436 (A 51); TB-470 is a fragment found 2006 (Opus research 2026-11-29)"
+ },
+ "203": {
+  "add": [
+   "TB-467"
+  ],
+  "note": "'The Lower Inegen' = İnegen I: Matochkin 2005, 18.5 cm line, signs 2-5.5 cm (Opus research 2026-11-29)"
+ },
+ "250": {
+  "add": [
+   "TB-430"
+  ],
+  "note": "Jalbak-Tash XXI = TB-430: 64 cm, 25 signs, local no. A 44 = Frankfurt Kalbak-Tash XXI; the catalogue's title 'XX' is an error (Opus research 2026-11-29)"
+ }
+}

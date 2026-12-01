@@ -1,0 +1,282 @@
+{
+ "_note": "Manual lead-image choices (find id = bitig oid or TB-n / slug): pick = site file path; skip = never use as lead. Picks reviewed by the design reviewer from contact sheets (2026-11-27).",
+ "15": {
+  "pick": "img/bitig/copies/195.gif"
+ },
+ "16": {
+  "pick": "img/bitig/sizes/244.gif"
+ },
+ "26": {
+  "pick": "img/ta/TB-22/p235_x777.jpg"
+ },
+ "271": {
+  "pick": "img/bitig/copies/9499.jpg"
+ },
+ "4": {
+  "pick": "img/bitig/copies/477.gif"
+ },
+ "261": {
+  "pick": "img/ta/TB-567/p171_x490.jpg"
+ },
+ "90": {
+  "pick": "img/bitig/copies/2305.gif"
+ },
+ "11": {
+  "pick": "img/bitig/copies/535.gif"
+ },
+ "92": {
+  "pick": "img/bitig/copies/9418.jpg"
+ },
+ "106": {
+  "pick": "img/bitig/copies/9472.jpg"
+ },
+ "57": {
+  "pick": "img/bitig/copies/9470.jpg"
+ },
+ "108": {
+  "pick": "img/bitig/copies/922.gif"
+ },
+ "110": {
+  "pick": "img/bitig/copies/9477.jpg"
+ },
+ "5": {
+  "pick": "img/bitig/sizes/484.gif"
+ },
+ "114": {
+  "pick": "img/bitig/copies/2345.gif"
+ },
+ "37": {
+  "pick": "img/bitig/sizes/9381.jpg"
+ },
+ "39": {
+  "pick": "img/bitig/copies/551.gif"
+ },
+ "118": {
+  "pick": "img/bitig/copies/2366.gif"
+ },
+ "7": {
+  "pick": "img/bitig/copies/515.gif"
+ },
+ "95": {
+  "pick": "img/bitig/copies/2316.gif"
+ },
+ "53": {
+  "pick": "img/bitig/sizes/604.gif"
+ },
+ "113": {
+  "pick": "img/ta/TB-537/p77_x213.jpg"
+ },
+ "55": {
+  "pick": "img/bitig/sizes/1159.gif"
+ },
+ "56": {
+  "pick": "img/bitig/sizes/1160.gif"
+ },
+ "59": {
+  "pick": "img/bitig/sizes/1162.gif"
+ },
+ "9": {
+  "pick": "img/bitig/copies/521.gif"
+ },
+ "292": {
+  "pick": "img/ta/TB-553/p130_x368.jpg"
+ },
+ "64": {
+  "pick": "img/bitig/sizes/2574.gif"
+ },
+ "65": {
+  "pick": "img/bitig/sizes/2578.gif"
+ },
+ "105": {
+  "pick": "img/bitig/copies/9404.jpg"
+ },
+ "2": {
+  "pick": "img/bitig/sizes/116.gif"
+ },
+ "TB-104": {
+  "pick": "img/ta/TB-104/p40_x124.jpg"
+ },
+ "17": {
+  "pick": "img/bitig/copies/299.gif"
+ },
+ "18": {
+  "pick": "img/bitig/sizes/315.gif"
+ },
+ "TB-146": {
+  "pick": "img/ta/TB-146/p136_x481.jpg"
+ },
+ "173": {
+  "pick": "img/bitig/pictures/1938.jpg"
+ },
+ "24": {
+  "pick": "img/bitig/sizes/33.gif"
+ },
+ "268": {
+  "pick": "img/ta/TB-215/p15_x38.jpg"
+ },
+ "27": {
+  "pick": "img/bitig/copies/417.gif"
+ },
+ "12": {
+  "pick": "img/bitig/copies/450.jpg"
+ },
+ "13": {
+  "pick": "img/bitig/copies/9504.gif"
+ },
+ "69": {
+  "pick": "img/bitig/copies/455.gif"
+ },
+ "79": {
+  "pick": "img/bitig/copies/1045.gif"
+ },
+ "TB-333": {
+  "pick": "img/ta/TB-333/p346_x1441.jpg"
+ },
+ "20": {
+  "pick": "img/bitig/sizes/363.gif"
+ },
+ "TB-376": {
+  "pick": "img/ta/TB-376/p450_x1827.jpg"
+ },
+ "19": {
+  "pick": "img/bitig/copies/348.gif"
+ },
+ "22": {
+  "pick": "img/bitig/sizes/367.gif"
+ },
+ "179": {
+  "pick": "img/bitig/sizes/2566.gif"
+ },
+ "1": {
+  "pick": "img/bitig/copies/66.gif"
+ },
+ "267": {
+  "pick": "img/bitig/sizes/2961.gif"
+ },
+ "185": {
+  "pick": "img/bitig/copies/2377.gif"
+ },
+ "183": {
+  "pick": "img/bitig/sizes/2868.gif"
+ },
+ "233": {
+  "pick": "img/bitig/sizes/3060.gif"
+ },
+ "235": {
+  "pick": "img/bitig/sizes/3062.gif"
+ },
+ "238": {
+  "pick": "img/bitig/sizes/3065.gif"
+ },
+ "240": {
+  "pick": "img/bitig/sizes/3062.gif"
+ },
+ "241": {
+  "pick": "img/bitig/sizes/3068.gif"
+ },
+ "242": {
+  "pick": "img/bitig/sizes/3069.gif"
+ },
+ "246": {
+  "pick": "img/bitig/sizes/2536.gif"
+ },
+ "251": {
+  "pick": "img/bitig/sizes/3089.gif"
+ },
+ "252": {
+  "pick": "img/bitig/sizes/3089.gif"
+ },
+ "253": {
+  "pick": "img/bitig/sizes/3091.gif"
+ },
+ "231": {
+  "pick": "img/bitig/sizes/3049.gif"
+ },
+ "245": {
+  "pick": "img/bitig/sizes/3098.gif"
+ },
+ "257": {
+  "pick": "img/bitig/sizes/3094.gif"
+ },
+ "226": {
+  "pick": "img/bitig/sizes/2394.gif"
+ },
+ "TB-486": {
+  "pick": "img/ta/TB-486/p338_x1026.jpg"
+ },
+ "TB-5": {
+  "pick": "img/ta/TB-5/p48_x151.jpg"
+ },
+ "28": {
+  "pick": "img/ta/TB-56/p330_x1134.jpg"
+ },
+ "31": {
+  "pick": "img/bitig/copies/427.gif"
+ },
+ "14": {
+  "pick": "img/bitig/copies/280.gif"
+ },
+ "21": {
+  "pick": "img/bitig/copies/365.gif"
+ },
+ "TB-689": {
+  "pick": "img/ta/TB-689/p479_x2212.jpg"
+ },
+ "278": {
+  "pick": "img/bitig/copies/9408.jpg"
+ },
+ "98": {
+  "pick": "img/bitig/copies/9509.jpg"
+ },
+ "273": {
+  "pick": "img/bitig/sizes/3042.gif"
+ },
+ "TB-312": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "316": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "315": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "TB-581": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "TB-354": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "137": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "140": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "176": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "178": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "270": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "275": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ },
+ "312": {
+  "none": true,
+  "why": "only poor images (map / book page / collage / no inscription visible)"
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "about": "Derived mapping from the bitig.kz runic font (turik.ttf; same key encoding as the Turkic Academy TurikBitik font) to Unicode Old Turkic. Stored corpus strings are not altered; this file is used only to display Unicode. Chunks are stored in visual (left-to-right) order and must be reversed.",
+ "sources": [
+  "bitig.kz Signs page (?lang=e&mod=1&tid=20&dt=<key>), regional GIF file names",
+  "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+  "runiform: wiki/Glyphs_by_phonemic_value",
+  "glyph shape comparison with Noto Sans Old Turkic (OFL)"
+ ],
+ "rules": {
+  "chunk_join": " / ",
+  "reverse_each_chunk": true,
+  "marks": {
+   " ": {
+    "to": ":",
+    "meaning": "word divider (the font draws a space as two dots)",
+    "confidence": "high"
+   },
+   ":": {
+    "to": ":",
+    "meaning": "word divider (Signs page: 'Қос нүкте')",
+    "confidence": "high"
+   },
+   ".": {
+    "to": "·",
+    "meaning": "small dot marking a damaged / illegible sign (font glyph is a low dot; e.g. Kül Tegin line 66 b/eŋgü); shown as U+00B7, a mark rather than a letter",
+    "confidence": "medium"
+   }
+  }
+ },
+ "keys": [
+  {
+   "key": "a",
+   "codepoint": "U+10C00",
+   "char": "𐰀",
+   "unicode_name": "OLD TURKIC LETTER ORKHON A",
+   "bitig_signs_page": "a/e (orhon_ae)",
+   "catalogue_table": "a, e",
+   "runiform": "a, ä (A00)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=a)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "i",
+   "codepoint": "U+10C03",
+   "char": "𐰃",
+   "unicode_name": "OLD TURKIC LETTER ORKHON I",
+   "bitig_signs_page": "ï/i (orhon_i)",
+   "catalogue_table": "ï, i, e",
+   "runiform": "ï, i (I00)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=i)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "U",
+   "codepoint": "U+10C06",
+   "char": "𐰆",
+   "unicode_name": "OLD TURKIC LETTER ORKHON O",
+   "bitig_signs_page": "o/u (orhon_ou)",
+   "catalogue_table": "o / u",
+   "runiform": "o, u (O01 W)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=U)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "u",
+   "codepoint": "U+10C07",
+   "char": "𐰇",
+   "unicode_name": "OLD TURKIC LETTER ORKHON OE",
+   "bitig_signs_page": "ö/ü (orhon_uo)",
+   "catalogue_table": "ö / ü",
+   "runiform": "ö, ü (OE02 Ẅ)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=u)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "B",
+   "codepoint": "U+10C09",
+   "char": "𐰉",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AB",
+   "bitig_signs_page": "b¹ (orhon_ba)",
+   "catalogue_table": "B, ba / ab",
+   "runiform": "b (B)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=B)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "b",
+   "codepoint": "U+10C0B",
+   "char": "𐰋",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AEB",
+   "bitig_signs_page": "b² (orhon_be)",
+   "catalogue_table": "B, be / eb",
+   "runiform": "b (b)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=b)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "G",
+   "codepoint": "U+10C0D",
+   "char": "𐰍",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AG",
+   "bitig_signs_page": "γ (orhon_ga)",
+   "catalogue_table": "γ, γa / aγ",
+   "runiform": "ɣ (G)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=G)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "g",
+   "codepoint": "U+10C0F",
+   "char": "𐰏",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AEG",
+   "bitig_signs_page": "g² (orhon_ge)",
+   "catalogue_table": "G, ge / eg",
+   "runiform": "g (g)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=g)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "D",
+   "codepoint": "U+10C11",
+   "char": "𐰑",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AD",
+   "bitig_signs_page": "d¹ (orhon_da)",
+   "catalogue_table": "D, da / ad",
+   "runiform": "d (D)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=D)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "d",
+   "codepoint": "U+10C13",
+   "char": "𐰓",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AED",
+   "bitig_signs_page": "d² (orhon_de)",
+   "catalogue_table": "D, de / ed",
+   "runiform": "d (d)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=d)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "z",
+   "codepoint": "U+10C14",
+   "char": "𐰔",
+   "unicode_name": "OLD TURKIC LETTER ORKHON EZ",
+   "bitig_signs_page": "z (orhon_z)",
+   "catalogue_table": "Z, za / az",
+   "runiform": "z (z)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=z)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "J",
+   "codepoint": "U+10C16",
+   "char": "𐰖",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AY",
+   "bitig_signs_page": "j¹ (orhon_ja)",
+   "catalogue_table": "Y, ya / ay",
+   "runiform": "y (Y)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=J)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "j",
+   "codepoint": "U+10C18",
+   "char": "𐰘",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AEY",
+   "bitig_signs_page": "j² (orhon_je)",
+   "catalogue_table": "J, je / ej",
+   "runiform": "y (y)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=j)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "K",
+   "codepoint": "U+10C1A",
+   "char": "𐰚",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AEK",
+   "bitig_signs_page": "k² (orhon_ke0)",
+   "catalogue_table": "K, ke / ek",
+   "runiform": "k (k)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=K)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "q",
+   "codepoint": "U+10C1C",
+   "char": "𐰜",
+   "unicode_name": "OLD TURKIC LETTER ORKHON OEK",
+   "bitig_signs_page": "k² variant (orhon_ke1)",
+   "catalogue_table": "kö / kü",
+   "runiform": "k (ẅk)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=q)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "X",
+   "codepoint": "U+10C1D",
+   "char": "𐰝",
+   "unicode_name": "OLD TURKIC LETTER YENISEI OEK",
+   "bitig_signs_page": "k² variant (orhon_ke2)",
+   "catalogue_table": "ök / ük",
+   "runiform": "k (ẅk)",
+   "confidence": "high",
+   "note": "shape is the Unicode YENISEI OEK glyph; value ök/ük agrees",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=X)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "L",
+   "codepoint": "U+10C1E",
+   "char": "𐰞",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AL",
+   "bitig_signs_page": "l¹ (orhon_la)",
+   "catalogue_table": "L, la / al",
+   "runiform": "l (L)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=L)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "l",
+   "codepoint": "U+10C20",
+   "char": "𐰠",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AEL",
+   "bitig_signs_page": "l² (orhon_le)",
+   "catalogue_table": "L, le / el",
+   "runiform": "l (l)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=l)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "w",
+   "codepoint": "U+10C21",
+   "char": "𐰡",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ELT",
+   "bitig_signs_page": "lt (orhon_lt)",
+   "catalogue_table": "aLT",
+   "runiform": "—",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=w)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "m",
+   "codepoint": "U+10C22",
+   "char": "𐰢",
+   "unicode_name": "OLD TURKIC LETTER ORKHON EM",
+   "bitig_signs_page": "m (orhon_m)",
+   "catalogue_table": "M, ma / am",
+   "runiform": "m (m)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=m)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "N",
+   "codepoint": "U+10C23",
+   "char": "𐰣",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AN",
+   "bitig_signs_page": "n¹ (orhon_na)",
+   "catalogue_table": "N, na / an",
+   "runiform": "n (N)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=N)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "n",
+   "codepoint": "U+10C24",
+   "char": "𐰤",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AEN",
+   "bitig_signs_page": "n² (orhon_ne)",
+   "catalogue_table": "N, ne / en",
+   "runiform": "n (n)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=n)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "O",
+   "codepoint": "U+10C26",
+   "char": "𐰦",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ENT",
+   "bitig_signs_page": "nt (orhon_nt)",
+   "catalogue_table": "aNTa",
+   "runiform": "nd (ND00)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=O)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "W",
+   "codepoint": "U+10C28",
+   "char": "𐰨",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ENC",
+   "bitig_signs_page": "nč (orhon_nc)",
+   "catalogue_table": "aNČa",
+   "runiform": "nǰ (NJ)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=W)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "F",
+   "codepoint": "U+10C2A",
+   "char": "𐰪",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ENY",
+   "bitig_signs_page": "ñ (orhon_gn)",
+   "catalogue_table": "ńï / ŋi",
+   "runiform": "—",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=F)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "y",
+   "codepoint": "U+10C2D",
+   "char": "𐰭",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ENG",
+   "bitig_signs_page": "ŋ (orhon_ng)",
+   "catalogue_table": "ŋ, aŋ",
+   "runiform": "ŋ (ŋ)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=y)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "p",
+   "codepoint": "U+10C2F",
+   "char": "𐰯",
+   "unicode_name": "OLD TURKIC LETTER ORKHON EP",
+   "bitig_signs_page": "p (orhon_p)",
+   "catalogue_table": "P, pa / ap",
+   "runiform": "p (p)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=p)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "C",
+   "codepoint": "U+10C32",
+   "char": "𐰲",
+   "unicode_name": "OLD TURKIC LETTER ORKHON EC",
+   "bitig_signs_page": "č (orhon_ch)",
+   "catalogue_table": "Č, ča / ač",
+   "runiform": "č (č)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=C)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "Q",
+   "codepoint": "U+10C34",
+   "char": "𐰴",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AQ",
+   "bitig_signs_page": "q (orhon_qa0)",
+   "catalogue_table": "Q, qa / aq",
+   "runiform": "q (K)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=Q)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "k",
+   "codepoint": "U+10C36",
+   "char": "𐰶",
+   "unicode_name": "OLD TURKIC LETTER ORKHON IQ",
+   "bitig_signs_page": "q variant (orhon_qa1)",
+   "catalogue_table": "qo / qu",
+   "runiform": "q (wK)",
+   "confidence": "shape",
+   "note": "glyph ◁ = Unicode ORKHON IQ (ïq); catalogue places it under qo/qu",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=k)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "x",
+   "codepoint": "U+10C38",
+   "char": "𐰸",
+   "unicode_name": "OLD TURKIC LETTER ORKHON OQ",
+   "bitig_signs_page": "q variant (orhon_qa2)",
+   "catalogue_table": "oq / uq",
+   "runiform": "q (wK)",
+   "confidence": "high",
+   "note": "checked: Kül Tegin E1 qïlïntuqda",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=x)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "R",
+   "codepoint": "U+10C3A",
+   "char": "𐰺",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AR",
+   "bitig_signs_page": "r¹ (orhon_ra)",
+   "catalogue_table": "R, ra / ar",
+   "runiform": "r (R)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=R)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "r",
+   "codepoint": "U+10C3C",
+   "char": "𐰼",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AER",
+   "bitig_signs_page": "r² (orhon_re)",
+   "catalogue_table": "R, re / er",
+   "runiform": "r (r)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=r)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "S",
+   "codepoint": "U+10C3D",
+   "char": "𐰽",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AS",
+   "bitig_signs_page": "s¹ (orhon_sa0)",
+   "catalogue_table": "S, sa / as",
+   "runiform": "s (s)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=S)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "s",
+   "codepoint": "U+10C3E",
+   "char": "𐰾",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AES",
+   "bitig_signs_page": "s² (orhon_se)",
+   "catalogue_table": "S, se / es",
+   "runiform": "s, š (š)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=s)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "c",
+   "codepoint": "U+10C3F",
+   "char": "𐰿",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ASH",
+   "bitig_signs_page": "s¹ variant (orhon_sa1)",
+   "catalogue_table": "eč / ič",
+   "runiform": "—",
+   "confidence": "shape",
+   "note": "glyph □ = Unicode ORKHON ASH (aš); bitig labels it s, the catalogue eč/ič",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=c)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "Y",
+   "codepoint": "U+10C41",
+   "char": "𐱁",
+   "unicode_name": "OLD TURKIC LETTER ORKHON ESH",
+   "bitig_signs_page": "š (orhon_sh)",
+   "catalogue_table": "Š, ša / aš",
+   "runiform": "š (š)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=Y)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "T",
+   "codepoint": "U+10C43",
+   "char": "𐱃",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AT",
+   "bitig_signs_page": "t¹ (orhon_ta)",
+   "catalogue_table": "T, ta / at",
+   "runiform": "t (Ṭ)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=T)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "t",
+   "codepoint": "U+10C45",
+   "char": "𐱅",
+   "unicode_name": "OLD TURKIC LETTER ORKHON AET",
+   "bitig_signs_page": "t² (orhon_te)",
+   "catalogue_table": "T, te / et",
+   "runiform": "t (t)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=t)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  },
+  {
+   "key": "V",
+   "codepoint": "U+10C48",
+   "char": "𐱈",
+   "unicode_name": "OLD TURKIC LETTER ORKHON BASH",
+   "bitig_signs_page": "baš (orhon_bs)",
+   "catalogue_table": "Bš, baš",
+   "runiform": "baš (bš)",
+   "confidence": "high",
+   "note": "",
+   "evidence": {
+    "bitig": "raw/bitig/scrape_copy/turkbitig/turkbitig/bitig.kz/ (Signs page dt=V)",
+    "catalogue": "Türk Bitig Yazıtları Kataloğu I/1, PDF page index 20 (sign table, TurikBitik font)",
+    "runiform": "runiform: wiki/Glyphs_by_phonemic_value"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1629 @@
+{
+ "rows": 2332,
+ "cost_usd": 0.0719,
+ "model": "claude-haiku-5-5",
+ "flagged": [
+  {
+   "i": 9,
+   "problem": "merged",
+   "detail": "Two references run together: the Radloff 1895 entry and a second reference beginning 'Takashi Osawa. Site and Inscription of Ikh-Khanuy Nor'.",
+   "n_refs": 2,
+   "ref": "Radloff W. 1895. Die Alttürkischen Inscrihpiften de Mongolei . Dritte Lieferung Die Denkmäler von Koscho-Zaidam, die ubrigen denkmaler des Orchon bechens und denkmaler im flussgebiete des Jenissei. Die Inschrift von Ichi Chanun-Nor. St. Petersburg, 1895. Pp. 258-259 . Takashi Osawa. Site and Inscription of Ikh-Khanuy Nor. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 137–140. ◦",
+   "year_col": "1895",
+   "N": "46"
+  },
+  {
+   "i": 35,
+   "problem": "year",
+   "detail": "Year column says 2025 but the text gives 'publ. 4 Mar 2026' for the DergiPark issue.",
+   "n_refs": 1,
+   "ref": "Tsend, Battulga 2025. The Exploration of the Runic Inscriptions in Mongolia – 2023 . Türkiyat Mecmuası - Journal of Turkology 35 (Special Issue): 299-314 (DergiPark: vol. 35 no. 1, publ. 4 Mar 2026) doi ↗ OA",
+   "year_col": "2025",
+   "N": "17"
+  },
+  {
+   "i": 23,
+   "problem": "other",
+   "detail": "Year column is empty and the entry lacks a publication year and details.",
+   "n_refs": 1,
+   "ref": "Кызласов И. Л. . Памятники рунической письменности Горного Алтая. ◦",
+   "year_col": "",
+   "N": "22"
+  },
+  {
+   "i": 27,
+   "problem": "other",
+   "detail": "Year column is empty and the entry lacks a publication year and details.",
+   "n_refs": 1,
+   "ref": "Батманов И. А., Кунаа А. Ч. . Памятники древнетюркской письменности Тувы. ◦",
+   "year_col": "",
+   "N": "20"
+  },
+  {
+   "i": 37,
+   "problem": "other",
+   "detail": "Year column is empty and the entry lacks a publication year and details.",
+   "n_refs": 1,
+   "ref": "Useev N. . Kırgızistandaki (Kök)türk Harfli Yazıtlar . Ortak Türk Tarihi. Cilt 6. ◦",
+   "year_col": "",
+   "N": "16"
+  },
+  {
+   "i": 29,
+   "problem": "malformed",
+   "detail": "Starts with a volume label 'Выпуск І.' and has no recognisable author or title.",
+   "n_refs": 1,
+   "ref": "Выпуск І. 1963. Кызыл, 1963 . С. 57–61. ◦",
+   "year_col": "1963",
+   "N": "19"
+  },
+  {
+   "i": 30,
+   "problem": "malformed",
+   "detail": "Starts with a fragment 'Часть I.', so the reference is split in the wrong place and has no clear author.",
+   "n_refs": 1,
+   "ref": "Часть I. 2002. Памятники енисейского письма . Горно-Алтайск: ГАГУ, 2002. С. 243–270. ◦",
+   "year_col": "2002",
+   "N": "19"
+  },
+  {
+   "i": 36,
+   "problem": "malformed",
+   "detail": "Has an author and editors but no recognisable title; the text is stray fragments.",
+   "n_refs": 1,
+   "ref": "Bilgehan A. 2019. Gökdağ, Saadettin Y. Gömeç, Osman Karatay (eds.). Ankara: Yeni Türkiye Enstitüsü, 2019 . S. 297–337. ◦",
+   "year_col": "2019",
+   "N": "16"
+  },
+  {
+   "i": 42,
+   "problem": "junk",
+   "detail": "Trailing Nagyszentmiklós book citation (Az avarok aranya, 2002) is attached to the Garkavets entry.",
+   "n_refs": 1,
+   "ref": "Гаркавец А. Н. 2022. “Атилла қазынасы” ыдыстарындағы жазбалар . Көне түрік жазбаларының құпиялары. Алматы: Баур, 2022. С. 45–96. Az avarok aranya. A nagyszentmiklósi kincs. Budapest: Helikon Kiado, Magyar Nemzeti Muzeum, 2002. 151 p. ◦",
+   "year_col": "2022",
+   "N": "15"
+  },
+  {
+   "i": 43,
+   "problem": "malformed",
+   "detail": "Entry has no author or title, only a volume label and place/year fragment.",
+   "n_refs": 1,
+   "ref": "Cilt I. 1938. İstanbul, 1938 . S. 57–100. ◦",
+   "year_col": "1938",
+   "N": "14"
+  },
+  {
+   "i": 44,
+   "problem": "year",
+   "detail": "Year column says 1989, but the text gives the expedition publication year as 1899.",
+   "n_refs": 1,
+   "ref": "Klementz D. A. 1989. Turfan und seine Altertümer . Nachrichten über die von der kaiserl, Akademie der Wissenschaften zu. St. Petersburg im Jahre 1989 ausgerüstete Expedition nach Turfan. Heft 1. St. Petersburg, 1899. Pp. 55–83. ◦",
+   "year_col": "1989",
+   "N": "14"
+  },
+  {
+   "i": 45,
+   "problem": "malformed",
+   "detail": "Entry has no year and only a bare author fragment with no title.",
+   "n_refs": 1,
+   "ref": "Orkun H. N. . Eski Türk Yazıtları. ◦",
+   "year_col": "",
+   "N": "14"
+  },
+  {
+   "i": 47,
+   "problem": "junk",
+   "detail": "A catalogue section heading (1.4. SERAMİK KAPLARDAKİ METİNLER) is attached to the Rogojinskiy entry.",
+   "n_refs": 1,
+   "ref": "Rogojinskiy A. 2023. Kazakistan’daki Eski Türk Dönemi Yazıtları . Orta Asya’daki Eski Türk Yazıtları. Ziya Bünyadov Armağanı. Astana: Uluslararası Türk Akademisi, Uluslararası Orta Asya Araştırmaları Enstitüsü, 2023. S. 51–88. 1.4. SERAMİK KAPLARDAKİ METİNLER ◦",
+   "year_col": "2023",
+   "N": "14"
+  },
+  {
+   "i": 48,
+   "problem": "junk",
+   "detail": "The Nagyszentmiklós book citation from another reference is appended to the Altheim entry.",
+   "n_refs": 1,
+   "ref": "Altheim F. 1948. Literatur und Gesellschaft in ausgeenden Altertum, B. 1-2 . Halle: Max Niemeyer, 1948. 202 p. Az avarok aranya. A nagyszentmiklósi kincs. Budapest: Helikon Kiado, Magyar Nemzeti Muzeum, 2002. 151 p. ◦",
+   "year_col": "1948",
+   "N": "13"
+  },
+  {
+   "i": 54,
+   "problem": "junk",
+   "detail": "A source note ('cited as Stockholm in source') is attached to the Aspelin reference.",
+   "n_refs": 1,
+   "ref": "Aspelin, J.R. 1889. Inscriptions de l'Iénisséi, recueillies et publiées par la Société finlandaise d'archéologie . Helsingfors: Société finlandaise d'archéologie (cited as Stockholm in source)",
+   "year_col": "1889",
+   "N": "11"
+  },
+  {
+   "i": 61,
+   "problem": "malformed",
+   "detail": "Entry starts with the year and a fragment of the author list, so the reference is split mid-way.",
+   "n_refs": 1,
+   "ref": "2015. Konkobaev K, Useev N, Şabdanaliev N. Altay Cumhuriyeti’ndeki Eski Türk Yazıtları Albümü . Astana: Türk Akademisi, 2015. s. 300–302. ◦",
+   "year_col": "2015",
+   "N": "9"
+  },
+  {
+   "i": 67,
+   "problem": "junk",
+   "detail": "Unrelated bibliographic entries (a 1999 reference catalogue and a Kazakh article) are attached to the Malov entry.",
+   "n_refs": 1,
+   "ref": "Малов С. Е. 1959. Памятники древнетюркской письменности Монголии и Киргизии . Москва-Ленинград, 1959. С. 11–25 Монгол нутаг дахь түүх соёлын дурсгал. Сэдэвчилсэн лавлах. Улаанбаатар,1999.217 талд. Мұсабаев Ғ. Көне тілдің көрікті қазынасы. Жұлдыз. № 3. 1968. 158– 160 бб. ◦",
+   "year_col": "1959",
+   "N": "9"
+  },
+  {
+   "i": 73,
+   "problem": "malformed",
+   "detail": "Entry begins with a stray '. b .' fragment and has no year, so it is a split reference.",
+   "n_refs": 1,
+   "ref": ". b . Батманов, Игорь Алексеевич, Кунаа, Александр Чайбарович 1963 b. Памятники древнетюркской письменности тувы, 2. Кызыл: Тувинское книжное издательство.",
+   "year_col": "",
+   "N": "7"
+  },
+  {
+   "i": 74,
+   "problem": "junk",
+   "detail": "A parenthetical editorial note about Tsend 2024 and Cengiz 2015 is attached to the reference.",
+   "n_refs": 1,
+   "ref": "Alyılmaz, Cengiz 2019. Çin Halk Cumhuriyeti'ndeki (Kök)Türk Harfli Yazıtlar . (book; Tsend 2024 cites the same corpus as 'Cengiz 2015')",
+   "year_col": "2019",
+   "N": "7"
+  },
+  {
+   "i": 81,
+   "problem": "malformed",
+   "detail": "Reference starts with the year and lacks the author, so it begins mid-reference.",
+   "n_refs": 1,
+   "ref": "2006. Раҳмонов Н., Матбобоев Б. Ўзбекистоннинг кўҳна туркий-рун ёзувлари . Илми-оммабоп нашр. Тошкент: Фан, 2006. С. 16–17. ◦",
+   "year_col": "2006",
+   "N": "6"
+  },
+  {
+   "i": 92,
+   "problem": "malformed",
+   "detail": "Author and title are unrecognisable (\"Bind I.\" with no title), leaving only a place and page range.",
+   "n_refs": 1,
+   "ref": "Bind I. 1917. København, 1917–1918 . Pp. 1–28. ◦",
+   "year_col": "1917",
+   "N": "5"
+  },
+  {
+   "i": 94,
+   "problem": "encoding",
+   "detail": "The word \"Altertümer\" begins with a Cyrillic А instead of Latin A, a garbled character.",
+   "n_refs": 1,
+   "ref": "Heikel H. T. 1918. Аltertümer aus dem Tale des Talas in Turkestan . Travaux ethnographiques. Т. VII. 1918. Taf. XXII–XXIV. ◦",
+   "year_col": "1918",
+   "N": "5"
+  },
+  {
+   "i": 98,
+   "problem": "merged",
+   "detail": "Two references run together: \"Rіntchen B. 1968...\" followed by \"Yutaka Yoshida, Takao Moriyasu...\" (Sevrey Inscription, 1999).",
+   "n_refs": 2,
+   "ref": "Rіntchen B. 1968. Les dessigns pictographiques et les inscriptions sur les rochers et sur les steles en Mongolie . Corpus Scriptorum Mongolorum Instituti Linguae et Litterarum Academiae Scientiarum Reipublicae Populi Mongolici. Tom. 16, Fasc. 1, Улаанбаатар, 1968. Р. 42. Yutaka Yoshida, Takao Moriyasu, Akio Katayama. Sevrey Inscription. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 225–227. ◦",
+   "year_col": "1968",
+   "N": "5"
+  },
+  {
+   "i": 100,
+   "problem": "other",
+   "detail": "The year column is empty and the reference text contains no year, so the bibliographic year is missing.",
+   "n_refs": 1,
+   "ref": "Thomsen W. . Une inscription de la trouvaille d’or de Nagy-Szent-Miklós (Hongrie) . Historisk-filologiske Meddelelser udgivne af det Kgl. Danske Videnskabernes Selskab. ◦",
+   "year_col": "",
+   "N": "5"
+  },
+  {
+   "i": 108,
+   "problem": "malformed",
+   "detail": "Reference begins with stray fragments \". a .\" and has an empty year column though the text gives 1963 a.",
+   "n_refs": 1,
+   "ref": ". a . Батманов, Игорь Алексеевич, Кунаа, Александр Чайбарович 1963 a. Памятники древнетюркской письменности тувы, 1. Кызыл: Тувинское книжное издательство.",
+   "year_col": "",
+   "N": "4"
+  },
+  {
+   "i": 124,
+   "problem": "merged",
+   "detail": "Kljashtorny 1978 entry runs into a second reference starting 'Ринчэн Б. Монгол нутаг дахь хадны бичээс', with its own publication details.",
+   "n_refs": 2,
+   "ref": "Кляшторный С. Г. 1978. Наскальные рунические надписи Монголии (Тэс, Гурвалжин-Ула, Хангита-хат, Хэнтэй) . Тюркологическая сборник 1975. Москва, 1978. С. 151–159 Ринчэн Б. Монгол нутаг дахь хадны бичээс, гэрэлт хөшөөний зүйл. Corpus Scriptorum Mongolorum. Les pessings pictographiques et les inscriptions sur les pochers et sur les en Mongolie. Tomus XVI, fasc. I. Улаанбаатар, 1968. 37 талд. ◦",
+   "year_col": "1978",
+   "N": "4"
+  },
+  {
+   "i": 128,
+   "problem": "malformed",
+   "detail": "Entry begins with the bare year and has no author name before the title.",
+   "n_refs": 1,
+   "ref": "1940. Orkun Hüseyin Namık . Eski Türk Yazıtları. III. Cilt. İstanbul: Alâeddin Kıral Basımevi. 1940. s. 79–85. ◦",
+   "year_col": "1940",
+   "N": "3"
+  },
+  {
+   "i": 132,
+   "problem": "malformed",
+   "detail": "Entry has editor names and a publisher but no title, so it is a stray fragment.",
+   "n_refs": 1,
+   "ref": "Aydın E., Ölmez M., Kaçalin M. S., Zieme P. 2011. (eds.). İstanbul: İstanbul Büyükşehir Belediyesi, 2011 . S. 459–471. ◦",
+   "year_col": "2011",
+   "N": "3"
+  },
+  {
+   "i": 144,
+   "problem": "malformed",
+   "detail": "Entry is just 'Radloff W.' with no year, title or publication details.",
+   "n_refs": 1,
+   "ref": "Radloff W. ◦",
+   "year_col": "",
+   "N": "3"
+  },
+  {
+   "i": 166,
+   "problem": "merged",
+   "detail": "Two references run together: the Levin 2007 Lena-Baikal article (Karadeniz, 2014) and the Yakutia historical-cultural atlas entry starting 'Якутия: историко-культурный атлас'.",
+   "n_refs": 2,
+   "ref": "Левин Г. Г. 2007. Ленско-Прибайкальские рунические надписи // Karadeniz (Black Sea-Черное Море) . Yıl 6. Sayı 21. 2014. S. 13–23. Якутия: историко-культурный атлас. Москва: Изд-во Ферия, 2007. С. 449. ◦",
+   "year_col": "2007",
+   "N": "3"
+  },
+  {
+   "i": 168,
+   "problem": "malformed",
+   "detail": "Entry starts with a stray volume label 'Часть I.' and has no author or title.",
+   "n_refs": 3,
+   "ref": "Часть I. 2002. Горно-Алтайск: ГАГУ, 2002 . C. 32–45. ◦",
+   "year_col": "2002",
+   "N": "3"
+  },
+  {
+   "i": 169,
+   "problem": "malformed",
+   "detail": "Entry starts with a stray volume label 'Часть I.' and has no author or title.",
+   "n_refs": 3,
+   "ref": "Часть I. 2009. Кызыл: «Аныяк», 2009 . С. 40–47. ◦",
+   "year_col": "2009",
+   "N": "3"
+  },
+  {
+   "i": 171,
+   "problem": "malformed",
+   "detail": "Entry has an author and year but no recognisable title, only a translator note '(Çev.)'.",
+   "n_refs": 2,
+   "ref": "Akın H. 1988. (Çev.). Ankara: Türk Tarih Kurumu, 1988 . S. 57–76. ◦",
+   "year_col": "1988",
+   "N": "2"
+  },
+  {
+   "i": 182,
+   "problem": "malformed",
+   "detail": "Entry starts with 'Cilt I.' and has no author or title, so it is a fragment split from its reference.",
+   "n_refs": 2,
+   "ref": "Cilt I. 2017. İstanbul: Uluslararası Türk Akademisi, 2017 . S. 1185–1196. ◦",
+   "year_col": "2017",
+   "N": "2"
+  },
+  {
+   "i": 183,
+   "problem": "malformed",
+   "detail": "Entry starts with 'Cilt I.' and has no author or title, so it is a fragment split from its reference.",
+   "n_refs": 2,
+   "ref": "Cilt I. 2018. Ankara: Kesit Yayınları, 2018 . S. 466–468. ◦",
+   "year_col": "2018",
+   "N": "2"
+  },
+  {
+   "i": 208,
+   "problem": "merged",
+   "detail": "Orhun 1986 entry runs together with four further Osawa/Katayama references about Ongi, starting with 'Osawa Takashi, Katayama Akio. Site of Ongi'.",
+   "n_refs": 4,
+   "ref": "Orhun H. N. 1986. Eski Türk Yazıtları . Ankara: Türk Tarih Kurumu basimevi, 1986. S. 127–132. Osawa Takashi, Katayama Akio. Site of Ongi. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 126–128. Osawa Takashi. Ongi Inscription. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 129–136; Plate 3a, 3b, 3c. Osawa Takashi. Site and Inscription of Ongi revised. On the basis of rubbing of G. Ramstedt and our field works of Mongolia. Türk Dilleri Araştırmaları. No 18. 2008. Pp. 253–322. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 126–136. ◦",
+   "year_col": "1986",
+   "N": "2"
+  },
+  {
+   "i": 210,
+   "problem": "truncated",
+   "detail": "Radlov entry stops mid-title after 'Издан по поручению Императорской Академии наук В. В.' with no year or publisher.",
+   "n_refs": 1,
+   "ref": "Радлов В. В. . Труды Орхонской экспедиции . Атлас древностей Монголии. Издан по поручению Императорской Академии наук В. В. ◦",
+   "year_col": "",
+   "N": "2"
+  },
+  {
+   "i": 220,
+   "problem": "merged",
+   "detail": "Ramstedt 1913 entry has a Moriyasu 'Site and Inscription of Sine-Usu' 1999 reference appended to it, starting with 'Takao Moriyasu.'",
+   "n_refs": 2,
+   "ref": "Ramstedt G. J. 1913. Zwei uigurische Runeninschriften in der Nord-Mongolei . Journal de la Societe Finno-Ougrienne. XXX-3. Helsingfors, 1913. 63 p., +3 pis. Takao Moriyasu. Site and Inscription of Sine-Usu. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 177–195. ◦",
+   "year_col": "1913",
+   "N": "2"
+  },
+  {
+   "i": 205,
+   "problem": "junk",
+   "detail": "Bracketed editorial note '(title not verified)' is attached in the title position.",
+   "n_refs": 1,
+   "ref": "Nevskaya, I.; Tybykova, L.; Vavulin, M.; et al. 2018. New readings of Tuekta-V and Bichiktu-Boom-III (title not verified) . Turkic Languages 22 (2018)",
+   "year_col": "2018",
+   "N": "2"
+  },
+  {
+   "i": 222,
+   "problem": "junk",
+   "detail": "Bracketed editorial placeholder '[article on the Old Turkic runic inscriptions ...; exact title not captured]' replaces the actual title.",
+   "n_refs": 1,
+   "ref": "Rogozhinsky, A. E.; Tishin, V. V. 2018. [article on the Old Turkic runic inscriptions Kulzhabasy I and II; exact title not captured] . Археология Казахстана archeokz.com ↗ OA",
+   "year_col": "2018",
+   "N": "2"
+  },
+  {
+   "i": 224,
+   "problem": "junk",
+   "detail": "Bracketed note '(title not captured; on CEEOL)' is attached in the title position.",
+   "n_refs": 1,
+   "ref": "Saldzhiev, Hristo 2023. Caucasian and Semitic Influences in the Early Medieval Bulgarian “Runic Inscriptions” . journal of the Institute for Bulgarian Language, BAS (title not captured; on CEEOL) 62(1): 32–49 ceeol.com ↗",
+   "year_col": "2023",
+   "N": "2"
+  },
+  {
+   "i": 241,
+   "problem": "junk",
+   "detail": "Trailing heading text \"3.2. BEDIZ-TAŞHEYKELDEKI YAZIT\" is attached to the reference.",
+   "n_refs": 2,
+   "ref": "Useev N. 2021. Talas’ta Yeni Bulunan Bala-Çıçkan Yazıtı ve Talas VI Yazıtının Yeniden Anlamlandırılması . VIII. Uluslararası Türk Dili Kurultayı Bildirileri. Ankara: TDK Yayınları, 2021. S. 2237–2247. 3.2. BEDIZ-TAŞHEYKELDEKI YAZIT ◦",
+   "year_col": "2021",
+   "N": "2"
+  },
+  {
+   "i": 251,
+   "problem": "malformed",
+   "detail": "The title is reduced to the word \"Крадин\" with no recognisable title of the cited work.",
+   "n_refs": 2,
+   "ref": "Базаров, Н. Н. 2018. Крадин . Т. 2. Улан-Удэ: Изд-во БНЦ СО РАН, 2018. С. 120–124. ◦",
+   "year_col": "2018",
+   "N": "2"
+  },
+  {
+   "i": 265,
+   "problem": "encoding",
+   "detail": "Cyrillic and Latin look-alike letters are mixed inside words (e.g. \"Кляштoрный\", \"Стeлы\", \"Зoлoтoгo\").",
+   "n_refs": 2,
+   "ref": "Кляштoрный С. Г. 1976. Стeлы Зoлoтoгo Oзeрa (к дaтирoвкe Енисeйских руничeских пaмятникoв) // Тюркoлoгия . Лeнингрaд: Нaукa, 1976. С. 258–267. ◦",
+   "year_col": "1976",
+   "N": "2"
+  },
+  {
+   "i": 269,
+   "problem": "truncated",
+   "detail": "The reference ends mid-sentence at \"Под ред. В. И.\" and also has an empty year field.",
+   "n_refs": 2,
+   "ref": "Кызласов И. Л. . Рунические надписи горы Туран на Среднем Енисее // Изучение историко-культурного наследия народов Южной Сибири . Выпуск 5. Сборник научных трудов. Под ред. В. И. ◦",
+   "year_col": "",
+   "N": "2"
+  },
+  {
+   "i": 277,
+   "problem": "merged",
+   "detail": "Three references are run together: \"Мөнхтулга Р. 2019...\", \"Мұсабаев Ғ. Көне тілдің...\", and \"Мырза Әли. Күлтегін...\".",
+   "n_refs": 3,
+   "ref": "Мөнхтулга Р. 2019. Тоньюкукийн гэрэлт хөшөөний бичээсийн äšir хэмээх нэрийн тухай . Ази судлал. Олон улсын эрдэм шинжилгээний тавдугаар хурал. Vol. V. Ulaanbaatar, 2019. 633–637 талд. Мұсабаев Ғ. Көне тілдің көрікті қазынасы. Жұлдыз. № 3. 1968. С. 158–160. Мырза Әли. Күлтегін (көркем аудармасы). Таң-Шолпан. № 2. 2001. 17–25 бб. ◦",
+   "year_col": "2019",
+   "N": "2"
+  },
+  {
+   "i": 278,
+   "problem": "merged",
+   "detail": "Three references are run together: \"Новгородова Э.А. 1981...\", \"Орхон-Енисей тексттери. Фрунзе, 1982\", and \"Поэзия древних тюрков VI-ХII вв.\".",
+   "n_refs": 3,
+   "ref": "Новгородова Э.А. 1981. Памятники изобразительного искусства древнетюркского времени на территории МНР. Тюркологический сборник 1977 . Москва, 1981. С. 203–218. Орхон-Енисей тексттери. Фрунзе, 1982. С. 52–69. Поэзия древних тюрков VI-ХII вв. ◦",
+   "year_col": "1981",
+   "N": "2"
+  },
+  {
+   "i": 282,
+   "problem": "truncated",
+   "detail": "Reference ends mid-citation after the editor initial \"Б. В.\" with the rest of the editor list and page range missing.",
+   "n_refs": 1,
+   "ref": "Тишин В. В. 2018. К прочтению двух древнетюркских рунических надписей на пряслицах с территории Прибайкалья // Древние культуры Монголии, Байкальской Сибири и Северного Китая: мат-лы IX междунар . конф. (г. Улан-Удэ, 10–14 сентября 2018 г.): в 2 т. / отв. ред. Б. В. ◦",
+   "year_col": "2018",
+   "N": "2"
+  },
+  {
+   "i": 288,
+   "problem": "merged",
+   "detail": "Entry holds two references: the 1995 Kazakh translation by Aydarov, then a second Aydarov 1990 work starting \"Айдаров Ғ. Орхон ескерткіштерінің тексі\".",
+   "n_refs": 2,
+   "ref": "1995. Айдаров Ғ . Күлтегін ескерткіші. Тәржімесі. Алматы, 1995. 168–183 бб. Айдаров Ғ. Орхон ескерткіштерінің тексі. Алматы, 1990. 228 б. ◦",
+   "year_col": "1995",
+   "N": "1"
+  },
+  {
+   "i": 290,
+   "problem": "junk",
+   "detail": "Entry is a curatorial note about an unpublished inscription and publication ethics, not a bibliographic reference.",
+   "n_refs": 1,
+   "ref": "2021. İlk defa yayımlanmaktadır . Yazıtı bulan A. Abdıkanova, 2021 yılında bu yazıt hakkında bize bilgi vermiş ve diğer bilim adamları ile birlikte yayımlama teklifinde bulunmuştu. Ancak bugüne kadar yayımlanmamıştır. 2021 yılında ‘Kırgızistan’daki Kaya Tasvirlerinde Geleneksel Oyun ve Sporlar’ adlı proje kapsamında Isık-Göl’de yaptığımız saha araştırmaları sırasında yazıtı yerinde görme ve inceleme fırsatında bulunmuştuk. Ancak yazıt, kaşifi tarafından yayımlanmadığı için burada çizim ve resimlerini vermenin bilimsel etik açısından uygun olmadığını düşündük. Bunun yanı sıra haberdar olduğumuz, üstelik yerinde incelediğimiz yazıtı da bugüne kadar bulunan Köktürk harfli yazıtların tamamının katalogunu yapmaya çalıştığımız bu çalışmaya almamayı doğru görmedik. ◦",
+   "year_col": "2021",
+   "N": "1"
+  },
+  {
+   "i": 318,
+   "problem": "junk",
+   "detail": "Entry runs into a long discussion of Talas inscriptions with footnotes and inscription drawings, far beyond a single bibliographic reference.",
+   "n_refs": 1,
+   "ref": "Aniçkov, D. 1899. Gastev ile beraber bulmuştur 6 . Söz konusu yazıt bugünkü Talas İli topraklarında, Talas şehrinden 8 km güney-doğuda yer alan Ayırtam-Oy arazisinde bulunmuştur. Kırgızistan’daki Eski Türk bitig yazıtlarının ilk yayını – 5 Каллаур В. А. Новая археологическая находка в Аулиатинском уезде. Записки Восточного отделения Императорского Русского археологического общества (ЗВОРАО). Т. 11. 1897–1898. СПб., 1899. C. 265–271. 6 Каллаур В. А. Камень с древнетюркской надписью из Аулиеатинского уезда. Записки Восточного отделения Императорского Русского археологического общества (ЗВОРАО). Т. 11. 1897–1898. СПб., 1899. C. 79–83. Talas I ve Talas II yazıtı hakkında V.V. Radloff 7 ve okuma P.Meloriyanskiy 8 incelemeler yapımıştır. Talas I yazıtının çizmesi. V. A Kallaur, 1896. Talas II yazıtının çizmesi. V. A Kallaur, 1896. Sonra, Türkestan Ülkesinde arkeolojik kazı çalışmalarında bulunan Finn-Ugor heyetinin Baron Carl Munck, Otto Donner, Heikki Johaness Heikel9 (1898) araştırmalar yaptılar ve Talas I-V yazıtların araştırdılar. Bunların yayınlarına dayaranak Julius Nemet 10 Talas I-V yazıtların transkripsyonu ve almanca çevirimlerin yayınladı. Talas I-V yazıtları çizmeleri. Finn-Ugor heyetinin araştırmaları. 1898. 7 Радлов В. В. Разбор древнетюрской надписи на камне, найденном на урочище Аиртам-ой в Кенколькой волости Аулитеатинского уезда. Записки Восточного отделения Императорского Русского археологического общества (ЗВОРАО). Т. 11. 1897–1898. СПб., 1899. С. 85–86. 8 Мелиоранский П. По поводу новой археологической находки в Аулиеатинском уезде. Записки Восточного отделения Императорского Русского археологического общества (ЗВОРАО). Т. 11. 1897–1898. СПб., 1899. С. 271–272. 9 Heikel H. J. Altertümer aus dem tale des Talas in Turkestan. Soviete Finno-Ougrienne. Kansatieteellisiä julkaisuja VII. Helsinki, 1918. Pp. 9, 16, 47. 10 Nemet J. Die Köktürkischen Grabinschriften aus dem Tale des Talas in Turkestan. Körösi Csoma –Archivium. Vol. II. Budapest 1926-1932. authorized print by E.I. Brill, Leiden, 1967. Pp. 134–148. Talas yazıtlarının ilmi araştırmaları hakkında 1936 yılı M.E.Masson11 genel bilgileri yayınladı. Daha sonra S. E. Malov 1936 yılına kadar Talas bölgesinde bulunan yazıtlara I, II, III şekinde numara vererek yayımlamıştır 12, S. E. Malov, daha sonra Kırgızistan’daki yazıtları ayrıca ele almıştır13. Aynı yıla kadarki Talas Yazıtları H. N. Orkun’un Eski Türk Yazıtları ile ilgili çalışmasında da yer almıştır14. Sonraki dönemlerinde Talas Yazıtları İ. A. Batmanov’un çalışmasında da verilmiştir15. D.D. Vasileyev Kuzey Kırgıstan’daki Talas -I-XIII yazıtları hakkında bilgi ve bulunduğu yer haritasın vermiştir16. Kuzey Kırgıstan’daki Talas -I-XII yazıtların bulunduğu yer haritası. D.D. Vasileyev çiz ◦",
+   "year_col": "1899",
+   "N": "1"
+  },
+  {
+   "i": 321,
+   "problem": "other",
+   "detail": "Page range \"Pp. 685–636\" is reversed and implausible for the article.",
+   "n_refs": 1,
+   "ref": "Arlotto A. 1970. Old Turkic Oracle Books . Monumenta Serica. Vol. 29. 1970– 1971. Pp. 685–636. ◦",
+   "year_col": "1970",
+   "N": "1"
+  },
+  {
+   "i": 325,
+   "problem": "merged",
+   "detail": "Holds Aurel (1906), Bayat (IRK BİTİG), and Bazin L. references run together, plus a British Library link; first words \"Aurel S. M.\", \"Bayat F.\", \"Bazin L.\".",
+   "n_refs": 3,
+   "ref": "Aurel S. M. 1906. Explorations in Central Asia, 1906–8 . The Geographical Journal. Vol. 34. No. 1. 1909. Pp. 5–36 Bayat F. IRK BİTİG Metninin Poetik Yapısı. Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi. Sayı 4. 2006. S. 39–65. British Library, Dunhuang Mogao (Ch.0033/Ch.10.VI.20) http://idp. bl.uk/database/ooscroll_h.a4d?uid=612556778;bst=1;recnum=2941;index=1 ;img=1 Bаzin L., J. ◦",
+   "year_col": "1906",
+   "N": "1"
+  },
+  {
+   "i": 343,
+   "problem": "junk",
+   "detail": "After the Abdiev reference ends, a section heading and rock-inscription description from another source are attached.",
+   "n_refs": 1,
+   "ref": "Абдиев Т. К., Табалдиев К. Ш. 2020. Новая находка: тюркская руническая надпись на хуме из Саргаты . Тюрко-монгольский мир в прошлом и настоящем. Тезисы четвертой международной научной конференции. Санкт-Петербург, 2020. C. 7–8. 3.4. KAYA YAZITLARI Kırgızistan’daki en çok kaya yazıtı Koçkor bölgesinde bulunmuştur. Kara-Suu adlı köyün güney-batısında bulunan Kök-Say, Töö-Karın, Böyrök-Bulak gibi mevkiilerde toplam 23 yazıt buunmuştur. Talas İli’ndeki kaya yazıtlarının büyük bir kısmı, netleştirirsek 6 yazıt Çaçıkey nehrinine yakın bir yerde yer almaktadır. Bundan başka Terek-Say ve Kulan-Say dağlarında da vardır. Isık-Göl İli’ndeki 5 kaya yazıtının dördü bir yerde, Çiyin-Taş adlı dağda bulunmuştur. ◦",
+   "year_col": "2020",
+   "N": "1"
+  },
+  {
+   "i": 346,
+   "problem": "merged",
+   "detail": "Holds the 1963 Aydarov reference and a second Aydarov 1983 reference (\"Айдаров Ғ. Онгин ескерткіші\") run together.",
+   "n_refs": 2,
+   "ref": "Айдаров Г. 1963. О языке памятника Кутлуг-кагана . Известия АН КазахССР. Серия общественных наук. Вып. 6. Алма-Ата, 1963. С. 81–88. Айдаров Ғ. Онгин ескерткіші. Ескі түркі жазба ескерткіштері туралы зерттеулер. Алматы, 1983. 127–161 бб. ◦",
+   "year_col": "1963",
+   "N": "1"
+  },
+  {
+   "i": 363,
+   "problem": "malformed",
+   "detail": "Stray fragment 'Даваацэрэн)' sits in the title position, so the title is unrecognisable.",
+   "n_refs": 1,
+   "ref": "Анхсанаа, Б. 2013. Даваацэрэн) . Улаанбаатар: Соёлын өвийн төв, 2013. 86 х. ◦",
+   "year_col": "2013",
+   "N": "1"
+  },
+  {
+   "i": 368,
+   "problem": "merged",
+   "detail": "A Barnett handlist entry with no year runs into a second reference starting 'Bazin L., Hamilton J.'.",
+   "n_refs": 2,
+   "ref": "Barnett L. D. . British museum handlist only . London: Unpublished, No date Bazin L., Hamilton J. Un manuscrit chinois et turc runiforme de Touen– Houang. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 369,
+   "problem": "merged",
+   "detail": "Barnett handlist entry runs into a second reference starting 'Thomsen V. Dr. M. A. Stein's Manuscripts'.",
+   "n_refs": 2,
+   "ref": "Barnett L. D. 1912. British museum handlist only . London: Unpublished, No date Thomsen V. Dr. M. A. Stein’s Manuscripts in Turkish «Runic» Script from Miran and Tun–huang. Journal of the Royal Asiatic Society. Vol. 44, Issue 1. 1912. Pp. 181–227. ◦",
+   "year_col": "1912",
+   "N": "1"
+  },
+  {
+   "i": 370,
+   "problem": "merged",
+   "detail": "Barnett entry runs into Bang's Türkische Turfan Texte reference, then into a Räsänen 1936 reference.",
+   "n_refs": 3,
+   "ref": "Barnett L. D. 1934. British museum handlist only . London: Unpublished, No date W. Bang in Verbindung mit Dr. A. von Gabain und Dr. G. R. Rachmati. Türkische Turfan Texte VI: Das buddhistische Sûtra Säkiz Yükmäk. Berlin: Verlag der Akademie der Wissenschaften, 1934. Pp.8–9. Räsänen M. Zu dem türkischen Runenschrifteintrag in der uigurischen Übersetzung des buddhistischen Sūtra Säkiz Jükmäk. Helsinki: Societas Orientalis Fennica, 1936. Pp.2–3. ◦",
+   "year_col": "1934",
+   "N": "1"
+  },
+  {
+   "i": 373,
+   "problem": "junk",
+   "detail": "Section heading '2.9. GÜMÜŞ TASLARDAKİ METİNLER' is attached to the end of the reference.",
+   "n_refs": 1,
+   "ref": "Battulga Ts. 2016. Altın adam yazıtı . Moğolistanda Türk ayak izleri. Turkic footprintins in Mongolia.Ulaanbaatar, 2016. S.102–107. 2.9. GÜMÜŞ TASLARDAKİ METİNLER ◦",
+   "year_col": "2016",
+   "N": "1"
+  },
+  {
+   "i": 385,
+   "problem": "merged",
+   "detail": "Bazylkhan 2011 entry runs into a list of about seven further references starting 'de la Vaissiéré Étienne' and continuing through Maue, Qurčabaγatur and Vovin.",
+   "n_refs": 8,
+   "ref": "Bazylkhan N. 2011. Unknown Stone Stelas from Mongolia with Brahmi Inscriptions from Ancient India . India and Kazakhstan. Silk Road Synergy Continues. New Delhi, Academic Excellence, 2011. Pp. 71–77. de la Vaissiéré Étienne. The Historical Context to the The Khüis Tolgoi Inscription. Journal Asiatique. Vol. 306, issue 2. 2018. Pp. 315–319. Diyarbekirli Nejat. Orhundan geliyorum. Türk Kültürü. Sayı: 189-199. 1979. S. 1-64. Maue Dieter, Ölmez Mehmet, de La Vaissière Étienne, Vovin Alexander. Earliest inscriptions from the Mongolian Steppe // 60th Meeting of the Permanent International Altaistic Conference. August 27 – September 1, 2017. Székesfehérvár, Hungary. Book of Abstracts edited by Akos Bertalan Apatoczky. Budapest, 2017. Pp. 30–32. Maue Dieter. The Khüis Tolgoi Inscription: Signs and Sounds. Journal Asiatique. Vol. 306, issue 2. 2018. Pp. 91–301. Qurčabaγatur Solungγud. Dr. Elias Verlag Imofif e. v., Köln Meine Mongolische Ablesung der Khüis-Tolgoi Inschriften aus der Mongolei (zusammenfassung des vortrags). Revival of Identity and Cultural Heritage: Turkic Language from Past to Future International Forum (Paris, April 30, 2018). Proceedings of the International Forum, UNESCO Headquarters, Room IX, Paris, 2018. Astana: Gilim, 2018. Pp. 31–33. Qurčabaγatur Solungγud. 1400 jil-ün emüneki ebüge mongγol kele. Küyisü toluγai-yin bičigesü (HT1)-yin sudulul. Elias Verlag IMoFiF e.V. Cologne, Germany, 2019. 380 х. Vovin Alexander. An Interpretation of the The Khüis Tolgoi Inscription. Journal Asiatique. Vol. 306. 2. 2018. Pp. 303–313. https://bitig.kz/?mod=1&tid=1&oid=3&lang=k ◦",
+   "year_col": "2011",
+   "N": "1"
+  },
+  {
+   "i": 388,
+   "problem": "malformed",
+   "detail": "Entry is only 'Bemmann, H.' with no title, venue or year.",
+   "n_refs": 1,
+   "ref": "Bemmann, H. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 393,
+   "problem": "malformed",
+   "detail": "Entry gives a museum shelfmark with no recognisable author or title, and the year column is empty.",
+   "n_refs": 1,
+   "ref": "British Museum Or. . 8212 (78), et (79) . Turcica. No. 4. Pp. 25–42. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 412,
+   "problem": "year",
+   "detail": "Year column says 2011, but the text gives 2011–2012 and the volume date 2013.",
+   "n_refs": 1,
+   "ref": "Смагулов Е. А., Ержигитова А. А. 2011. Цитадель древнего Туркестана: некоторые итоги археологического изучения . 2011–2012. Известия НАН РК. Серия общественных и гуманитарных наук. Вып. 3 (289). 2013. С. 82–100. ◦",
+   "year_col": "2011",
+   "N": "1"
+  },
+  {
+   "i": 420,
+   "problem": "truncated",
+   "detail": "Reference is cut off after the title fragment 'Ул' with no year or publisher, and the year column is empty.",
+   "n_refs": 1,
+   "ref": "Сэр-Оджав Н. . Эртний Түрэгүүд (VI–VIII зуун) . Ул ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 425,
+   "problem": "merged",
+   "detail": "Sér-Odzhav 2003 entry runs into Alyılmaz 'On the Bugut Inscription', Bazin 'Turcs et Sogdiens' and Esin 'Taspar Kağan', so it holds 4 references starting with 'Сэр-Оджав Н.', 'Alyılmaz Cengiz', 'Bazin Louis', 'Esin Emel'.",
+   "n_refs": 4,
+   "ref": "Сэр-Оджав Н. 2003. Эрдэм шинжилгээний өгүүлэл, илтгэлийн эмхэтгэл . Улаанбаатар хот, 2003. 343 х. Alyılmaz Cengiz. On the Bugut Inscription and Mausoleum Complex. Ērān ud Anērān. Webfestschrift Marshak, Transoxiana. Journal Libre de Estudios Orientales. Compareti, Raffetta, Scarcia – Editors. Electronic Version (October 2003) - Updated August 2006 http://www.transoxiana.org/ Eran/Articles/alyilmaz.html Bazin Louis. Turcs et Sogdiens: Les Enseignements de L’Inscription de Bugut (Mongolie), Mélanges Linguistiques Offerts à Émile Benveniste. Collection Linguistique, publiée par la Société de Linguistique de Paris, LXX. Paris, 1975. Рp. 37–45. Esin Emel. M. V–VII Asırlardan Târihî ve Arkeolojik Malzeme Işığında Taspar Kağan’ın (M. 572–81) Kültür Çevresi. Türk Kültürü Araştırmaları. XXIII, 1–2. Ankara, 1985. S. 230–243. ◦",
+   "year_col": "2003",
+   "N": "1"
+  },
+  {
+   "i": 430,
+   "problem": "merged",
+   "detail": "Dobrovits entry holds 3 references, starting with 'Dobrovits M.', 'Erdal Marcel' and 'Memoria saecularis Sakari Pälsi'.",
+   "n_refs": 3,
+   "ref": "Dobrovits M. 2001. Ongin yazıtını tahlile bir deneme . Türk Dili Araştırmaları Yıllığı Belleten 2001. S. 147–150. Erdal Marcel. Ongin yazıtı. Orhon Yazıtlarının Bulunuşundan 120 Yıl Sonra Türklük Bilimi ve 21. Yüzyıl konulu 3. Uluslararası Türkiyat Araştırmaları Sempozyumu, 2010. S. 363–372. Memoria saecularis Sakari Pälsi. Aufzeichnungen von einer Forschungreise nach der Nordlichen Mongolei im Jahre 1909 nebst Bibliographien. Helsingfors, 1982. Pp.130-131. ◦",
+   "year_col": "2001",
+   "N": "1"
+  },
+  {
+   "i": 404,
+   "problem": "malformed",
+   "detail": "Entry has no author or title, only fragments such as 'Cilt I. 2023. Sayı 3'.",
+   "n_refs": 1,
+   "ref": "Cilt I. 2023. Sayı 3 . 2023. S. 615–630. ◦",
+   "year_col": "2023",
+   "N": "1"
+  },
+  {
+   "i": 437,
+   "problem": "junk",
+   "detail": "Text is a quoted passage from a scholarly article discussing an inscription, not a bibliographic reference.",
+   "n_refs": 1,
+   "ref": "Dolayısıyla İ.L. 2012. Kızlaov gibi alanın önde gelen bilim adamları tarafından değerlenidirilmiştir . Bundan dolayı bu çalışmamıza almayı doğru bulduk. Türkiye’de bugüne kadar Eski Türk bitig yazıtı olması mümkün denilen tek bir yazıt yayımlanmıştır. İ. Şahin tarafından kaleme alınan ‘İçel/ Gülnar’da Eski Türklere Ait Yeni Tespit Edilmiş Epigrafik Belgeler: Tanitimi Ve Ön Değerlendirmesi // TÜBAR-XXXI-/2012-Bahar, s. 275- 300’ adlı makalede yazıt olması muhtemel denilen 3 harflik yazıt, bize göre Eski Türk bitig yazıtı olması yüksek bir ihtimalle mümkündür. Dolayısıyla bu çalışmamızda yazıt olarak ele almayı uygun gördük. ◦",
+   "year_col": "2012",
+   "N": "1"
+  },
+  {
+   "i": 447,
+   "problem": "other",
+   "detail": "The year column is empty and the reference text itself gives no year, so the entry lacks its publication year.",
+   "n_refs": 1,
+   "ref": "Erdal M. . Futher notes on the Irq bitig . Turkic Languages. No. 1. Pp. 63– 100. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 482,
+   "problem": "encoding",
+   "detail": "Author name and title contain Cyrillic look-alike letters (е, а) in a Latin-script reference, and the year is missing.",
+   "n_refs": 1,
+   "ref": "Hаmilton R. . Un mаnuscrit chinois et turc runiforme de Touen– houаng. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 484,
+   "problem": "truncated",
+   "detail": "Title ends mid-phrase at 'historic' with no remaining title, year or publication details.",
+   "n_refs": 1,
+   "ref": "Hayashi T., Moriyasu T. . Site of Shivet-Ulaan, Shivet-Ulaan Inscription . Provisional report of researches on historic ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 512,
+   "problem": "junk",
+   "detail": "A section heading '5.1.3. KUBAN YAZITLARI' is appended to the end of the reference.",
+   "n_refs": 1,
+   "ref": "Kljaštornyi S. G., Vasari I. A. 1987. A Runic Inscription on a Bull-Scull from the Volge Region . Between the Danube and the Caucasus. Budapest, 1987. 5.1.3. KUBAN YAZITLARI ◦",
+   "year_col": "1987",
+   "N": "1"
+  },
+  {
+   "i": 513,
+   "problem": "merged",
+   "detail": "Seven separate references run together, starting with 'Klyashtorniy' (1999), 'Moriyasu Takao, Hayashi Toshio', 'Osawa Takashi', 'Provisional report', 'Qurčabaγatur', 'Roux Jean Paul' and 'Sertkaya Osman Fikri'.",
+   "n_refs": 7,
+   "ref": "Klyashtorniy S. G., Livshits V. A. 1999. The Sogdian Inscription of Bugut Revised . Acta Orientalia Academiae Hungaricae. XXVI, 1. 1972. Pp. 69–102. Moriyasu Takao, Hayashi Toshio. Takao Moriyasu and Ayudai Ochir (eds.). Site of Bugut. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp.121. Osawa Takashi. Batı Göktürk Kağanlığı’ndaki Aşinaslı Bir Kağan’ın Şeceresine Ait Bir Kaynak. Türkler. C. II. Ankara, 2002. Pp. 79–88. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 121–125. Qurčabaγatur Solungγud L. 1400 jil-ün emüneki ebüge mongγol kele. Küyisü toluγai-yin bičigesü (HT1)-yin sudulul. Elias Verlag IMoFiF e.V. Cologne. Germany, 2019. 380 p. Roux Jean Paul. Les Inscriptions de Bugut et de Tariyat sur la religion des Turcs. Studia Turcologica. Memoriae Alexii Bombaci Dicata. Napoli, 1982. Pp. 451–461. Sertkaya Osman Fikri., Alyılmaz Cengiz., Battulga Tsendiyn. Moğolistan’daki Türk anıtlari projesi albümü. Ankara: TİKA, 20 ◦",
+   "year_col": "1999",
+   "N": "1"
+  },
+  {
+   "i": 515,
+   "problem": "merged",
+   "detail": "Klyashtorny's 1985 Tes Inscription reference is followed by a second reference starting 'Takashi Oozawa. Tes Inscription.'",
+   "n_refs": 2,
+   "ref": "Klyashtorny S. G. 1985. The Tes Inscription of the Uighur Bogu Qaghan . Acta Orientalia Academiae Scientiarum Hungaricae. Tomus XXXIX (1). Budapest, 1985. Pp. 137–156, +5 pis Takashi Oozawa. Tes Inscription. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 158–167. ◦",
+   "year_col": "1985",
+   "N": "1"
+  },
+  {
+   "i": 523,
+   "problem": "merged",
+   "detail": "Kotwicz 2015 entry runs into a second reference by Mert Osman (Köli-Çor, 2015); also the 1928 date conflicts with the 2015 year.",
+   "n_refs": 2,
+   "ref": "Kotwicz, W., Samoilovitch A. 2015. Le monument turc d’ Ikhe-khuchotu en Mongolie centrale . Rocznik Orientalistyczny. 4. 1928. Pp. 60–107. Mert Osman. Köli-Çor Yazıtı ve Anıt Mezar Kompleksi. Erzurum: Zafer Medya Ofset Matbaacılık, 2015.193 s. ◦",
+   "year_col": "2015",
+   "N": "1"
+  },
+  {
+   "i": 536,
+   "problem": "merged",
+   "detail": "Mert O. 2009 reference is followed by a second reference starting with 'Munkhtulga Rinchinhorol. Two Inner Asian River names'.",
+   "n_refs": 2,
+   "ref": "Mert O. 2009. Ötüken Uygur Dönemi Yazıtlarından Tes, Tariat, Şine Us. Ankara, 2009 . 344 s. Munkhtulga Rinchinhorol. Two Inner Asian River names in Terkh inscription. AVRASYA Uluslararası Araştırmalar Dergisi. Cilt 5, Sayı 10, Ocak 2017. Pp. 72–78. ◦",
+   "year_col": "2009",
+   "N": "1"
+  },
+  {
+   "i": 541,
+   "problem": "truncated",
+   "detail": "Molnar entry ends mid-title at 'Irk bitig bo' with no title completion.",
+   "n_refs": 1,
+   "ref": "Molnar A. . Traces of Shamanizm in the Irk bitig bo ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 544,
+   "problem": "encoding",
+   "detail": "Garbled characters 'Preuftischen' and 'nordlichen' (ß rendered as 'ft') in the Müller 1909 title.",
+   "n_refs": 1,
+   "ref": "Müller W. K. 1909. Ein iranisches Sprachdenkmal aus der nordlichen Mongolei . Sitzungsberichte der Preuftischen Akademie der Wissenschaften. Berlin, 1909. Pp. 726–730. ◦",
+   "year_col": "1909",
+   "N": "1"
+  },
+  {
+   "i": 546,
+   "problem": "junk",
+   "detail": "Munkhtulga 2013 entry has a section heading '2.10. KEMİK ÜZERİNDEKİ METİNLER' attached.",
+   "n_refs": 1,
+   "ref": "Munkhtulga R. 2013. Silver Vessels from Ancient Turkic Period Found in Mongolia . ACCU Nara International Correspondent. The Twelfth Regular Report. 2013. Vol.12. Pp. 27–32. 2.10. KEMİK ÜZERİNDEKİ METİNLER ◦",
+   "year_col": "2013",
+   "N": "1"
+  },
+  {
+   "i": 559,
+   "problem": "junk",
+   "detail": "Оськин 1978 entry has a following section heading and inscription-survey paragraph attached.",
+   "n_refs": 1,
+   "ref": "Оськин А. В. 1978. Новые находки петроглифов в Кызылкумах . Полевые исследования Института этнографии 1976. Москва, 1978. Рис. 5. 4.2. TACİKSTAN’DAKİ ESKİ TÜRK BİTİG YAZITLARI Yaptığımız araştırmalara göre bugüne kadar Tacikstan’da toplam 4 yazıt bulunmuş olup bunların tamamı seramik kap, deri gibi kullanım eşyaların üzerine yazılmış kısa yazıtlardır. Tacikstan’daki yazıtların büyük kısmı, 3 yazıt Fergana bölgesinde keşfedilmiştir. Sadece Mug Deri Yazıtı başka bir bölgede bulunmuştur. ◦",
+   "year_col": "1978",
+   "N": "1"
+  },
+  {
+   "i": 562,
+   "problem": "encoding",
+   "detail": "The author name mixes a Cyrillic letter (У) into Latin text, a garbled character.",
+   "n_refs": 1,
+   "ref": "ORAZBAУ SAULE & MAGRİPA ESKEEVA & RAUSHANGUL AVAKOVA & SHOLPAN KHUDİAROVA & GAZİZA SHOYBEKOVA 2019. Kultegin is the Commander of Ancient Turks . Astra Salvensis 7/13 : 15-29",
+   "year_col": "2019",
+   "N": "1"
+  },
+  {
+   "i": 569,
+   "problem": "truncated",
+   "detail": "The conference publisher name is cut off mid-word after 'В. М.'.",
+   "n_refs": 1,
+   "ref": "Osawa, T., Esin, Yu. N. 2020. Newly Discovered Runic Inscriptions in The Boyary Ridge (Khakassia) // Народы и культуры Cаяно-Алтая и сопредельных территорий . Материалы VII Международной научной конференции, посвященной Году хакасского языка и юбилейным датам со дня рождения основоположников хакасского языкознания: 100-летию Д. Ф. Патачаковой и 90-летию М. И. Боргоякова (23-24 сентября 2020 г.). Абакан: Хакасское книжное издательство имени В. М. ◦",
+   "year_col": "2020",
+   "N": "1"
+  },
+  {
+   "i": 579,
+   "problem": "malformed",
+   "detail": "Only 'Parzinger, E.' is present, with no title, year or publication details.",
+   "n_refs": 1,
+   "ref": "Parzinger, E. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 590,
+   "problem": "merged",
+   "detail": "A Radloff 1895 reference is followed by a second reference starting 'Takao Moriyasu, Yutaka Yoshida, Akio Katayama' with its own title and publication data.",
+   "n_refs": 2,
+   "ref": "Radloff W. 1895. Das Uigurusche Denkmal von Kara-Balgasun . Die Alttürkischen Inscrihpiften de Mongolei. Dritte Lieferung Die Denkmäler von Koscho- Zaidam, die ubrigen denkmaler des Orchon bechens und denkmaler im flussgebiete des Jenissei. St.Petersburg, 1895. Pp. 283–298 Takao Moriyasu, Yutaka Yoshida, Akio Katayama (Qara-Balgasun Inscription). Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 209–224. ◦",
+   "year_col": "1895",
+   "N": "1"
+  },
+  {
+   "i": 603,
+   "problem": "merged",
+   "detail": "Contains a second reference starting 'Sertkaya O. F., Harcavbay S. Hoyto Tamir' run into the Rintchen 1968 entry.",
+   "n_refs": 2,
+   "ref": "Rіntchen B. 1968. Les esigns pictographiques et les inscriptions sur les rochers et sur les steles en Mongolie . Corpus Scriptorum Mongolorum Instituti Linguae et Litterarum Academiae Scientiarum Reipublicae Populi Mongolici. Tom. 16, Fasc. 1. Улаанбаатар, 1968. Pp. 34–36 Sertkaya O. F., Harcavbay S. Hoyto Tamir. (Moğolistan)dan yeni yazıtlar (ön neşir). Türk Dili araştırmaları Yıllığı Belleten 2000. Ankara, 2001. S. 313–346. ◦",
+   "year_col": "1968",
+   "N": "1"
+  },
+  {
+   "i": 607,
+   "problem": "junk",
+   "detail": "Text is a note about coin finds and a Kızlasov article, not a bibliographic reference, and the year is missing.",
+   "n_refs": 1,
+   "ref": "Sadece İ.L. . Kızlasov’un makalesinde söz konusu sikkelerin Revel (şimdiki Tallinn) yakınlarında bulunan bir hazinede keşfedildiği belirtilmektedir82 . Ancak bu sikkeler oraya Kafkaslardan götürülmüş olabilir. Nasıl olduğu halde son bulunduğu coğrafyaya bakarak Estonya Yazıtları altında vermeyi uygun bulduk. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 612,
+   "problem": "malformed",
+   "detail": "Fragment 'Series No. 2018. 3. Astana, 2018 . P. 340.' has no recognisable author or title.",
+   "n_refs": 1,
+   "ref": "Series No. 2018. 3. Astana, 2018 . P. 340. ◦",
+   "year_col": "2018",
+   "N": "1"
+  },
+  {
+   "i": 614,
+   "problem": "junk",
+   "detail": "Trailing section heading '2.2. GEYİK VE SÜTÜN TAŞLARDAKİ METİNLER' is attached to the reference.",
+   "n_refs": 1,
+   "ref": "Sertkaya O. F. 1994. Kızılkum (Ulaangom) yazıtında geçen kişi adı üzerine . TDAY-Belleten, 42. 1994. S. 137–144. 2.2. GEYİK VE SÜTÜN TAŞLARDAKİ METİNLER ◦",
+   "year_col": "1994",
+   "N": "1"
+  },
+  {
+   "i": 615,
+   "problem": "merged",
+   "detail": "A second reference, 'Suzuki Kōsetsu. Revision and Reinterpretation of the Choir Inscription', is appended to the Sertkaya 1998 entry.",
+   "n_refs": 2,
+   "ref": "Sertkaya O. F. 1998. Çoyr yazıtı . Orkun Türkçe Dergi. Sayı 5, Temmuz, 1998. S. 33–38. Suzuki Kōsetsu. Revision and Reinterpretation of the Choir Inscription. J. ◦",
+   "year_col": "1998",
+   "N": "1"
+  },
+  {
+   "i": 622,
+   "problem": "malformed",
+   "detail": "Fragment 'Special Issue No. 1999. 20. Osaka, 1999 . Pp. 327–378.' has no recognisable author or title.",
+   "n_refs": 1,
+   "ref": "Special Issue No. 1999. 20. Osaka, 1999 . Pp. 327–378. ◦",
+   "year_col": "1999",
+   "N": "1"
+  },
+  {
+   "i": 623,
+   "problem": "merged",
+   "detail": "A second reference 'Yıldırım F. Kağıda Yazılı Runik Belgeler' is run together with the Stein 1981 entry.",
+   "n_refs": 2,
+   "ref": "Stein A. 1981. Innermost Asia: Detailed Reports of Explorations in Central Asia, Kansu and Eastern Iran . Vol. 1–4. New Delhi: Cosmo Publications, 1981. Pp.1–59 Yıldırım F. Kağıda Yazılı Runik Belgeler. Yenisey-Altay-kırgızistan Yazıtları ve Kağda Yazılı Runik Belgeler. Mehmet Ölmez (ed.). Ankara: BilgeSu, 2016. S. 531–532. https://bitig.kz/?lang=k&mod=1&tid=4&oid=277&m=2 ◦",
+   "year_col": "1981",
+   "N": "1"
+  },
+  {
+   "i": 633,
+   "problem": "malformed",
+   "detail": "Entry 'Tekin T. . T ◦' is a stray fragment with no title or usable data.",
+   "n_refs": 1,
+   "ref": "Tekin T. . T ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 635,
+   "problem": "merged",
+   "detail": "A second reference starting 'Toshio Hayashi, Takshi Oosawa. Site of Ikh-Khoshoot' is appended to the Tekin 1967 grammar entry.",
+   "n_refs": 2,
+   "ref": "Tekin T. 1967. A Grammar of Orkhon Turkic . Indiana University, 1967. Pp.257- 258, 293–294. Toshio Hayashi, Takshi Oosawa. Site of Ikh-Khoshoot and Kuli-Čur Inscription. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 148–157, plate 9a–9g. ◦",
+   "year_col": "1967",
+   "N": "1"
+  },
+  {
+   "i": 641,
+   "problem": "junk",
+   "detail": "Bracketed editorial note ('exact title not verified') and a parenthetical are attached in place of a bibliographic title.",
+   "n_refs": 1,
+   "ref": "Tishin, V.V. 2019. [article on the dating of the Yenisei runic inscription Begreg (E 11); exact title not verified] (chapter in volume ed. T.D. Skrynnikova) . (collected volume, 2019) orientalstudies.ru ↗ OA",
+   "year_col": "2019",
+   "N": "1"
+  },
+  {
+   "i": 644,
+   "problem": "encoding",
+   "detail": "The quoted runic phrase is replaced by empty parentheses, so the script text is missing.",
+   "n_refs": 1,
+   "ref": "TOKER, MUSTAFA 2017. Tonyukuk Bengü Taşında Geçen “Bar mu ne?” () İbaresi Başka Ne Şekilde Okunabilir? . SÜTAD 43 : 13-24",
+   "year_col": "2017",
+   "N": "1"
+  },
+  {
+   "i": 649,
+   "problem": "junk",
+   "detail": "A URL and a section heading ('2.4. BARIK YAN TAŞLARDAKİ METİNLER') are appended to the reference.",
+   "n_refs": 1,
+   "ref": "Tryjarski E. 1966. The Present State of Preservation of Old Turkic Relics in Mongolia and the Need for their Conservation // Ural-Altaische Jahrbucher . 1966. Pp. 158–173 https://bitig.kz/?mod=1&tid=1&oid=20&lang=k 2.4. BARIK YAN TAŞLARDAKİ METİNLER ◦",
+   "year_col": "1966",
+   "N": "1"
+  },
+  {
+   "i": 675,
+   "problem": "other",
+   "detail": "Duplicates entry 674 (same Koçkor II article and volume) but gives different page numbers (1029-1046 vs 1018-1034).",
+   "n_refs": 1,
+   "ref": "USEEV, NURDİN 2023. Koçkor II (Kök-Say II) Yazıtı: Eski Türklerde Kışlak . Doğumunun 80. Yılında Prof. Dr. Ahmet Bican Ercilasun Armağanı : 1029-1046",
+   "year_col": "2023",
+   "N": "1"
+  },
+  {
+   "i": 686,
+   "problem": "junk",
+   "detail": "A stray heading '2.12. TAŞ PARÇALARDAKİ YAZITLAR' is attached to the reference.",
+   "n_refs": 1,
+   "ref": "Харжаубай С. 1979. Эртний гурван бичээс // Археологийн судлал . Studio Archaeologica Instituti Historiae Academiae Scientiarum Reipublicae Populi Mongolic. Tomus VII, Fasc 10–18. Улаанбаатар, 1979. 32–35 талд. 2.12. TAŞ PARÇALARDAKİ YAZITLAR ◦",
+   "year_col": "1979",
+   "N": "1"
+  },
+  {
+   "i": 693,
+   "problem": "merged",
+   "detail": "Multiple separate references run together, starting with 'Хурцбаатар Солонгод Л. 2017' followed by de la Vaissière, Maue, Qurčabaγatur, and Vovin entries.",
+   "n_refs": 7,
+   "ref": "Хурцбаатар Солонгод Л. 2017. 1400 жилийн өмнөх өвөг монгол хэл . Хүйс толгойн хөшөөний бичээсийн (HT1) судлал». 2020. 387 х. de la Vaissiéré Étienne. The Historical Context to the The Khüis Tolgoi Inscription. Journal Asiatique. Vol. 306, issue 2. 2018. Pp. 315–319. Maue Dieter, Ölmez Mehmet, de La Vaissière Étienne, Vovin Alexander. Earliest inscriptions from the Mongolian Steppe // 60th Meeting of the Permanent International Altaistic Conference. August 27 – September 1, 2017. Székesfehérvár, Hungary. Book of Abstracts edited by Akos Bertalan Apatoczky. Budapest, 2017. Pp.30–32. Maue Dieter. The Khüis Tolgoi Inscription: Signs and Sounds. Journal Asiatique. Vol. 306, issue 2. 2018. Pp. 91–301. Qurčabaγatur Solungγud. Dr. Elias Verlag Imofif e. v., Köln Meine Mongolische Ablesung der Khüis-Tolgoi Inschriften aus der Mongolei (zusammenfassung des vortrags). Revival of Identity and Cultural Heritage: Turkic Language from Past to Future International Forum (Paris, April 30, 2018). Proceedings of the International Forum, UNESCO Headquarters, Room IX, Paris, 2018. Astana: Gilim, 2018. Pp. 31–33. Qurčabaγatur Solungγud. 1400 jil-ün emüneki ebüge mongγol kele. Küyisü toluγai-yin bičigesü (HT1)-yin sudulul. Elias Verlag IMoFiF e.V. Cologne, Germany, 2019. 380 x. Vovin Alexander. An Interpretation of the The Khüis Tolgoi Inscription. Journal Asiatique. Vol. 306. 2. 2018. Pp. 303–313. https://bitig.kz/?mod=1&tid=1&oid=3&lang=k ◦",
+   "year_col": "2017",
+   "N": "1"
+  },
+  {
+   "i": 695,
+   "problem": "junk",
+   "detail": "A section heading '2.3. BEDİZDEKİ METİNLER' is attached to the reference.",
+   "n_refs": 1,
+   "ref": "Хүрэлсүх C. 2022. Дөвөнгийн уйгур, руни бичигт хөшөө . Түрэг, уйгур судлал. Tom-III, Fasc-2. Улаанбаатар, 2022. 44–46 талд. 2.3. BEDİZDEKİ METİNLER ◦",
+   "year_col": "2022",
+   "N": "1"
+  },
+  {
+   "i": 714,
+   "problem": "year",
+   "detail": "The year is missing from both the year column and the reference text, leaving the entry undated.",
+   "n_refs": 1,
+   "ref": "Zaganperenlei T. . Daahi yazıtı . Modern Türklük Araştırmaları Dergisi. C. Erap Alışık Anısına. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 718,
+   "problem": "junk",
+   "detail": "A section heading '3.2. ÇIN'DEKİ ESKİ TÜRK EL YAZMALARI' is attached to the reference.",
+   "n_refs": 1,
+   "ref": "Zieme P. 2012. A Wooden Staff with a Runic Inscription from Khotan . Historical and Philological Studies of China’s Western Regions. Vol. 5. 2012. Pp. 143–145. 3.2. ÇIN’DEKİ ESKİ TÜRK EL YAZMALARI ◦",
+   "year_col": "2012",
+   "N": "1"
+  },
+  {
+   "i": 739,
+   "problem": "junk",
+   "detail": "The reference is followed by a book chapter heading and body text about Kyrgyzstan's Old Turkic inscriptions.",
+   "n_refs": 1,
+   "ref": "Байпаков К. М. 1998. Камень с древнетюркской рунической надписью «Атлах» VI–VIII вв . Средневековые города Казахстана на Великом Шелковом пути. Алматы, 1998. С. 91. 3. BÖLÜM KIRGIZİSTAN’DAKİ ESKİ TÜRK BİTİG YAZITLARI 3. KIRGIZİSTAN’DAKİ ESKİ TÜRK BİTİGTAŞLARI VE YAZITLARININ ENVANTER VE KATALOG ARAŞTIRMALARI Vaktiyle Sakaların, Hunnuların, Köktürklerin, Karahanlıların devletlerini içinde barındıran Kırgızistan Eski Türk bitig yazıtlarının çok bulunduğu bölgelerden birisidir. Kırgızistan’daki ilk yazıtların çoğu Talas bölgesinde bulunduğu için daha çok Talas Yazıtları adı ile bilinmekte idi. Ancak son yıllarda keşfedilen Koçkor, Isık-Göl Yazıtları ile yazıtların bulunuş alanı oldukça genişlemiştir. Kırgızistan’daki Eski Türk bitig yazıtlarının bulunuşu ve incelenmesinde «Türkestan arkeoloğu sevenler ekibi» üyesi V. A Kallaur5 ilk olarak Talas I ve II yazıtların 1896 yılında, İ. V. ◦",
+   "year_col": "1998",
+   "N": "1"
+  },
+  {
+   "i": 742,
+   "problem": "truncated",
+   "detail": "The reference stops after the author list, with no title, year, or publication details, and the year column is empty.",
+   "n_refs": 1,
+   "ref": "Батболд Г., Баттулга Ц., Анхбаяр Б. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 772,
+   "problem": "junk",
+   "detail": "The reference is followed by a long list of Turkish and Mongolian inscription names and is cut off at 'Зүри'.",
+   "n_refs": 1,
+   "ref": "Баттулга Ц., Эрдэнэбат У. 2023. Хар балгасаас илэрсэн хүрэл ялтас дээрх руни бичээс . Mongolian Journal of Anthropology, Archeology and Ethnology. Vol. 12 (1), No. 11. Улаанбаатар, 2023. 108–110 талд. ESKİ TÜRK YAZITLARININ ADLANDIRILMASI (TÜRKÇE VE MOĞOLCA KARŞILAŞTIRMASI) 1. Altın sikkedeki yazıtı «Алтан хүн»-ий бичээс 2. Ajirag, Tuulant barık yazıtı Ажираг, Туулантын бэлчирийн тахилын онгоны бичээс 3. Altan tamğan tarkan barık yazıtı Алтан тамган тарханы тахилын онгоны бичээс / Их Асгат (Хөл Асгат)-ын бичээс/ 4. Altan had yazıtları Алтан хадны бичээс 5. Altan had – I yazıtı 1-бичээс 6. Altan had – II yazıtı 2-бичээс 7. Altan had – III yazıtı 3-бичээс 8. Arhanan /Kül tarkan / yazıtı Ар Ханангийн бичээс 9. Asgat yazıtı Асгатын бичээс 10. Açıt nuur Ачит нуур (Шанаган хэв)- ийн бичээс 11. I bitigtaşı 1-р хөшөө 12. II bitigtaşı 2-р хөшөө 13. III bitigtaşı 3-р хөшөө 14. Baga Oygır I yazıtı Бага Ойгурын бичээс 15. Baga Oygır II yazıtı Бага Ойгурын Адаг нуурын бичээс 16. Bağa Hayırhan Бага Хайрханы бичээс 17. I yazıtı 1-бичээс 18. II yazıtı 2-бичээс 19. Bayşintiin Har yazıtı Байшинтын Харын бичээс 20. Biger yazıtları Бигэрийн бичээс 21. Biger – I yazıtı 1-бичээс 22. Biger – II yazıtı 2-бичээс 23. Biger – III yazıtı 3-бичээс 24. Biger – IV yazıtı 4-бичээс 25. Biger – V yazıtı 5-бичээс 26. Biger – VI yazıtı 6-бичээс 27. Biger – VII yazıtı 7-бичээс 28. Biireg barık yazıtı Бийрэгийн тахилын хавтан дээрх бичээс 29. Bilge kağan bitigtaşı Билгэ хааны бичигт чулуун хөшөө 30. Bilge kağan anıtı külliyesi balbaldaki yazıt Билгэ хааны онгон цогцолборын зэл чулууны бичээс 31. Boroo bitigtaşı Бороогийн бичигт чулуун хөшөө 32. Bömbögör bitigtaşı Бөмбөгөрийн бичээс 33. Bugat yazıtı Бугатын бичээс 34. Gurvaljin uul yazıtı Гурвалжин уулын бичээс 35. Gurvan mandal yazıtları Гурван Мандалын бичээс 36. Dund Mandal yazıtı Дунд мандалын бичээс 37. 1–yazıtı 1-р бичээс 38. 2–yazıtı 2-р бичээс 39. Adag Mandal yazıtı Адаг мандалын бичээс 40. 1–yazıtı 1-р бичээс 41. Daahi yazıtı Даахийн бичээс 42. Davirtiin buuts yazıtı Давиртын бууцны бичээс 43. Dalan Uul yazıtı Далан уулын бичээс 44. Dalt yazıtı Далтын бичээс 45. Darvi kaya yazıtları Дарвийн бичээс 46. Doloodoy I bitigtaşı Долоогойдойн 1-р гэрэлт хөшөөний бичээс 47. Doloodoy II bitigtaşı Долоогойдойн 2-р гэрэлт хөшөөний бичээс 48. Dongoyn şiree bitigtaşları Донгойн Ширээн цогцолборын гэрэлт хөшөөдийн бичээс 49. Dövön Yazıtı Дөвөнгийн бичээс 50. Dund Tsohiot yazıtı Дунд цохиотын бичээс 51. Dund Tsohiot–I yazıtı 1-бичээс 52. Dund Tsohiot–II yazıtı 2-бичээс 53. Dukhin Buuts yazıt Духын бууцны бичээс 54. Dukhin Buuts I yazıt 1-бичээс 55. Dukhin Buuts II yazıt 2-бичээс 56. Del Uul yazıtı Дэл уулын бичээс 57. Del Uul I yazıtı 1-бичээс 58. Del Uul II yazıtı 2-бичээс 59. Del Uul III yazıtı 3-бичээс 60. Del Uul IV yazıtı 4-бичээс 61. Del Uul V yazıtı 5-бичээс 62. Delüün sumun yazıtı Дэлүүн сумын төвийн бичээс 63. Derst Hötöl yazıtı Дэрст Хөтөлийн бичээс 64. El Etmiş Bilge Kağan I bitigtaşı Эл этмиш билгэ хааны 1-р бичигт чулуун хөшөө 65. El Etmiş Bilge Kağan II bitigtaşı Эл этмиш билгэ хааны 2-р бичигт чулуун хөшөө 66. El Etmiş Bilge Kağan II bitigtaşı kaplumbağa kaidesindeki yazıt Эл этмиш билгэ хааны 1-р бичигт чулуун хөшөөний мэлхий чулууны бичээс 67. El etmiş yabğu bitigtaşı Эл этмиш ябгуугийн бичигт чулуун хөшөө 68. El etmiş yabğu anıtı balbaldaki yazıt Эл этмиш ябгуугийн онгон цогцолборын зэл чулууны бичээс 69. Jargalant Hayrhan müzik aletindeki yazıt Жаргалант хайрханы хөгжмийн зэмсэг дэээрх бичээс 70. Jiremt yazıtı Жирэмтэйн бичээс 71. Kil tuğladaki yazıt Шавар тоосгоны бичээс 72. Kutlug kağan bitigtaşı Кутлуг хааны бичигт чулуун хөшөө 73. Küli–çur bitigtaşı Кули чурын бичигт чулуун хөшөө 74. Kültegin bitigtaşı Күлтегиний бичигт чулуун хөшөө 75. Kültegin bitigtaşı kaplumbağa kaidedeki yazıt Күлтегиний бичигт чулуун хөшөөний мэлхий суурины бичээс 76. Zaanıı Angal yazıtı Зааны ангалын бичээс 77. Zamıın buuts /Ulaan Tsohiot/ yazıtı Замын бууцын бичээс 78. Madeni Paradaki yazıt Зоосны бичээс 79. Züriin Oboo yazıtı Зүри ◦",
+   "year_col": "2023",
+   "N": "1"
+  },
+  {
+   "i": 794,
+   "problem": "junk",
+   "detail": "The reference is followed by a section heading and a paragraph about Ukrainian runic inscriptions.",
+   "n_refs": 1,
+   "ref": "Боталов С. Г., Байоглу А., Маслюженко Д. Н. 2017. Письменные традиции и языковые заимствования в среде тюркоязычных кочевников Урало- Казахстанских степей . Проблемы истории, филологии, культуры. №1 (55). Москва-Магнитогорск-Новосибирск, 2017. С. 174–188. 5.2. UKRAYNA YAZITLARI Ukrayna topraklarında bugüne kadar 5 yazıt bulunmuştur. Söz konusu yazıtların harfleri Kafkasya ve Doğu Avrupa’da bulunan diğer yazıtlarınkine benzerlik göstermektedir. ◦",
+   "year_col": "2017",
+   "N": "1"
+  },
+  {
+   "i": 806,
+   "problem": "malformed",
+   "detail": "Reference has no author or title, only a volume label and place/year fragment.",
+   "n_refs": 1,
+   "ref": "Выпуск І. 1965. Кызыл, 1965 . С. 35–37. ◦",
+   "year_col": "1965",
+   "N": "1"
+  },
+  {
+   "i": 816,
+   "problem": "malformed",
+   "detail": "Reference starts with a stray fragment ('Болд)') and is cut off mid-parenthesis, with no clear title or author structure.",
+   "n_refs": 1,
+   "ref": "Даваацэрэн, Р. 2012. Болд) . Улаанбаатар: Соёлын өвийн төв, 2012. 40–41 талд. Монгол нутаг дахь түүх, соёлын үл хөдлөх дурсгал. Historical and Cultural Immovable Properties in Mongolia. X дэвтэр. Архангай аймаг. (Зохиогч: Г. ◦",
+   "year_col": "2012",
+   "N": "1"
+  },
+  {
+   "i": 844,
+   "problem": "year",
+   "detail": "Year column says 1961, but the journal issue is dated 1978 and the title only refers to 1961 finds.",
+   "n_refs": 1,
+   "ref": "Джумагулов Ч., Карагулова Г. 1961. Новые эпиграфические находки в Киргизии в 1961 . Известия АН Киргизской ССР. № 1. 1978. С. 86–88. ◦",
+   "year_col": "1961",
+   "N": "1"
+  },
+  {
+   "i": 860,
+   "problem": "merged",
+   "detail": "Holds two references: Kaiirzhanov 2016 and the 2005 Preloveskiy anthology 'Kamennye pismena', starting at 'Каменные письмена'.",
+   "n_refs": 2,
+   "ref": "Каиржанов А. К. 2016. Древнетюркская книга «Ïrq bitig» и китайская классическая «Книга перемен» . Современные проблемы тюркологии: язык– литература–культура. Материалы международной научно–практической конференции. Москва: РУДН, 2016. С. 540–547. Каменные письмена. Древнетюркская поэзия VI–XII веков. Сост., пер., лит. обр. А. В. Преловского. Москва: Новый ключ, 2005. С. 80–92. ◦",
+   "year_col": "2016",
+   "N": "1"
+  },
+  {
+   "i": 867,
+   "problem": "merged",
+   "detail": "Kotvich 1914 is followed by two further references, Mongush 1993 ('Күлтегин. Бурунгу түрк...') and Kültegin 2003 ('Күлтегін: Орхон-Енисей...').",
+   "n_refs": 3,
+   "ref": "Котвич В. Л. 1914. В Хушо Цайдаме . Труды Троицко-Кяхтинского отдела Русского Географического Общества. Т. XV. Вып. 1. 1912. С. Петербург, 1914. С. 50–54. Күлтегин. Бурунгу түрк бижиктиң тураскаалдары (Д. А. Монгуш). Кызыл, 1993. 15–32 талд. Күлтегін: Орхон-Енисей бижимелдери VI–VIII вв. Анкара, 2003. 118–148 бб. ◦",
+   "year_col": "1914",
+   "N": "1"
+  },
+  {
+   "i": 869,
+   "problem": "junk",
+   "detail": "Kravchenko 2020 entry is followed by a Turkish heading and inscription-list text ('5.3. ESTONYA YAZITLARI').",
+   "n_refs": 1,
+   "ref": "Кравченко Э. Е. 2020. Сидоровский археологический комплекс на р . Северский Донец. Казань, 2020. 344 с. 5.3. ESTONYA YAZITLARI Aşağıda vereceğimiz iki sikke üzerindeki yazıtların nerede bulunduğu tam olarak bilinmemektedir. ◦",
+   "year_col": "2020",
+   "N": "1"
+  },
+  {
+   "i": 875,
+   "problem": "junk",
+   "detail": "Kubarev 2016 entry is followed by a table of Altai inscription names in Turkish and Russian.",
+   "n_refs": 1,
+   "ref": "Кубарев Г. В. 2016. Руническая надпись из Калбак-Таша II в Центральном Алтае (к вопросу об азах и территории их расселения) // Археология, этнография и антропология Евразии . №4 (44). 2016. С. 92–101. Altay Yazıtlarının Adlandırılması (Türkçe ve Altayca Karşılaştırması) Bar Burgazı I Бар-Бургазы I Taldu Ayrı Талду-Айры Bar Burgazı II Бар-Бургазы II Kızıl Kabak I Кызыл-Кабак I Kızıl Kabak II Кызыл-Кабак II Möndür Sokkon VIII Мондур-Соккон VIII Kezer Yazıtı Кезер Katanda Yazıtı Катанду Tuekta I Туйакты I Kuray I Yazıtı Курай I Kuray II Yazıtı Курай II Bar Burgazı III Бар-Бургазы III Köpçegen Купчегень Arhangelskoye Архангельское Çarış Чарыш Möndür Sokkon I/1 Мондур-Соккон I/1 Möndür Sokkon I/2 Мондур-Соккон I/2 Möndür Sokkon I/3 Мондур-Соккон I/3 Möndür Sokkon I/4 Мондур-Соккон I/4 Möndür Sokkon II Мондур-Соккон II Möndür Sokkon III Мондур-Соккон III Möndür Sokkon IV Мондур-Соккон IV Biçiktu Boom I Бичикту-Боом I Biçiktu Boom II/1 Бичикту-Боом II/1 Biçiktu Boom II/2 Бичикту-Боом II/2 Biçiktu Boom III Бичикту-Боом III Biçiktu Boom VI Бичикту-Боом VI Adır Kaya Адыр-Кая Kalbak Taş I Калбак-Таш I Kalbak Taş III Калбак-Таш III Kalbak Taş IV/VI Калбак-Таш IV/VI Kalbak Taş V Калбак-Таш V Kalbak Taş VII Калбак-Таш VII Kalbak Taş VIII Калбак-Таш VIII Kalbak Taş IX Калбак-Таш IX Kalbak Taş X Калбак-Таш X Kalbak Taş XI Калбак-Таш XI Kalbak Taş XII Калбак-Таш XII Kalbak Taş II/XV Калбак-Таш II/XV Calgız Töbö I Жалгыз-Тобе I Calgız Töbö II Жалгыз-Тобе II Möndür Sokkon V Мондур-Соккон V Biçiktu Boom XI-XII Бичикту-Боом XI-XII Möndür Sokkon IX Мондур-Соккон IX Kalbak Taş XIII Калбак-Таш XIII Kalbak Taş XVII Калбак-Таш XVII Kalbak Taş XVIII Калбак-Таш XVIII Kalbak Taş XIX Калбак-Таш XIX Kalbak Taş XX Калбак-Таш XX Kalbak Taş XXI Калбак-Таш XXI Kalbak Taş XXII Калбак-Таш XXII Kalbak Taş XXIII Калбак-Таш XXIII Kalbak Taş XXIV Калбак-Таш XXIV Kalbak Taş XXVI Калбак-Таш XXVI Karban Карбан Tuekta II Туйакты II Tuekta III Туйакты III Teke Turu Теке-Туру Biçiktu Boom IV Бичикту-Боом IV Biçiktu Boom V Бичикту-Боом V Kalbak Taş XIV Калбак-Таш XIV Kalbak Taş XVI Калбак-Таш XVI Kalbak Taş XXX Калбак-Таш XXX Kalbak Taş XXXI Калбак-Таш XXXI Kalbak Taş XXV Калбак-Таш XXV Kalbak Taş XXVII Калбак-Таш XXVII Kalbak Taş XXVIII Калбак-Таш XXVIII Kalbak Taş XXVIX Калбак-Таш XXVIX Manırlu Kobı I Манырлу-Кобы I Manırlu Kobı II Манырлу-Кобы II Sogodek Согодек Tekpenek Текпенек Çirik Taş Чирик-Таш Biçiktu Boom VII Бичикту-Боом VII Kara Boom (Semisart) Кара-Боом Möndür Sokkon VII Мондур-Соккон VII Üstügi Sarı Kobı Устиги Сары-Кобы Möndür Sokkon VI Мондур-Соккон VI Sakıyla Kobı I Сакыйла-Кобы I Sakıyla Kobı II Сакыйла-Кобы II Biçiktu Boom VIII Бичикту-Боом VIII Biçiktu Boom X Бичикту-Боом X Kurgak I Кургак Biçiktu Boom IX Бичикту-Боом IX Büyük Yaloman Jаан Jаламан Yabogan Jабаган İnegen I Ийнеген I İnegen II Ийнеген II Kurgak II Кургак II Tuekta IV Туйакты IV Ust Uba Усть-Уба Tuekta V Туйакты V Tumşuk Kobı Тумшук-Кобы Tuekta VI Туйакты VI Biçiktu Boom XIII Бичикту-Боом XIII Biçiktu Boom XIV Бичикту-Боом XIV Biçiktu Boom XV Бичикту-Боом XV Biçiktu Boom XVI/1 Бичикту-Боом XVI/1 Biçiktu Boom XVI/2 Бичикту-Боом XVI/2 Biçiktu Boom XVI/3 Бичикту-Боом XVI/3 Kara Tu I Кара-Туу I Kara Tu II Кара-Туу II Kulada Кулады Biçiktu Boom XVII Бичикту-Боом XVII Urkoş Öркöш Çüy Oozu Чуй-Оозы Yazıtların Bulunduğu Yerlerin Haritası II. BÖLÜM YENİSEY YAZITLARI 2. YENİSEY YAZITLARININ ENVANTER VE KATALOG ARAŞTIRMALARI Eski Türk bitig yazısı araştırmalarının ilk bilimsel haberi, söz konusu yazının runik yazı1 olarak adlandırılmasının nedeni, Yenisey Yazıtları isminin verilmesi ve Eski Türk bitig yazıtlarının Dünyaya tanıtılması, Sibirya’daki Yenisey Nehri ve Yenisey Yazıtları ile doğrudan ilişkilidir. Sibirya’yı ilk araştıran doktor ve botanikçi Daniel Gottlieb Messerschmidt (1685–1735),2 Rus İmparatoru I. Petro’nun hizmetinde bulunduğu dönemde yardımcısı Philipp Johann von Strahlenberg3 (1676–1747) birlikte 1719–1726 yılları arasında ünlü Sibirya seferini gerçekleştirmiştir. Bu araştırmalar sırasında ◦",
+   "year_col": "2016",
+   "N": "1"
+  },
+  {
+   "i": 879,
+   "problem": "malformed",
+   "detail": "Author field is garbled ('Кляшторный С. 2002. Г, Кубарев, Г. В., (2002)') with a duplicated year and misplaced co-author.",
+   "n_refs": 1,
+   "ref": "Кляшторный С. 2002. Г, Кубарев, Г. В., (2002) . Тюркские рунические эпитафии из Чуйской степи (Юго-Восточный Алтай) // История и культура Востока Азии. Т. II. Новосибирск. С. 78–82. ◦",
+   "year_col": "2002",
+   "N": "1"
+  },
+  {
+   "i": 883,
+   "problem": "merged",
+   "detail": "Second reference 'Кюль-Тегин. Поэзия вечного камня' (2003) is run together with the 1966 Kljashtorny entry.",
+   "n_refs": 2,
+   "ref": "Кляшторный С. Г. 1966. Тоньюкук Ашидэ Юаньчжень . Тюркологический сборник. Москва, 1966. С. 202–205. Кюль-Тегин. Поэзия вечного камня. Новосибирск: Наука, 2003. С. 146–156. ◦",
+   "year_col": "1966",
+   "N": "1"
+  },
+  {
+   "i": 897,
+   "problem": "merged",
+   "detail": "Kormushin's 2009 Tamga analogies reference ('Кормушин И. В. Тамговые аналогии...') follows the 2007 Kljashtorny entry without a break.",
+   "n_refs": 2,
+   "ref": "Кляшторный С. Г. 2007. Суджинская надпись: этапы интерпретации . Basileus. Сборник статей, посвященных 60-летию Д. Д. Васильева. Сост., отв. ред. И. В. Зайцев. Москва, 2007. С. 193–197 Кормушин И. В. Тамговые аналогии наскальных надписей из долины р. Алаша (Западная Тува) и стелы из Суджи (Северная Монголия), или еще раз к вопросу о кыргызском характере Суджинской надписи. Тюркологический сборник 2007-2008: история и культура тюркских народов России и сопредельных стран. Москва: Восточная литература, 2009. С. 177–188. ◦",
+   "year_col": "2007",
+   "N": "1"
+  },
+  {
+   "i": 903,
+   "problem": "other",
+   "detail": "Author initial is 'С. Т.' instead of 'С. Г.' as for the same author elsewhere in the list.",
+   "n_refs": 1,
+   "ref": "Кляшторный С. Т., Маточкин Е. П. 1991. Руническая надпись Карбана // Известия СО РАН СССР. Серия истории, филологии и философии . Вып. 1. Новосибирск, 1991. С. 65–67. ◦",
+   "year_col": "1991",
+   "N": "1"
+  },
+  {
+   "i": 907,
+   "problem": "malformed",
+   "detail": "Author list is broken by a stray fragment ', Н. Бөгенбаев, ...' after the year, and the title is cut off.",
+   "n_refs": 1,
+   "ref": "Кыдырәлі Д., Цэвээндорж Д., Энхтөр А., Базылхан Н., Далантай С., Умиров К. 2018. , Н. Бөгенбаев, Буянхишиг Ц., Мөнхбат Н. «Шивээт улаан 2016-2018» археологиялық қазба зерттеу нәтижелер . Халықаралық Түркі академиясы, Моңғолия Тарих, археология институтының бірлескен экспедициясының ғылыми есебі. Астана: Халықаралық Түркі академиясы, Моңғолия Тарих, археология институты, 2018. 322 б. ◦",
+   "year_col": "2018",
+   "N": "1"
+  },
+  {
+   "i": 910,
+   "problem": "malformed",
+   "detail": "Year column is empty, the text has no year, and the title is garbled, starting with an unrelated title before the real article title.",
+   "n_refs": 1,
+   "ref": "Кызласов И. Л. . Тюркская руническая надпись на Евфрате . Южно- сибирский способ проверки религиозных истин. Studia Mediaevalia Europaea et Orientalia. Bucureçti: Editura Academiei Române, Pp. 193–205. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 911,
+   "problem": "encoding",
+   "detail": "Latin look-alike letters are mixed into Cyrillic words ('Кызлaсoв', 'Сoвeтская тюркoлoгия').",
+   "n_refs": 1,
+   "ref": "Кызлaсoв И. Л. 1987. Земледельческое жертвоприношение древнехакасской общины (Новый рунический памятник на Среднем Енисее) // Сoвeтская тюркoлoгия, №1 . 1987. С. 21–32. ◦",
+   "year_col": "1987",
+   "N": "1"
+  },
+  {
+   "i": 918,
+   "problem": "merged",
+   "detail": "Second reference 'Рогожинский А. Е. Новые находки памятников...' (2010) is run together with the 2011 Kyzlasov entry.",
+   "n_refs": 2,
+   "ref": "Кызласов И. Л. 2011. Как называли руническое письмо сами тюркские народы . Российская тюркология. № 2. Москва, 2011. С. 62–74 Рогожинский А. Е. Новые находки памятников древнетюркской эпиграфики и монументального искусства на юге и востоке Казахстана. Роль номадов в формировании культурного наследия Казахстана. Научные чтения Н. Э. Масанова. Сб. мат-лов межд. науч. конф. Алматы: Print-S, 2010. С. 333. ◦",
+   "year_col": "2011",
+   "N": "1"
+  },
+  {
+   "i": 926,
+   "problem": "junk",
+   "detail": "A bibliographic citation of a 1999 Mongolian catalogue is appended to the reference text.",
+   "n_refs": 1,
+   "ref": "Лившиц В. А. 1973. Согдийская надпись из Бугута . Олон улсын монголч эрдэмтнийн II их хурал. 1970. I боть. Улаанбаатар, 1973. 243–250 талд. Монгол нутаг дахь түүх соёлын дурсгал. Сэдэвчилсэн лавлах. Улаанбаатар, 1999. 206–207 талд. ◦",
+   "year_col": "1973",
+   "N": "1"
+  },
+  {
+   "i": 927,
+   "problem": "malformed",
+   "detail": "The entry holds only an author name and a stray symbol, with no title, year or publication details.",
+   "n_refs": 1,
+   "ref": "Лившиц В. А. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 935,
+   "problem": "junk",
+   "detail": "A citation to a 1999 Mongolian catalogue is appended after the reference's page range.",
+   "n_refs": 1,
+   "ref": "Малов С. Е. 1959. Онгинский памятник . Памятники древнетюркской письменности Монголии и Киргизии. Москва-Ленинград, 1959. С. 7–11. Монгол нутаг дахь түүх соёлын дурсгал. Улаанбаатар, 1999. 112-113, 220–221 талд. ◦",
+   "year_col": "1959",
+   "N": "1"
+  },
+  {
+   "i": 936,
+   "problem": "merged",
+   "detail": "A second reference starting 'Рамстедт Г. И.' (Selenginsky stone, 1914) is run together with the Malov 1959 entry.",
+   "n_refs": 2,
+   "ref": "Малов С. Е. 1959. Памятник Моюн-чуру . Памятники древнетюркской письменности Монголии и Киргизии. Москва-Ленинград, 1959. С. 30–44 Рамстедт Г. И. Как был найден «Селенгинский камень». Перевод надписи Селенгинского камня. Труды Троицкосавско-Кяхтинского отделения Приамурского отдела Императорского Русского географического общества, 1914. С. 15–1, 34–39, 40–49. ◦",
+   "year_col": "1959",
+   "N": "1"
+  },
+  {
+   "i": 939,
+   "problem": "junk",
+   "detail": "A Mongolian catalogue citation (Улаанбаатар, 1999) is attached after the reference.",
+   "n_refs": 1,
+   "ref": "Мелиоранский П. М. 1899. Памятник в честь Кюльтегина . С двумя таблицами надписей. СПб., 1899. 144 с. Монгол нутаг дахь түүх соёлын дурсгал. Сэдэвчилсэн лавлах. Улаанбаатар,1999.214-216 талд. ◦",
+   "year_col": "1899",
+   "N": "1"
+  },
+  {
+   "i": 947,
+   "problem": "merged",
+   "detail": "A second reference starting 'Mönhtulga Rinchinkhorol, Ariyajav Batçuluun' (Moğolistanda Türk ayak izleri, 2016) is run together with the 2015 entry.",
+   "n_refs": 2,
+   "ref": "Мөнхтулга Р. 2015. Хулсана амны руни бичээс . «Монгол сурвалж бичгийн судлал» олон улсын эрдэм шинжтлгээний бага хурал. Улаанбаатар, 2015 оын 08-р сарын 21. Илтгэлийн хураангуй. 45–46 талд. Mönhtulga Rinchinkhorol, Ariyajav Batçuluun. Moğolistan’da bulunan yeni bir yazıt: Hulsana am yazıtı. Moğolistanda Türk ayak izleri. Ulaanbaatar, 2016. 85–87 талд. ◦",
+   "year_col": "2015",
+   "N": "1"
+  },
+  {
+   "i": 960,
+   "problem": "merged",
+   "detail": "Two references run together: the Mongolian Napil 2019 entry, then a second one starting 'Поэзия древних тюрков VI-ХII вв. А. Преловского'.",
+   "n_refs": 2,
+   "ref": "Напил Б. 2019. Тунукукийн бичигт чулууны бичээс (эрдэм шинжилгээ- ний галиг, үгчилсэн орчуулга,товч тайлбар) . Altaica XV. Ulaanbaatar, 2019. 178–196 талд. Поэзия древних тюрков VI-ХII вв. А. Преловского (перев.). Стихотворная реконструкция и научный перевод текстов д.ф.н. И. В. Стевлевой. Москва, 1993. С. 23–44. ◦",
+   "year_col": "2019",
+   "N": "1"
+  },
+  {
+   "i": 962,
+   "problem": "malformed",
+   "detail": "Reference is split in the wrong place and starts mid-reference with the translator's name 'Переводы А.'.",
+   "n_refs": 1,
+   "ref": "Переводы А. 1993. Преловского . Стихотворная реконструкция и научный перевод текстов д.ф.н. И. В. Стеб- левой. Москва, 1993. С. 23–44. ◦",
+   "year_col": "1993",
+   "N": "1"
+  },
+  {
+   "i": 967,
+   "problem": "merged",
+   "detail": "Tenishev & Novgorodova 2020 entry runs into a second reference starting 'Баттулга Ц.', with inscription-list junk ('B–134 YAMAAN US IV YAZITI') between them.",
+   "n_refs": 2,
+   "ref": "Тенишев Э. Р., Новгородова Э. А. 2020. Новые рунические надписи в горах монгольского Алтая . История и культура Центральной Азии. Москва: Наука, Глав. ред. \"Восточной литературы\". 1983. С. 205–208. B–134 YAMAAN US IV YAZITI Genel Bilgiler Баттулга Ц. Монголын руни бичгийн бага дурсгал. Монголын археологийн өв. Боть XII. Улаанбаатар, 2020. 334 талд. ◦",
+   "year_col": "2020",
+   "N": "1"
+  },
+  {
+   "i": 969,
+   "problem": "malformed",
+   "detail": "Entry has only an author fragment 'Торосова, С.' and page numbers, with no title or year.",
+   "n_refs": 1,
+   "ref": "Торосова, С. . 140–142. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 970,
+   "problem": "merged",
+   "detail": "Three references are run together ('Турбат Ц.', 'Peter Zeime', 'Törbat Tsagaan'), with an inscription-section heading attached at the end.",
+   "n_refs": 3,
+   "ref": "Турбат Ц., Батсүх Д., Батбаяр Т. 2010. Скальное захоронение с музыкаль- ным инструментом в Монгольском Алтае (предварительные оценки) . Древние культуры Монголии и Байкальской Сибири. Центральная Азия и Прибайкалье в древности. Вып. 4. Улан-Удэ, 2010. С. 264–265. Peter Zeime. Zum Runentext auf dem Musikinstrument. Steppenkrieger– Reiternomanden des 7–14 Jahrhunderts aus der Mongolei. Bonn: LVR Landes Museum, 2012. 166–169. Törbat Tsagaan, Batsükh Dunbüree, Jan Bemmann, Höllmann Thomas O., Zieme Peter. A rock tomb of the ancient Turkic period in the Zhargalant Khairkhan mountains, Khovd aimag, with oldest preserved horse-head fiddle in Mongolia. Jan Bemmann, Hermann Parzinger, Ernst Pohl, Damdinsüren Tseveendorzh (eds.). A preliminary report. Current Archaeological research in Mongolia. Papres from the First International Conference on “Archaeological research in Mongolia” held in Ulaanbaatar, August 19th-23rd, 2007. Vorund Frühgeschichtliche Archäologie Rheinsche Friedrich-Wilhelms-Universität Bonn. Bonn Contrinutions to Asian Archaeology. 2009. Vol. 4. Pp. 365–383. 2.7. ANIT KÜLLİYE KİREMİT PARÇASINDAKİ YAZITLAR ◦",
+   "year_col": "2010",
+   "N": "1"
+  },
+  {
+   "i": 971,
+   "problem": "malformed",
+   "detail": "Stray fragment 'Тугушева Л. Ю. Рецензия.' with no year, title or source.",
+   "n_refs": 1,
+   "ref": "Тугушева Л. Ю. . Рецензия. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 985,
+   "problem": "merged",
+   "detail": "Several references are run together: 'Цэвээндорж Д. 2017', then 'Шивээт улаан' 1999 and 2018 entries, then Ramstedt 1966.",
+   "n_refs": 4,
+   "ref": "Цэвээндорж Д., Энхтөр А., Кыдырали Д., Напил Б., Далантай С., Умиров К., Буянхишиг Ц., Мөнхбат Н. 2017. «Шивээт улааны археологийн дурсгалын малтлага судалгаа» экспедицийн 2016 оны хээрийн шинжилгээний ажлын тайлан . Монголын археологи-2016. Улаанбаатар, 2017. 205–217 талд. Шивээт улааны цогцолбор дурсгал. Монгол нутаг дахь түүх соёлын дурсгал. (Сэдэвчилсэн лавлах). Улаанбаатар, 1999. 133–134 талд. «Шивээт улаан» көне түрік ғұрыптық кешен. Археологиялық зерттеудің фотоальбомы. Астана: Ғылым, 2018. 272 б. G. J. Ramstedt’s archäologische Aufzeichnungen und Itinerarkarten aus der Mongolei vom Jahre 1912. Bearbeitet und herausgegeben von Pentti Aalto. I. Die Ruine Siwet-Ulan. Journal de la Societe Finno-Ougrienne, 67, 2. Helsinki, 1966. Pp. 1–19. ◦",
+   "year_col": "2017",
+   "N": "1"
+  },
+  {
+   "i": 989,
+   "problem": "merged",
+   "detail": "Shinekhuu 1974 entry runs into a second reference starting 'Akio Katayama. Tariat Inscription'.",
+   "n_refs": 2,
+   "ref": "Шинэхүү М. 1974. Памятник рунической письменности из Тариата . Роль кочевых народов в цивилизации Центральной Азии. Улаанбаатар, 1974. С. 327–331. Akio Katayama. Tariat Inscription. Provisional report of researches on historical sites and inscriptions in Mongolia from 1996 to 1998. Takao Moriyasu and Ayudai Ochir (eds.). The Society of Central Eurasian Studies. Toyonaka: Osaka University, 1999. Pp. 168–176. ◦",
+   "year_col": "1974",
+   "N": "1"
+  },
+  {
+   "i": 1001,
+   "problem": "malformed",
+   "detail": "Entry contains only an author initial fragment with no title, year or publication details.",
+   "n_refs": 1,
+   "ref": "Энхбат, Б. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 1003,
+   "problem": "merged",
+   "detail": "Six references run together: Энхтөр 2022, Bayar Dovdoy 2012, Kıdırali Darhan 2022 (IJT), Kıdırali Darhan 2022 (Türk Kültürü), Xıdırәli Darxan 2022 (Türkologiya), and クドゥラリ D. 2023.",
+   "n_refs": 6,
+   "ref": "Энхтөр А., Дархан К., Напил Б., Нурболат Б., Буянхишиг Ц., Батболд Г., Далантай С. 2022. Кутлуг хааны тахилын онгон цогцолбор, гэрэлт хөшөө . Археологийн судлал. Studia Archaeologica. Tomus XLI, Fasciculus 7. Улаанбаатар, 2022. 69–86 талд. Bayar Dovdoy. Moğolistan’da Eski Türklere ait yeni arkeolojik buluntular. Uluslararsı Türkçe Edebiyat Kültür Eğitim Dergisi. Sayı 1/1. 2012. S. 6–25. Kıdırali Darhan, Enhtör Altangerel, Bazylkhan Napil, Bögenbayev Nurbolat, Buyanhişig Tserenhand, Batbold Gonçig. İlteriş Kutlug Kağana ait yazıt bulundu. International Journal of Turkology. No 18. 2022. S. 4–13. Kıdırali Darhan, Enhtör Altangerel, Bazylkhan Napil, Bögenbayev Nurbolat, Buyanhişig Tserenhand, Batbold Gonçig. Kutlug Kağan anıt külliyesi ve yazılı bitigtaşı (Uluslararası Türk Akademisi, Moğolistan Bilimler Akademisinin Arkeoloji Enstitüsü «Nomgon-2019, 2022» ortak heyetinin bilimsel ön raporu). Türk Kültürü Dergisi. Yıl 60. Cilt XV, Sayı 2. Ankara: Güz, 2022. S. 1–22. Xıdırәli Darxan, Enxtor Altangerel, Bazılxan Napil, Boqenbayev Nurbolat, Buyanhişiq Tserenxand, Batbold Qonçiq. Qutluq xaqan abidә kompleksi vә yazılı kitabәsi. Türkologiya. № 2. 2022. S. 11–32. クドゥラリ D., エンフトゥル A., バズィルハン N., ボーゲンバエフ N., ブヤンキシグ Ts., バトボルド G. クトルグ可汗の遺跡の複合施設と 碑石 (国際テュルクアカデミー、モンゴル科学アカデミー考古学研究 所 “ノムゴン－ 2019、2022”共同調査隊による予備的報告).// ユーラシ ア草原の考古学. Archaeology in Eurasian steppe zone. 金沢大学人文学類 考古学研究室 2023 年 3 月. 45–65. ◦",
+   "year_col": "2022",
+   "N": "1"
+  },
+  {
+   "i": 1005,
+   "problem": "merged",
+   "detail": "Three references run together: Ядринцев Н. М. 1930, Hansen O. 1930 (Journal de la Société Finno-Ougrienne), and Inscriptions de L'Orkhon (Helsingfors, 1892).",
+   "n_refs": 3,
+   "ref": "Ядринцев Н. М. 1930. Отчет экспедиции на Орхон, совершенной в 1889 г., по поручению Восточно-Сибирского отдела Императорского Географического общества . Труды Орхонской экспедиции. Вып.1. 1892. С. 51–113 Hansen O. Zur soghdischen Inschrift auf dem dreisprachigen Denkmal von Karabalgasun. Journal de la Societe Finno-Ougrienne. Heksinki, 1930. XLIV–3. 14–39 Inscriptions de L'Orkhon recueillies par L’ Expedition Finnoise 1890 et puhliees per la Societe Finno-Ougrienne. Helsingfors, 1892. 24–25, Tab. 46– 60. ◦",
+   "year_col": "1930",
+   "N": "1"
+  },
+  {
+   "i": 1009,
+   "problem": "malformed",
+   "detail": "Author list is broken by a stray comma and a split fragment ('Далан- тай С.'), so the reference starts mid-author-list and the title is garbled.",
+   "n_refs": 1,
+   "ref": "Қыдырәлі Д., Цэвээндорж Д., Энхтөр А., Базылхан Н. 2017. , Далан- тай С., Буянхишиг С., Умиров К., Мөнхбат Н. «Шивээт улаан-2016» археологиялық қазба зерттеу нәтижелер . «Шивээт улаан – 2016» археологийн малтлага судалгааны үр дүн. Астана, 2017. 68 б. ◦",
+   "year_col": "2017",
+   "N": "1"
+  },
+  {
+   "i": 1011,
+   "problem": "truncated",
+   "detail": "Reference is cut off mid-parenthetical at '(Зохиогч: Г.' with nothing after it.",
+   "n_refs": 1,
+   "ref": "Қыдырәлі Д., Энхтөр А., Базылхан Н., Бөгенбаев Н., Буянхишиг Ц., Батболд Г. 2023. Номгон-2 көне түрік ғұрыптық кешені зерттеулерінің кейбір нәтижелері . Қазақстан археологиясы. №1 (19). 2023. 68–83 бб. Монгол нутаг дахь түүх, соёлын үл хөдлөх дурсгал. Historical and Cultural Immovable Properties in Mongolia. VIII дэвтэр. Архангай аймаг. (Зохиогч: Г. ◦",
+   "year_col": "2023",
+   "N": "1"
+  },
+  {
+   "i": 1040,
+   "problem": "truncated",
+   "detail": "The title and venue trail off with an ellipsis ('İşbirliğinde...') so the reference is cut off mid-way.",
+   "n_refs": 1,
+   "ref": "AHMETBEYOĞLU, ALİ 2023. Uygurların Tarihi ve Kültürel Önemi . Türksoy ve İstanbul Üniversitesi’nin İşbirliğinde... : 92-104",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 1093,
+   "problem": "truncated",
+   "detail": "The reference ends after 'Orhon Abideleri, Araştırma' with no complete title or publisher.",
+   "n_refs": 1,
+   "ref": "ASKER, RAMİZ 2012. Orhon Abideleri, Araştırma",
+   "year_col": "2012",
+   "N": "—"
+  },
+  {
+   "i": 1173,
+   "problem": "malformed",
+   "detail": "The reviewed book's title is duplicated and fragmented ('Ötüken Uygur Kağanlığı (744-840), Kürşat Yıldırım, ...'), so the reference has a stray title fragment before the real author.",
+   "n_refs": 1,
+   "ref": "AYIPOVA, DİLYARAM 2022. Ötüken Uygur Kağanlığı (744-840), Kürşat Yıldırım, Uygur Kağanlığı (744-840). İstanbul: Selenge Yayınları, 2021, 128 s . Avrasya İncelemeleri Dergisi 11/2 : 257-261",
+   "year_col": "2022",
+   "N": "—"
+  },
+  {
+   "i": 1238,
+   "problem": "encoding",
+   "detail": "The title contains a stray Cyrillic character ('dүngees') in an otherwise Latin-script reference.",
+   "n_refs": 1,
+   "ref": "BATTULGA, TSEND 2002. Mongol-Solongosın erdemtdiyn hamtarsan ‘Del uulın dursgalın sudalgaa’-nı urdçilsan dүngees . Mongol-Solongosın Erdem şinjilgeeniy III hural. Ulaanbaatar : 88-97",
+   "year_col": "2002",
+   "N": "—"
+  },
+  {
+   "i": 1265,
+   "problem": "merged",
+   "detail": "Two references run together: a review by Bayrak followed by the Aydın book entry starting 'Aydın, Erhan (2019)'.",
+   "n_refs": 2,
+   "ref": "BAYRAK, SELİN 2019. Aydın, Erhan (2019). Sibirya’da Türk İzleri-Yenisey Yazıtları. İstanbul: Kronik Yayınları . ISBN: 978-975-2430-96-9, Türkbilig 37 : 215-218",
+   "year_col": "2019",
+   "N": "—"
+  },
+  {
+   "i": 1303,
+   "problem": "merged",
+   "detail": "Two references run together: the Bostan 2023 review, then 'Akar, A. (2022). Kül Tigin Yazıtı. İstanbul: Ötüken Neşriyat' starts a second reference.",
+   "n_refs": 2,
+   "ref": "BOSTAN, C. BULUT 2023. Kül Tigin Yazıtı. Akar, A. (2022). Kül Tigin Yazıtı. İstanbul: Ötüken Neşriyat. 156 s. ISBN: 978-625-4084-31-7 . DA 32 : 326-329",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 1394,
+   "problem": "merged",
+   "detail": "The entry joins the review by Dilsiz with a second reference starting 'Aydın, Erhan (2021), Bozkırın Tanıkları', which is the reviewed book.",
+   "n_refs": 2,
+   "ref": "DİLSİZ, MUSTAFA S. 2021. Aydın, Erhan (2021), Bozkırın Tanıkları Eski Türkçe Yazıtlar, Bilge Kültür Sanat Yayınları . Oğuz Türkçesi Araştırmaları Dergisi 3/1 : 79-84",
+   "year_col": "2021",
+   "N": "—"
+  },
+  {
+   "i": 1475,
+   "problem": "truncated",
+   "detail": "The reference ends after the word 'Köktürkçe' with no title completion or publication details.",
+   "n_refs": 1,
+   "ref": "ERDEM, MEHMET DURSUN & ÜMİT ÖZGÜR DEMİRCİ 2019. Köktürkçe",
+   "year_col": "2019",
+   "N": "—"
+  },
+  {
+   "i": 1533,
+   "problem": "other",
+   "detail": "Page range '151-1457' is implausible (end page far exceeds the volume's typical length), likely a typo for 151-157 or similar.",
+   "n_refs": 1,
+   "ref": "GERELMAA, NAMSRAİ 2021. Eski Türkçe Klasik Eserleri ile Küçük Yazıtları Çerçevesinde Sözcüklerin Anlam Değişmesi . IX. Uluslararası Türk Dili Kurultayı Bildirileri, c. 2 : 151-1457",
+   "year_col": "2021",
+   "N": "—"
+  },
+  {
+   "i": 1551,
+   "problem": "other",
+   "detail": "Page range '255-161' is reversed (end page precedes start page), indicating a page-number error.",
+   "n_refs": 1,
+   "ref": "GÖMEÇ, SAADETTİN Y. 2017. Türk Tarihinin Eski Dönemlerinin Yazılmasında Karşılaşılan Problemler . FİKRET TURAN & EMİNE TEMEL & HARUN KORKMAZ (Ed.): Ölümünün 50. Yılında Uluslararası M. Fuad Köprülü Türkoloji ve Beşeri Bilimler Sempozyumu (21-22 Kasım 2016) Bildirileri : 255-161",
+   "year_col": "2017",
+   "N": "—"
+  },
+  {
+   "i": 1607,
+   "problem": "junk",
+   "detail": "The reference ends with stray web-link artifacts ('doi ↗ pdf ↗ OA') that are not bibliographic text.",
+   "n_refs": 0,
+   "ref": "Hu Hong 2012. 'Turfan ve Komşu Bölgelerdeki Runik Yazıtlarla İlgili Epigrafik ve Fotogrametrik Araştırmalar' Adlı Proje Kapsamında 2010 Yılında Yapılan Çalışmalar . Uluslararası Türkçe Edebiyat Kültür Eğitim (TEKE) Dergisi 1(1): 42-52 doi ↗ pdf ↗ OA",
+   "year_col": "2012",
+   "N": "—"
+  },
+  {
+   "i": 1650,
+   "problem": "truncated",
+   "detail": "The reference ends mid-title at 'Yeniden' with no publisher, journal or pages.",
+   "n_refs": 1,
+   "ref": "KARABULUT, EROL 2020. Urqun (Orhun) Yazıtları, Yeniden",
+   "year_col": "2020",
+   "N": "—"
+  },
+  {
+   "i": 1695,
+   "problem": "junk",
+   "detail": "Entry contains a non-bibliographic note about the search snippet and a 404 PDF URL, plus archive link text.",
+   "n_refs": 1,
+   "ref": "Khovalyg, U.T. 2016. Древнетюркские рунические надписи Тувы: проблемы датировки и этнической принадлежности (title as given in search snippet; PDF URL returned 404 when fetched) . Вестник НГУ. Серия: История, филология 15(5): 148-158 vestnik.nsu.ru ↗ archive ↗",
+   "year_col": "2016",
+   "N": "—"
+  },
+  {
+   "i": 1718,
+   "problem": "truncated",
+   "detail": "The book title ends mid-word at 'St' with nothing after, so the reference is cut off.",
+   "n_refs": 1,
+   "ref": "KLYAŞTORNIY, SERGEY G. 2012. Manichaean Motives in the Turkic Runic Texts from Dunhuang and Tuva . IRINA POPOVA & LIU YI (Eds.): Dunhuang Studies: Prospects and Problems for the Coming Second Century of Research, St : 112-114",
+   "year_col": "2012",
+   "N": "—"
+  },
+  {
+   "i": 1741,
+   "problem": "other",
+   "detail": "Duplicate of entry 1737: same Kormušin 2019 Yenisei article with identical pages, listed again under a different journal format.",
+   "n_refs": 1,
+   "ref": "KORMUŞIN, IGOR V. 2019. Yenisei runiform inscriptions and Turkic languages in the Yenisei Basin in the 8th-10th centuries . TL 23/2 : 153-162",
+   "year_col": "2019",
+   "N": "—"
+  },
+  {
+   "i": 1727,
+   "problem": "truncated",
+   "detail": "Collective volume title is cut off mid-title after 'İşbirliğinde...' with no remainder.",
+   "n_refs": 1,
+   "ref": "KOÇ, DİNÇER 2023. Türk Kağanlığı’nda Tarih Şuuruna Dair Bazı Misaller . Türksoy ve İstanbul Üniversitesi’nin İşbirliğinde... : 46-61",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 1745,
+   "problem": "truncated",
+   "detail": "Collective volume title is cut off mid-title after 'İşbirliğinde...' with no remainder.",
+   "n_refs": 1,
+   "ref": "KOZHOBEKOV, MURATBEK 2023. Kırgız Kağanlığı ve Kırgız Kültürünün Dağılış Coğrafyası . Türksoy ve İstanbul Üniversitesi’nin İşbirliğinde... : 130-149",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 1776,
+   "problem": "merged",
+   "detail": "Two references run together: the first starting 'Sine Usu bimunïy' and the second 'On bIdgẄčIre in the 3rd line' after 'Aynı yazı', with different journals.",
+   "n_refs": 2,
+   "ref": "LI, YONG-SŎNG 2018. Sine Usu bimunïy namjjok myŏn jesamhäng’e issnïn bIdgẄčIre gwanhayŏ . Chung’ang Asia Yŏn’gu 23/1: 33-46. Aynı yazı: On bIdgẄčIre in the 3rd line of the south side of the Šine-Usu Inscription. TDAYB 66/1 : 177-188",
+   "year_col": "2018",
+   "N": "—"
+  },
+  {
+   "i": 1803,
+   "problem": "truncated",
+   "detail": "The reference ends mid-word with the translator's name cut off at \"ZEYNEP B\".",
+   "n_refs": 1,
+   "ref": "MARTINOV, A. İ. 2013. Altay Kaya Resimleri. Biçiktu-Boom. Türkçeye çev.: ZEYNEP B",
+   "year_col": "2013",
+   "N": "—"
+  },
+  {
+   "i": 1845,
+   "problem": "truncated",
+   "detail": "The reference ends after the word 'Qurïqan' with no title continuation or publication details.",
+   "n_refs": 1,
+   "ref": "NANZATOV, BAIR Z. & VLADIMIR V. TISHIN 2022. Qurïqan",
+   "year_col": "2022",
+   "N": "—"
+  },
+  {
+   "i": 1887,
+   "problem": "truncated",
+   "detail": "The title breaks off with an ellipsis after 'İşbirliğinde...', so the proceedings title is incomplete.",
+   "n_refs": 1,
+   "ref": "OKUTAN DAVLETOV, NÜKHET 2023. Yenisey Kırgızlarında Şamanik Cenaze Ritüelleri Bağlamında Mezar Eşyalarının Tahrip Edilmesi Geleneği . Türksoy ve İstanbul Üniversitesi’nin İşbirliğinde... : 169-181",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 1981,
+   "problem": "junk",
+   "detail": "The reference ends with a web-link artifact 'ceeol.com ↗' that is not bibliographic text.",
+   "n_refs": 1,
+   "ref": "Savelyev, A.V.; Svoyskiy, Yu.M.; Chernukhina, A.A. 2025. Yenisey Türkçesi Runik Yazıtlarının Belgelenmesi: 2024 Yılı Epigrafik Saha Çalışması . Çağdaş Dilbilim Yazıları I (Artsürem Yayıncılık) 305-310 ceeol.com ↗",
+   "year_col": "2025",
+   "N": "—"
+  },
+  {
+   "i": 1998,
+   "problem": "junk",
+   "detail": "The reference ends with web-link and access artifacts ('dergipark.org.tr ↗ pdf ↗ OA') that are not bibliographic text.",
+   "n_refs": 1,
+   "ref": "Şemen, S. 2017. Some Explanations on Yenisey Inscriptions . Journal of Old Turkic Studies 1(2): 64-73 dergipark.org.tr ↗ pdf ↗ OA",
+   "year_col": "2017",
+   "N": "—"
+  },
+  {
+   "i": 1999,
+   "problem": "other",
+   "detail": "This entry duplicates entry 1998, the same 2017 JOTS article by Şemen listed under a different author form.",
+   "n_refs": 1,
+   "ref": "ŞEMEN, SERKAN 2017. Some Explanations on Yenisey Inscriptions . JOTS 1/2 : 64-73",
+   "year_col": "2017",
+   "N": "—"
+  },
+  {
+   "i": 2055,
+   "problem": "encoding",
+   "detail": "The title contains garbled characters (\"Kö/ül Tėgin\"), which should read as a Kül Tigin transliteration.",
+   "n_refs": 1,
+   "ref": "TARLACI, ONUR 2019. Kö/ül Tėgin Yazıtında Geçen Fiillerin Tıva Türkçesinde Durumu . Uluslararası Beşeri Bilimler ve Eğitim Dergisi 5/9 : 57-76",
+   "year_col": "2019",
+   "N": "—"
+  },
+  {
+   "i": 2060,
+   "problem": "junk",
+   "detail": "The trailing note \"Aynı yazı:\" is a stray publication note attached to the reference.",
+   "n_refs": 1,
+   "ref": "TAŞAĞIL, AHMET 2018. Gök-Türk Dönemi Türk-Moğol Boy İlişkileri (542-745). Bozkırın Avazı, 23-48. Aynı yazı:",
+   "year_col": "2018",
+   "N": "—"
+  },
+  {
+   "i": 2100,
+   "problem": "truncated",
+   "detail": "Entry ends in a transliterated fragment with a slash and no journal, pages or publisher, so it looks cut off or contaminated.",
+   "n_refs": 1,
+   "ref": "TİŞİN, VLADIMIR V. 2017. Zametki po Povodu Odnogo plemennogo Nazvaniya v istorii Yeniseyskih plemen VI-X vv.: Tseyuy-u 居勿 // kömül~kümül",
+   "year_col": "2017",
+   "N": "—"
+  },
+  {
+   "i": 2125,
+   "problem": "encoding",
+   "detail": "Runic transliteration has an empty placeholder \"()\" and garbled letters, suggesting lost glyphs.",
+   "n_refs": 1,
+   "ref": "TOKER, MUSTAFA & HAVVA YALDIZ 2021. Tunyukuk Bengü Taşındaki () K ÇN ŋRSR / K çN ŋRSR Nasıl Okunmalıdır? . BEKİR DİREKCİ & MEHMET YASTI & MEVLÜT GÜLMEZ & FATİH NUMAN KÜÇÜKBALLI (Eds.): Prof. Dr. Orhan Yavuz Armağanı : 109-126",
+   "year_col": "2021",
+   "N": "—"
+  },
+  {
+   "i": 2222,
+   "problem": "truncated",
+   "detail": "The title ends with an ellipsis after 'İşbirliğinde...' and gives no complete title or venue.",
+   "n_refs": 1,
+   "ref": "USEEV, NURDİN 2023. Kırgız Kağanlığı Yazıtlarına Göre ‘Büyük Kırgız Kaganlığı’nın Kurulması . Türksoy ve İstanbul Üniversitesi’nin İşbirliğinde... : 157-168",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 2229,
+   "problem": "encoding",
+   "detail": "The inscription name 'K Ẅl Çor' has a spaced, stray diacritic, suggesting garbled transliteration characters.",
+   "n_refs": 1,
+   "ref": "UZER, EMRE 2019. K Ẅl Çor Yazıtı ve Yazıtta Yer Alan Bazı Sözcükler Üzerine . Çukurova Üniversitesi Türkoloji Araştırmaları Dergisi 4/1 : 165-175",
+   "year_col": "2019",
+   "N": "—"
+  },
+  {
+   "i": 2234,
+   "problem": "merged",
+   "detail": "A second reference by Uluscu, Gizem (2023) about Eski Türkçedeki Geniz Seslerinin is run together with the Uzuntaş review.",
+   "n_refs": 2,
+   "ref": "UZUNTAŞ, HÜLYA 2023. Uluscu, Gizem (2023). Eski Türkçedeki Geniz Seslerinin Tarihî ve Modern Türk Dillerindeki Gelişimi. Çanakkale: Paradigma Akademi. 312+xxxi s. ISBN: 978-625-6957-65-7” . GT 33 : 289-293",
+   "year_col": "2023",
+   "N": "—"
+  },
+  {
+   "i": 2237,
+   "problem": "junk",
+   "detail": "Trailing web-link and access labels ('doi ↗ pdf ↗ OA') are attached to the reference.",
+   "n_refs": 1,
+   "ref": "Vavulin, M.V. 2017. Documentation of Old Turkic runic inscriptions of the Altai Mountains using photogrammetric technology . Int. Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences XLII-2/W8: 257-261 doi ↗ pdf ↗ OA",
+   "year_col": "2017",
+   "N": "—"
+  },
+  {
+   "i": 2263,
+   "problem": "malformed",
+   "detail": "Author name is garbled (given name 'YEVGEN'YEVNA' precedes surname 'NIKOGLO DANA'), suggesting a mis-parsed author field.",
+   "n_refs": 1,
+   "ref": "YEVGEN’YEVNA, NIKOGLO DANA 2017. Orhonskiye nadpisi-pervaya pis’mennost’ Gaguzov . Ştiinţă, educaţie, cultură 2 : 248-250",
+   "year_col": "2017",
+   "N": "—"
+  }
+ ],
+ "local": [
+  {
+   "i": 144,
+   "problem": "malformed",
+   "detail": "very short reference",
+   "n_refs": 0,
+   "ref": "Radloff W. ◦",
+   "year_col": "",
+   "N": "3"
+  },
+  {
+   "i": 388,
+   "problem": "malformed",
+   "detail": "very short reference",
+   "n_refs": 0,
+   "ref": "Bemmann, H. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 579,
+   "problem": "malformed",
+   "detail": "very short reference",
+   "n_refs": 0,
+   "ref": "Parzinger, E. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 633,
+   "problem": "malformed",
+   "detail": "very short reference",
+   "n_refs": 0,
+   "ref": "Tekin T. . T ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 927,
+   "problem": "malformed",
+   "detail": "very short reference",
+   "n_refs": 0,
+   "ref": "Лившиц В. А. ◦",
+   "year_col": "",
+   "N": "1"
+  },
+  {
+   "i": 1001,
+   "problem": "malformed",
+   "detail": "very short reference",
+   "n_refs": 0,
+   "ref": "Энхбат, Б. ◦",
+   "year_col": "",
+   "N": "1"
+  }
+ ]
+}

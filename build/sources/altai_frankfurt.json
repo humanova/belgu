@@ -1,0 +1,3824 @@
+{
+ "source": "Runic Monuments of Gorno-Altai (Tybykova & Nevskaya, Univ. Frankfurt)",
+ "base_url": "https://www.altay.uni-frankfurt.de/ENGLISH/",
+ "fetched": "2026-11-27",
+ "licence_note": "none stated (no copyright, licence or terms-of-use text found on the main page, English frameset, intro, history, concordance, participants or inscription pages); project credits: DFG/RFFR-funded project led by L. N. Tybykova, I. A. Nevskaya and M. Erdal",
+ "field_notes": {
+  "host": "The bare host altay.uni-frankfurt.de does not resolve; the site is served at https://www.altay.uni-frankfurt.de/ (http redirects to https).",
+  "page_structure": "Each A{n}/A{n}_OE.HTM is a frameset of A{n}_KE.HTM (buttons) and A{n}_TE.HTM (text); the catalogue also loads A{n}/A{n}_D.HTM (GPS + map image) into the left frame.",
+  "image_roles": "Per the site legend: ORIGINAL button (*_F.JPG) = general view, high-resolution photo; PHOTO button (*_R.JPG) = close-up of the rune area with sharpening; COPY button (*_X.PNG) = drawing/tracing. runic_text_images are typeset runic renderings (RN*.PNG) in the text frame. Image URLs were taken from links and not fetched or verified.",
+  "coordinates": "lat/lon come from the per-inscription map frame when present, otherwise from the site's concordance table (KONKORDANS_E.HTM, Russian-language); the concordance's 'Т-x м' is the GPS accuracy. Map-frame GPS that clearly duplicates another site's point (A-6, A-10, A-11, A-49, A-88) and the impossible A-50 latitude were not used.",
+  "other_ids": "DTS = sigla of the Drevnetyurkskiy slovar' (Old Turkic Dictionary, 1969) as given in the concordance; concordance_GF = the concordance's 'ГФ' column ('Пам. №' monument numbers; the abbreviation is not explained on the site); Vasilyev_1995 = D. D. Vasilyev's A-numbers cited in the descriptions.",
+  "facts_from_concordance": "location_text, found, current_location, object and district are short English summaries of the concordance columns, checked against the English descriptions."
+ },
+ "items": [
+  {
+   "a_no": "A-1",
+   "name": "Čaryš",
+   "alt_names": [
+    "CHARYSH",
+    "Чарыш"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A1/A1_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A1/A1_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A1/A1_D.HTM",
+   "location_text": "Cliff on the Charysh River",
+   "district": "Ust-Koksa district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1819 per page (concordance: 1818), G. I. Spassky",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": "Tenishev dates it to the 5th-6th c. (per site)",
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A1/RN1.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A1/CHARYSH_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 6 Чарыш",
+    "concordance_GF": "Пам. № 2"
+   },
+   "notes": "Lost rock inscription known only from Spassky's copy (page says found 1819, concordance 1818); DTS A 6."
+  },
+  {
+   "a_no": "A-2",
+   "name": "Katanda",
+   "alt_names": [
+    "Катанда"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A2/A2_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A2/A2_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A2/A2_D.HTM",
+   "location_text": "Katanda II cemetery, kurgan 1",
+   "district": "Ust-Koksa district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1865, V. V. Radlov",
+   "current_location": "State Historical Museum (GIM), Moscow",
+   "object": "silver jug",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A2/RN2.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A2/KATAN_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 2",
+    "concordance_GF": "Пам. № 3"
+   },
+   "notes": "Inscription on the bottom of a silver vessel from Radlov's 1865 excavation; DTS A 2."
+  },
+  {
+   "a_no": "A-3",
+   "name": "Tuekta I",
+   "alt_names": [
+    "Туекта I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A3/A3_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A3/A3_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A3/A3_D.HTM",
+   "location_text": "Tuekta cemetery, kurgan 3",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1935, Sayan-Altai expedition (S. V. Kiselev)",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "silver jug",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/TUEK1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/TUEK1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/TUEK1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/TUEK1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/TUEK1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/TUEK1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A3/RN3.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A3/A3_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 3 Туяхта",
+    "concordance_GF": "Пам. № 4",
+    "museum_inventory": "929"
+   },
+   "notes": "Silver jug with tamgas from Tuekta kurgan 3, NMRA inv. 929; DTS A 3 'Tuyakhta'."
+  },
+  {
+   "a_no": "A-4",
+   "name": "Kuraj I",
+   "alt_names": [
+    "KURAY I",
+    "Курай I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A4/A4_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A4/A4_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A4/A4_D.HTM",
+   "location_text": "Kuray, cemetery IV, kurgan 1",
+   "district": "Kosh-Agach district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1935, Sayan-Altai expedition (S. V. Kiselev)",
+   "current_location": "State Historical Museum (GIM), Moscow",
+   "object": "silver jug",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A4/RN4.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A4/KURAY1_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 4 Курай I",
+    "concordance_GF": "Пам. № 5"
+   },
+   "notes": "Silver vessel from Kuray (Tadil ravine) excavated by Kiselev 1935; DTS A 4."
+  },
+  {
+   "a_no": "A-5",
+   "name": "Kuraj II",
+   "alt_names": [
+    "KURAY II",
+    "Курай II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A5/A5_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A5/A5_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A5/A5_D.HTM",
+   "location_text": "Kuray IV cemetery, kurgan 1",
+   "district": "Kosh-Agach district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1935, Sayan-Altai expedition (S. V. Kiselev)",
+   "current_location": "State Historical Museum (GIM), Moscow",
+   "object": "gilded silver belt set (inscription on back of end plate)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/RN5.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_M.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A5/KURAY2_M2.PNG"
+   ],
+   "other_ids": {
+    "DTS": "А 5 Курай II",
+    "concordance_GF": "Пам. № 6"
+   },
+   "notes": "Inscription on the back of a gilded belt end-plate, Kuray IV kurgan 1; DTS A 5."
+  },
+  {
+   "a_no": "A-6",
+   "name": "Mendür-Sokkon I/1",
+   "alt_names": [
+    "MENDUR-SOKKON I/1",
+    "Мендур-Соккон I/1"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A6/A6_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A6/A6_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A6/A6_D.HTM",
+   "location_text": "Rock near Mendur-Sokkon village, locality Ayry-Kodogor",
+   "district": "Ust-Kan district",
+   "lat": 50.81411,
+   "lon": 84.843666,
+   "coord_raw": "map frame: 50.645287, 85.780357 | concordance: 50.814110, 84.843666 Т-1,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "approximate",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "destroyed (1981)",
+   "object": "rock inscription (lost)",
+   "lines": 3,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A6/RN6.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A6/MENSOK1_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 7 Чарыш II",
+    "concordance_GF": "Пам. № 7",
+    "Baskakov": "No. 2"
+   },
+   "notes": "Part of the destroyed Mendur-Sokkon (Ayry-Kodogor) rock group, DTS A 7 'Charysh II'; Baskakov No. 2; map-frame GPS duplicates A-64, so concordance GPS is used."
+  },
+  {
+   "a_no": "A-7",
+   "name": "Mendür-Sokkon I/2",
+   "alt_names": [
+    "MENDUR-SOKKON I/2",
+    "Мендур-Соккон I/2"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A7/A7_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A7/A7_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A7/A7_D.HTM",
+   "location_text": "Rock near Mendur-Sokkon village, locality Ayry-Kodogor",
+   "district": "Ust-Kan district",
+   "lat": 50.81411,
+   "lon": 84.843666,
+   "coord_raw": "concordance: 50.814110, 84.843666 Т-1,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "approximate",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "destroyed",
+   "object": "rock inscription (lost)",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A7/RN7.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A7/MENSOK1_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 7 Чарыш II",
+    "concordance_GF": "Пам. № 7",
+    "Baskakov": "No. 1"
+   },
+   "notes": "Same destroyed rock as A-6 (DTS A 7 'Charysh II'); Baskakov numbers it No. 1."
+  },
+  {
+   "a_no": "A-8",
+   "name": "Mendür-Sokkon I/3",
+   "alt_names": [
+    "MENDUR-SOKKON I/3",
+    "Мендур-Соккон I/3"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A8/A8_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A8/A8_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A8/A8_D.HTM",
+   "location_text": "Rock near Mendur-Sokkon village, locality Ayry-Kodogor",
+   "district": "Ust-Kan district",
+   "lat": 50.81411,
+   "lon": 84.843666,
+   "coord_raw": "concordance: 50.814110, 84.843666 Т-1,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "approximate",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "destroyed",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A8/RN8.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A8/MENSOK1_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "concordance_GF": "Пам. № 7"
+   },
+   "notes": "Site treats the large signs above the main vertical text of the destroyed Mendur-Sokkon rock as a separate inscription."
+  },
+  {
+   "a_no": "A-9",
+   "name": "Mendür-Sokkon I/4",
+   "alt_names": [
+    "MENDUR-SOKKON I/4",
+    "Мендур-Соккон I/4"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A9/A9_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A9/A9_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A9/A9_D.HTM",
+   "location_text": "Rock near Mendur-Sokkon village, locality Ayry-Kodogor",
+   "district": "Ust-Kan district",
+   "lat": 50.81411,
+   "lon": 84.843666,
+   "coord_raw": "concordance: 50.814110, 84.843666 Т-1,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "approximate",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "destroyed",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A9/RN9.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A9/MENSOK1_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Five signs left of the main vertical text on the destroyed Mendur-Sokkon rock, split off by the site as a separate inscription."
+  },
+  {
+   "a_no": "A-10",
+   "name": "Mendür-Sokkon II",
+   "alt_names": [
+    "MENDUR-SOKKON II",
+    "Мендур-Соккон II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A10/A10_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A10/A10_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A10/A10_D.HTM",
+   "location_text": "Rock near Mendur-Sokkon village, locality Ayry-Kodogor",
+   "district": "Ust-Kan district",
+   "lat": 50.81411,
+   "lon": 84.843666,
+   "coord_raw": "map frame: 50.645287, 85.780357 | concordance: 50.814110, 84.843666 Т-1,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "approximate",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "destroyed",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A10/RN10.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A10/MENSOK2_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 7 Чарыш 2",
+    "concordance_GF": "Пам. № 8",
+    "Vasilyev": "Mendur-Sokkon 2"
+   },
+   "notes": "Lost 'horizontal inscription' (Seydakmatov) of the Mendur-Sokkon rock; Vasilyev's 'Mendur-Sokkon 2'; map-frame GPS duplicates A-64, concordance GPS used."
+  },
+  {
+   "a_no": "A-11",
+   "name": "Mendür-Sokkon III",
+   "alt_names": [
+    "MENDUR-SOKKON III",
+    "Мендур-Соккон III"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A11/A11_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A11/A11_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A11/A11_D.HTM",
+   "location_text": "Rock near Mendur-Sokkon village, locality Ayry-Kodogor",
+   "district": "Ust-Kan district",
+   "lat": 50.81411,
+   "lon": 84.843666,
+   "coord_raw": "map frame: 50.645287, 85.780357 | concordance: 50.814110, 84.843666 Т-1,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "approximate",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "destroyed",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A11/RN11.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A11/MENSOK3_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 7 Чарыш 2",
+    "concordance_GF": "Пам. № 9",
+    "Baskakov": "No. 3"
+   },
+   "notes": "Lost 'short vertical inscription' of the Mendur-Sokkon rock; Baskakov No. 3; map-frame GPS duplicates A-64, concordance GPS used."
+  },
+  {
+   "a_no": "A-12",
+   "name": "Mendür-Sokkon IV",
+   "alt_names": [
+    "MENDUR-SOKKON IV",
+    "Мендур-Соккон IV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A12/A12_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A12/A12_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A12/A12_D.HTM",
+   "location_text": "Near Mendur-Sokkon village (rock fragment)",
+   "district": "Ust-Kan district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1960, B. Kh. Kadikov",
+   "current_location": "Biysk Museum of Local History",
+   "object": "stone fragment",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A12/RN12.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A12/MENSOK4_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 7 Чарыш II",
+    "concordance_GF": "Пам. № 10"
+   },
+   "notes": "The only surviving Mendur-Sokkon (DTS A 7) piece: a small stone taken to the Biysk museum in 1960."
+  },
+  {
+   "a_no": "A-13",
+   "name": "Bičiktu-Boom I",
+   "alt_names": [
+    "BICHIKTU-BOOM I",
+    "Бичикту-Боом I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A13/A13_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A13/A13_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A13/A13_D.HTM",
+   "location_text": "Southern edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "first recorded 1951 (A. I. Minorsky, film); drawing published 1964 by K. Seydakmatov",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/BICH1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/BICH1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/BICH1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/BICH1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/BICH1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/BICH1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A13/RN13.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A13/A13_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 8а",
+    "concordance_GF": "Пам. № 11"
+   },
+   "notes": "Lost Bichiktu-Boom 'left inscription' (Seydakmatov); DTS A 8a."
+  },
+  {
+   "a_no": "A-14",
+   "name": "Bičiktu-Boom II/1",
+   "alt_names": [
+    "BICHIKTU-BOOM II/1",
+    "Бичикту-Боом II/1"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A14/A14_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A14/A14_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A14/A14_D.HTM",
+   "location_text": "Southern edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "drawing published 1964 by K. Seydakmatov",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "fragment of slate slab",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/BICH2A_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/BICH2A_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/BICH2A_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/BICH2A_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/BICH2A_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/BICH2A_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A14/RN14.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A14/A14_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 8б",
+    "concordance_GF": "Пам. № 12"
+   },
+   "notes": "Slate slab moved to NMRA in the 1970s; site follows Kyzlasov in splitting its third line off as A-15; DTS A 8b."
+  },
+  {
+   "a_no": "A-15",
+   "name": "Bičiktu-Boom II/2",
+   "alt_names": [
+    "BICHIKTU-BOOM II/2",
+    "Бичикту-Боом II/2"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A15/A15_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A15/A15_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A15/A15_D.HTM",
+   "location_text": "Southern edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "drawing published 1964 by K. Seydakmatov",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "fragment of slate slab",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/BICH2B_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/BICH2B_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/BICH2B_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/BICH2B_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/BICH2B_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/BICH2B_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A15/RN15.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A15/A15_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 8б",
+    "concordance_GF": "Пам. № 12"
+   },
+   "notes": "Third line of the Bichiktu-Boom II slab (treated with A-14 by Seydakmatov/Tenishev); DTS A 8b."
+  },
+  {
+   "a_no": "A-16",
+   "name": "Bičiktu-Boom III",
+   "alt_names": [
+    "BICHIKTU-BOOM III",
+    "Бичикту-Боом III"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A16/A16_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A16/A16_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A16/A16_D.HTM",
+   "location_text": "Southern edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": 50.790291,
+   "lon": 85.905975,
+   "coord_raw": "map frame: 50.790291, 85.905975 | concordance: 50.790291, 85.905975Т- 2,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "drawing published 1964 by K. Seydakmatov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/BICH3_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/BICH3_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/BICH3_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/BICH3_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/BICH3_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/BICH3_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A16/RN16.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A16/A16_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "DTS": "А 8в",
+    "concordance_GF": "Пам. № 13"
+   },
+   "notes": "Two-line vertical rock inscription at Bichiktu-Boom; DTS A 8v (8в)."
+  },
+  {
+   "a_no": "A-17",
+   "name": "Bičiktu-Boom VI",
+   "alt_names": [
+    "BICHIKTU-BOOM VI",
+    "Бичикту-Боом VI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A17/A17_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A17/A17_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A17/A17_D.HTM",
+   "location_text": "Bichiktu-Boom (known from K. Seydakmatov's photo)",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1964, K. Seydakmatov (photo)",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/BICH6_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/BICH6_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/BICH6_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/BICH6_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/BICH6_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/BICH6_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A17/RN17.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A17/A17_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Lost; known only from Seydakmatov's 1964 photo (kept in the Gorno-Altaisk museum)."
+  },
+  {
+   "a_no": "A-18",
+   "name": "Bar-Burgazy I",
+   "alt_names": [
+    "Бар-Бургазы I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A18/A18_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A18/A18_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A18/A18_D.HTM",
+   "location_text": "Left bank of the Bar-Burgazy River, Ak-Koby tract, ~35 km SE of Kosh-Agach",
+   "district": "Kosh-Agach district",
+   "lat": 49.835247,
+   "lon": 89.20459,
+   "coord_raw": "map frame: 49.835247, 89.204590 | concordance: 49.835247, 89.204590 Т-1,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1968, V. D. Kubarev",
+   "current_location": null,
+   "object": "stele",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/BRBGZ1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/BRBGZ1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/BRBGZ1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/BRBGZ1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/BRBGZ1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/BRBGZ1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/RN18.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A18/A18_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A18/A18_M.PNG"
+   ],
+   "other_ids": {
+    "DTS": "А 9",
+    "concordance_GF": "Пам. № 14"
+   },
+   "notes": "Grey slate stele, Ak-Koby ravine; DTS A 9."
+  },
+  {
+   "a_no": "A-19",
+   "name": "Adyr-Kaya",
+   "alt_names": [
+    "Адыр-Кайа"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A19/A19_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A19/A19_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A19/A19_D.HTM",
+   "location_text": "~20 km from Inya village, near the Chuya deer stone (km 726 of the Chuya highway)",
+   "district": "Ongudai district",
+   "lat": 50.408669,
+   "lon": 86.875778,
+   "coord_raw": "map frame: 50.408669, 86.875778 | concordance: 50.408669, 86.875778",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1976, B. Kh. Kadikov and V. N. Elin",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_R.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/VID.PNG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/VID.PNG": "site/overview image in map frame"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A19/RN19.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A19/ADYRKAJA_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Rock inscription near the Chuya deer stone (Chuya highway km 726)."
+  },
+  {
+   "a_no": "A-20",
+   "name": "Taldu-Ajry",
+   "alt_names": [
+    "TALDU-AIRY",
+    "Талду-Айры"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A20/A20_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A20/A20_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A20/A20_D.HTM",
+   "location_text": "Left bank of the Taldu-Ayry River (right tributary of the Bar-Burgazy)",
+   "district": "Kosh-Agach district",
+   "lat": 49.877979,
+   "lon": 89.282127,
+   "coord_raw": "concordance: 49.877979, 89.282127Т-1,5 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1978, L. M. Chevalkov and A. S. Smirnov",
+   "current_location": null,
+   "object": "stele",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/TALDYR_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/TALDYR_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/TALDYR_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/TALDYR_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/TALDYR_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/TALDYR_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/RN20.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A20/A20_M.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A20/A20_M2.PNG"
+   ],
+   "other_ids": {},
+   "notes": "Stele on the Taldu-Ayry River (Bar-Burgazy basin); map frame gives no GPS, concordance does."
+  },
+  {
+   "a_no": "A-21",
+   "name": "Bar-Burgazy II",
+   "alt_names": [
+    "Бар-Бургазы II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A21/A21_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A21/A21_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A21/A21_D.HTM",
+   "location_text": "Left bank of the Bar-Burgazy River",
+   "district": "Kosh-Agach district",
+   "lat": 49.836931,
+   "lon": 89.207115,
+   "coord_raw": "map frame: 49.836931, 89.207115 | concordance: 49.836931, 89.207115Т-1,4 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1979, V. D. Kubarev",
+   "current_location": null,
+   "object": "stele",
+   "lines": 1,
+   "date_text": "stele of an Early Iron Age enclosure reused as a Turkic memorial in the 6th-8th c. (per site)",
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/BRBGZ2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/BRBGZ2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/BRBGZ2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/BRBGZ2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/BRBGZ2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/BRBGZ2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/RN21.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A21/A21_M.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A21/A21_M2.PNG"
+   ],
+   "other_ids": {},
+   "notes": "Signs carved inside a tamga on a stele; inscription noticed by V. A. Kocheev in 1980."
+  },
+  {
+   "a_no": "A-22",
+   "name": "Bar-Burgazy III",
+   "alt_names": [
+    "Бар-Бургазы III"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A22/A22_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A22/A22_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A22/A22_D.HTM",
+   "location_text": "Left bank of the Bar-Burgazy River, Bar-Burgazy 3 cemetery, kurgan 9",
+   "district": "Kosh-Agach district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1979, V. D. Kubarev",
+   "current_location": "Museum of the Institute of Archaeology and Ethnography SB RAS (Novosibirsk)",
+   "object": "belt tip",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/BRBGZ3_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/BRBGZ3_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/BRBGZ3_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/BRBGZ3_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/BRBGZ3_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/BRBGZ3_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A22/RN22.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A22/A22_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Belt tip from Bar-Burgazy III kurgan 9 (concordance writes 'Bar-Burgazy 3')."
+  },
+  {
+   "a_no": "A-23",
+   "name": "Kalbak-Tash I",
+   "alt_names": [
+    "Калбак-Таш I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A23/A23_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A23/A23_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A23/A23_D.HTM",
+   "location_text": "Kalbak-Tash, km 721 of the Chuya highway; panel 1, lower part",
+   "district": "Ongudai district",
+   "lat": 50.400806,
+   "lon": 86.817368,
+   "coord_raw": "map frame: 50.400806, 86.817368 | concordance: 50.400806, 86.817368Т- 1,4 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/KALBT1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/KALBT1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/KALBT1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/KALBT1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/KALBT1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/KALBT1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/RN23.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A23/A23_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A23/A23_M.PNG"
+   ],
+   "other_ids": {},
+   "notes": "Long vertical text on Kalbak-Tash panel I (Nadelyaev/Kyzlasov numbering I)."
+  },
+  {
+   "a_no": "A-24",
+   "name": "Kalbak-Tash III",
+   "alt_names": [
+    "Калбак-Таш III"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A24/A24_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A24/A24_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A24/A24_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/KALBT3_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/KALBT3_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/KALBT3_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/KALBT3_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/KALBT3_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/KALBT3_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A24/RN24.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A24/A24_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-25",
+   "name": "Kalbak-Tash IV/VI",
+   "alt_names": [
+    "Калбак-Таш IV/VI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A25/A25_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A25/A25_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A25/A25_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/KALBT4_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/KALBT4_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/KALBT4_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/KALBT4_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/KALBT4_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/KALBT4_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A25/RN25.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A25/A25_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Nadelyaev": "4 and 6",
+    "Kyzlasov": "Kalbak-Tash IV + VI"
+   },
+   "notes": "Kyzlasov's numbering splits this into Kalbak-Tash IV and VI; Nadelyaev's Nos. 4 and 6."
+  },
+  {
+   "a_no": "A-26",
+   "name": "Kalbak-Tash V",
+   "alt_names": [
+    "Калбак-Таш V"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A26/A26_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A26/A26_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A26/A26_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/KALBT5_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/KALBT5_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/KALBT5_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/KALBT5_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/KALBT5_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/KALBT5_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A26/RN26.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A26/A26_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-27",
+   "name": "Kalbak-Tash VII",
+   "alt_names": [
+    "Калбак-Таш VII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A27/A27_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A27/A27_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A27/A27_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/KALBT7_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/KALBT7_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/KALBT7_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/KALBT7_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/KALBT7_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/KALBT7_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A27/RN27.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A27/A27_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-28",
+   "name": "Kalbak-Tash VIII",
+   "alt_names": [
+    "Калбак-Таш VIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A28/A28_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A28/A28_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A28/A28_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper right part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/KALBT8_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/KALBT8_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/KALBT8_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/KALBT8_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/KALBT8_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/KALBT8_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A28/RN28.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A28/A28_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-29",
+   "name": "Kalbak-Tash IX",
+   "alt_names": [
+    "Калбак-Таш IX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A29/A29_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A29/A29_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A29/A29_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/KALBT9_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/KALBT9_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/KALBT9_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/KALBT9_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/KALBT9_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/KALBT9_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A29/RN29.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A29/A29_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-30",
+   "name": "Kalbak-Tash X",
+   "alt_names": [
+    "Калбак-Таш X"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A30/A30_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A30/A30_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A30/A30_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, E. A. Okladnikova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/KALBT10_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/KALBT10_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/KALBT10_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/KALBT10_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/KALBT10_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/KALBT10_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A30/RN30.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A30/A30_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-31",
+   "name": "Kalbak-Tash XI",
+   "alt_names": [
+    "Калбак-Таш XI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A31/A31_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A31/A31_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A31/A31_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980 (first studied by V. M. Nadelyaev)",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/KALBT11_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/KALBT11_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/KALBT11_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/KALBT11_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/KALBT11_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/KALBT11_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A31/RN31.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A31/A31_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-32",
+   "name": "Kalbak-Tash XII",
+   "alt_names": [
+    "Калбак-Таш XII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A32/A32_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A32/A32_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A32/A32_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, upper part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980 (studied by V. M. Nadelyaev)",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/KALBT12_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/KALBT12_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/KALBT12_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/KALBT12_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/KALBT12_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/KALBT12_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A32/RN32.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A32/A32_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-33",
+   "name": "Kalbak-Tash II/XV",
+   "alt_names": [
+    "Калбак-Таш II/XV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A33/A33_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A33/A33_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A33/A33_D.HTM",
+   "location_text": "Kalbak-Tash, panel 2",
+   "district": "Ongudai district",
+   "lat": 50.400928,
+   "lon": 86.817451,
+   "coord_raw": "concordance: 50.400928, 86.817451Т – 1,2 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1980 (first studied by V. M. Nadelyaev)",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/KALBT2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/KALBT2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/KALBT2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/KALBT2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/KALBT2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/KALBT2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A33/RN33.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A33/A33_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Kyzlasov": "Kalbak-Tash II + XV"
+   },
+   "notes": "Kyzlasov numbers the two lines Kalbak-Tash II and XV."
+  },
+  {
+   "a_no": "A-34",
+   "name": "Zhalgyz Töbe I",
+   "alt_names": [
+    "ZHALGYZ-TOBE I",
+    "Жалгыз Тёбе I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A34/A34_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A34/A34_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A34/A34_D.HTM",
+   "location_text": "Mount Zhalgyz-Tobe in the Chuya steppe, 10-12 km S of Kosh-Agach",
+   "district": "Kosh-Agach district",
+   "lat": 49.875813,
+   "lon": 88.68721,
+   "coord_raw": "concordance: 49.875813, 88.687210Т- 9,1 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1980, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_VID.FILES/IMAGE001.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_VID.FILES/IMAGE002.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_VID.FILES/IMAGE003.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_VID.FILES/IMAGE001.JPG": "photo on PHOTO sub-page ZLGZ1_VID.HTM",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_VID.FILES/IMAGE002.JPG": "photo on PHOTO sub-page ZLGZ1_VID.HTM",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/ZLGZ1_VID.FILES/IMAGE003.JPG": "photo on PHOTO sub-page ZLGZ1_VID.HTM"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/RN34.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A34/A34_M.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A34/A34_M2.PNG"
+   ],
+   "other_ids": {},
+   "notes": "Two-line rock inscription on Zhalgyz-Tobe hill, Chuya steppe."
+  },
+  {
+   "a_no": "A-35",
+   "name": "Zhalgyz Töbe II",
+   "alt_names": [
+    "ZHALGYZ-TOBE II",
+    "Жалгыз Тёбе II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A35/A35_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A35/A35_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A35/A35_D.HTM",
+   "location_text": "Mount Zhalgyz-Tobe in the Chuya steppe, 10-12 km S of Kosh-Agach",
+   "district": "Kosh-Agach district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1980, V. D. Kubarev",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A35/ZLGZ2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A35/ZLGZ2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A35/ZLGZ2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A35/ZLGZ2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A35/ZLGZ2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A35/ZLGZ2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": null,
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A35/A35_M2.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Lost; on the southern side of the same hill as A-34."
+  },
+  {
+   "a_no": "A-36",
+   "name": "Mendür-Sokkon V",
+   "alt_names": [
+    "MENDUR-SOKKON V",
+    "Мендур-Соккон V"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A36/A36_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A36/A36_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A36/A36_D.HTM",
+   "location_text": "Ustyugi-Karasuu (Upper Karasuu) gully, 5-6 km from Mendur-Sokkon",
+   "district": "Ust-Kan district",
+   "lat": 50.82793,
+   "lon": 84.843063,
+   "coord_raw": "map frame: 50.827930, 84.843063 | concordance: 50.827930, 84.843063Т-1,1 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1980, A. T. Takysova",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/RN36.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_M.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A36/MENSOK5_M1.PNG"
+   ],
+   "other_ids": {
+    "Kocheev_Svod": "Mendür-Sokkon V"
+   },
+   "notes": "Kocheev's Mendur-Sokkon V (rediscovered 1997)."
+  },
+  {
+   "a_no": "A-37",
+   "name": "Bičiktu-Boom XI–XII",
+   "alt_names": [
+    "BICHIKTU-BOOM XI-XII",
+    "Бичикту-Боом XI-XII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A37/A37_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A37/A37_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A37/A37_D.HTM",
+   "location_text": "Bichiktu-Boom",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": "concordance: На местности",
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1983, expedition of D. D. Vasilyev and A. T. Tybykova",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A37/BICH11_R.PNG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A37/BICH11_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A37/BICH11_R.PNG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A37/BICH11_X.PNG": "drawing/copy (button \"COPY\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A37/RN37(1).PNG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A37/RN37(2).PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A37/A37_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "concordance_GF": "Пам.15 ?"
+   },
+   "notes": "Lost; known only from A. T. Tybykova's copy; covers Bichiktu-Boom XI-XII; concordance GPS column says only 'on site'."
+  },
+  {
+   "a_no": "A-38",
+   "name": "Mendür-Sokkon IX",
+   "alt_names": [
+    "MENDUR-SOKKON IX",
+    "Мендур-Соккон IX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A38/A38_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A38/A38_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A38/A38_D.HTM",
+   "location_text": "Ustyugi-Karasuu locality, 4-5 km from Mendur-Sokkon",
+   "district": "Ust-Kan district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1983, M. B. Takysova",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A38/RN38.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A38/MENSOK9_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Kocheev_Svod": "Mendür-Sokkon IX"
+   },
+   "notes": "Lost; site numbers it Mendur-Sokkon IX to follow Kocheev's Svod."
+  },
+  {
+   "a_no": "A-39",
+   "name": "Kalbak-Tash XIII",
+   "alt_names": [
+    "Калбак-Таш XIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A39/A39_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A39/A39_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A39/A39_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, top of the rock",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400871, 86.817497Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/KALBT13_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/KALBT13_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/KALBT13_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/KALBT13_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/KALBT13_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/KALBT13_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A39/RN39.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A39/A39_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-40",
+   "name": "Kalbak-Tash XVII",
+   "alt_names": [
+    "Калбак-Таш XVII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A40/A40_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A40/A40_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A40/A40_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/KALBT17_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/KALBT17_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/KALBT17_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/KALBT17_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/KALBT17_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/KALBT17_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A40/RN40.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A40/A40_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Vasilyev_1995": "A-49"
+   },
+   "notes": "Vasilyev publishes A-40 and A-41 together as his No. A-49."
+  },
+  {
+   "a_no": "A-41",
+   "name": "Kalbak-Tash XVIII",
+   "alt_names": [
+    "Калбак-Таш XVIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A41/A41_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A41/A41_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A41/A41_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/KALBT18_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/KALBT18_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/KALBT18_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/KALBT18_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/KALBT18_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/KALBT18_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A41/RN41.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A41/A41_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Vasilyev publishes A-40 and A-41 together as his No. A-49."
+  },
+  {
+   "a_no": "A-42",
+   "name": "Kalbak-Tash XIX",
+   "alt_names": [
+    "Калбак-Таш XIX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A42/A42_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A42/A42_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A42/A42_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/KALBT19_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/KALBT19_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/KALBT19_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/KALBT19_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/KALBT19_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/KALBT19_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/RN42(0).PNG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A42/RN42.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A42/A42_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Vasilyev_1995": "A-48"
+   },
+   "notes": "Vasilyev treats Kalbak-Tash XIX-XXI as one three-line inscription, his No. A-48."
+  },
+  {
+   "a_no": "A-43",
+   "name": "Kalbak-Tash XX",
+   "alt_names": [
+    "Калбак-Таш XX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A43/A43_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A43/A43_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A43/A43_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/KALBT20_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/KALBT20_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/KALBT20_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/KALBT20_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/KALBT20_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/KALBT20_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A43/RN43.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A43/A43_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Vasilyev_1995": "A-48"
+   },
+   "notes": "Part of Vasilyev's No. A-48 (with XIX and XXI)."
+  },
+  {
+   "a_no": "A-44",
+   "name": "Kalbak-Tash XXI",
+   "alt_names": [
+    "Калбак-Таш XXI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A44/A44_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A44/A44_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A44/A44_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/KALBT21_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/KALBT21_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/KALBT21_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/KALBT21_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/KALBT21_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/KALBT21_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A44/RN44.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A44/A44_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Vasilyev_1995": "A-48"
+   },
+   "notes": "Part of Vasilyev's No. A-48 (with XIX and XX)."
+  },
+  {
+   "a_no": "A-45",
+   "name": "Kalbak-Tash XXII",
+   "alt_names": [
+    "Калбак-Таш XXII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A45/A45_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A45/A45_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A45/A45_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/KALBT22_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/KALBT22_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/KALBT22_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/KALBT22_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/KALBT22_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/KALBT22_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A45/RN45.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A45/A45_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-46",
+   "name": "Kalbak-Tash XXIII",
+   "alt_names": [
+    "Калбак-Таш XXIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A46/A46_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A46/A46_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A46/A46_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/KALBT23_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/KALBT23_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/KALBT23_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/KALBT23_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/KALBT23_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/KALBT23_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/RN46(0).PNG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A46/RN46.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A46/A46_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Vasilyev joins Kalbak-Tash XXIII and XXIV as his No. A-47."
+  },
+  {
+   "a_no": "A-47",
+   "name": "Kalbak-Tash XXIV",
+   "alt_names": [
+    "Калбак-Таш XXIV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A47/A47_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A47/A47_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A47/A47_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev (rediscovered by I. L. Kyzlasov)",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/KALBT24_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/KALBT24_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/KALBT24_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/KALBT24_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/KALBT24_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/KALBT24_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A47/RN47.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A47/A47_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Vasilyev_1995": "A-47"
+   },
+   "notes": "Joined with XXIII as Vasilyev's No. A-47 (per A-46 page)."
+  },
+  {
+   "a_no": "A-48",
+   "name": "Kalbak-Tash XXVI",
+   "alt_names": [
+    "Калбак-Таш XXVI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A48/A48_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A48/A48_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A48/A48_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1987, V. D. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/KALBT26_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/KALBT26_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/KALBT26_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/KALBT26_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/KALBT26_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/KALBT26_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/RN48(0).PNG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A48/RN48.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A48/A48_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "Vasilyev_1995": "A-50"
+   },
+   "notes": "Damaged by later knock-outs; Vasilyev's No. A-50."
+  },
+  {
+   "a_no": "A-49",
+   "name": "Kupčegen",
+   "alt_names": [
+    "KUPCHEGEN",
+    "Купчегень"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A49/A49_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A49/A49_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A49/A49_D.HTM",
+   "location_text": "Kyur-Kechu locality near Kupchegen village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": "map frame: 50.400871, 86.817497",
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1987, E. Bultushev and V. M. Monosov",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "horn plate",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/KUPCH_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/KUPCH_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/KUPCH_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/KUPCH_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/KUPCH_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/KUPCH_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A49/RN49.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A49/A49_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "museum_inventory": "9469"
+   },
+   "notes": "Horn plate found near the Bolshoy Ilgumen mouth, NMRA inv. 9469; map-frame GPS equals Kalbak-Tash and is not used."
+  },
+  {
+   "a_no": "A-50",
+   "name": "Karban",
+   "alt_names": [
+    "Карбан"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A50/A50_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A50/A50_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A50/A50_D.HTM",
+   "location_text": "Left bank of the Karban River",
+   "district": "Chemal district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": "concordance: 45.83417, 87.02306 Высота 1251 м",
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1988, E. P. Matochkin",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/KARBAN_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/KARBAN_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/KARBAN_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/KARBAN_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/KARBAN_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/KARBAN_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A50/RN50.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A50/A50_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Two-line rock inscription in a grotto on the Karban, left bank of the Katun opposite Kuyus; the concordance latitude (45.83) lies outside Altai and is not used."
+  },
+  {
+   "a_no": "A-51",
+   "name": "Tuekta II",
+   "alt_names": [
+    "Туекта II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A51/A51_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A51/A51_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A51/A51_D.HTM",
+   "location_text": "Southeastern ridge near Tuekta village (horizontal inscription)",
+   "district": "Ongudai district",
+   "lat": 50.8475,
+   "lon": 85.86278,
+   "coord_raw": "concordance: 50.8475, 85.86278",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1989, E. A. Miklashevich",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A51/RN51.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A51/TUEK2_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Horizontal inscription beside Old Turkic graffiti on the Tuekta rock (with A-52)."
+  },
+  {
+   "a_no": "A-52",
+   "name": "Tuekta III",
+   "alt_names": [
+    "Туекта III"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A52/A52_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A52/A52_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A52/A52_D.HTM",
+   "location_text": "Same southeastern ridge near the Tuekta necropolis (vertical inscription)",
+   "district": "Ongudai district",
+   "lat": 50.84583,
+   "lon": 85.86222,
+   "coord_raw": "map frame: 50.84583, 85.86222 | concordance: 50.84583, 85.86222",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1989, E. A. Miklashevich",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A52/RN52.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A52/TUEK3_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Vertical inscription on the same Tuekta rock as A-51."
+  },
+  {
+   "a_no": "A-53",
+   "name": "Teke-Turu",
+   "alt_names": [
+    "Теке-Туру"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A53/A53_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A53/A53_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A53/A53_D.HTM",
+   "location_text": "Right bank of the Karagem River (tributary of the Argut), Teke-Turu locality",
+   "district": "Kosh-Agach district",
+   "lat": 49.84083,
+   "lon": 87.02297,
+   "coord_raw": "concordance: 49.84083, 87.02297 Высота 1251 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1990, E. P. Matochkin",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/TEKTUR_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/TEKTUR_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/TEKTUR_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/TEKTUR_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/TEKTUR_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/TEKTUR_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/RN53.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A53/A53_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A53/A53_M.PNG"
+   ],
+   "other_ids": {},
+   "notes": "Two-line inscription at Teke-Turu (Karagem valley); concordance altitude is identical to A-50."
+  },
+  {
+   "a_no": "A-54",
+   "name": "Bičiktu-Boom IV",
+   "alt_names": [
+    "BICHIKTU-BOOM IV",
+    "Бичикту-Боом IV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A54/A54_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A54/A54_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A54/A54_D.HTM",
+   "location_text": "Bichiktu-Boom (known only from publications of A. P. Okladnikov's archive)",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "published 1992 by V. D. Kubarev and E. P. Matochkin",
+   "current_location": "lost",
+   "object": "rock inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/BICH4_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/BICH4_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/BICH4_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/BICH4_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/BICH4_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/BICH4_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A54/RN54.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A54/A54_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Lost; known only from Okladnikov-archive material published 1992."
+  },
+  {
+   "a_no": "A-55",
+   "name": "Bičiktu-Boom V",
+   "alt_names": [
+    "BICHIKTU-BOOM V",
+    "Бичикту-Боом V"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A55/A55_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A55/A55_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A55/A55_D.HTM",
+   "location_text": "Southern edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": 50.789829,
+   "lon": 85.904869,
+   "coord_raw": "concordance: 50.789829, 85.904869Т- 2,4 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1994, L. N. Openyshev and I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/BICH5_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/BICH5_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/BICH5_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/BICH5_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/BICH5_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/BICH5_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A55/RN55.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A55/A55_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-56",
+   "name": "Kalbak-Tash XIV",
+   "alt_names": [
+    "Калбак-Таш XIV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A56/A56_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A56/A56_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A56/A56_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, lower part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400806, 86.817368 Т- 1,4 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/KALBT14_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/KALBT14_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/KALBT14_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/KALBT14_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/KALBT14_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/KALBT14_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A56/RN56.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A56/A56_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Map-frame GPS (panel I upper) differs slightly from concordance GPS (panel I lower)."
+  },
+  {
+   "a_no": "A-57",
+   "name": "Kalbak-Tash XVI",
+   "alt_names": [
+    "Калбак-Таш XVI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A57/A57_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A57/A57_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A57/A57_D.HTM",
+   "location_text": "Kalbak-Tash, panel 1, lower part",
+   "district": "Ongudai district",
+   "lat": 50.400871,
+   "lon": 86.817497,
+   "coord_raw": "map frame: 50.400871, 86.817497 | concordance: 50.400806, 86.817368Т- 1,4 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/KALBT16_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/KALBT16_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/KALBT16_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/KALBT16_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/KALBT16_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/KALBT16_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A57/RN57.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A57/A57_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Map-frame GPS (panel I upper) differs slightly from concordance GPS (panel I lower)."
+  },
+  {
+   "a_no": "A-58",
+   "name": "Kalbak-Tash XXX",
+   "alt_names": [
+    "Калбак-Таш XXX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A58/A58_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A58/A58_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A58/A58_D.HTM",
+   "location_text": "Kalbak-Tash, panel 2",
+   "district": "Ongudai district",
+   "lat": 50.400928,
+   "lon": 86.817451,
+   "coord_raw": "map frame: 50.400928, 86.817451 | concordance: 50.400928, 86.817451Т – 1,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/KALBT30_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/KALBT30_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/KALBT30_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/KALBT30_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/KALBT30_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/KALBT30_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A58/RN58.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A58/A58_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-59",
+   "name": "Kalbak-Tash XXXI",
+   "alt_names": [
+    "Калбак-Таш XXXI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A59/A59_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A59/A59_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A59/A59_D.HTM",
+   "location_text": "Kalbak-Tash, panel 2 (single rune)",
+   "district": "Ongudai district",
+   "lat": 50.400928,
+   "lon": 86.817451,
+   "coord_raw": "map frame: 50.400928, 86.817451 | concordance: 50.400928, 86.817451Т – 1,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/KALBT31_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/KALBT31_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/KALBT31_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/KALBT31_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/KALBT31_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/KALBT31_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A59/RN59.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A59/A59_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "A single rune."
+  },
+  {
+   "a_no": "A-60",
+   "name": "Kalbak-Tash XXV",
+   "alt_names": [
+    "Калбак-Таш XXV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A60/A60_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A60/A60_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A60/A60_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/KALBT25_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/KALBT25_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/KALBT25_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/KALBT25_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/KALBT25_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/KALBT25_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A60/RN60.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A60/A60_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-61",
+   "name": "Kalbak-Tash XXVII",
+   "alt_names": [
+    "Калбак-Таш XXVII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A61/A61_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A61/A61_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A61/A61_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/KALBT27_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/KALBT27_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/KALBT27_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/KALBT27_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/KALBT27_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/KALBT27_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A61/RN61.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A61/A61_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-62",
+   "name": "Kalbak-Tash XXVIII",
+   "alt_names": [
+    "Калбак-Таш XXVIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A62/A62_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A62/A62_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A62/A62_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/KALBT28_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/KALBT28_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/KALBT28_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/KALBT28_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/KALBT28_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/KALBT28_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A62/RN62.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A62/A62_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-63",
+   "name": "Kalbak-Tash XXIX",
+   "alt_names": [
+    "Калбак-Таш XXIX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A63/A63_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A63/A63_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A63/A63_D.HTM",
+   "location_text": "Kalbak-Tash, panel 3",
+   "district": "Ongudai district",
+   "lat": 50.40052,
+   "lon": 86.818375,
+   "coord_raw": "concordance: 50.400520, 86.818375Т- 1,6 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "1994, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/KALBT29_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/KALBT29_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/KALBT29_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/KALBT29_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/KALBT29_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/KALBT29_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A63/RN63.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A63/A63_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-64",
+   "name": "Manïrlu-Kobï I",
+   "alt_names": [
+    "MANYRLU-KOBY I",
+    "Манырлу-Кобы I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A64/A64_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A64/A64_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A64/A64_D.HTM",
+   "location_text": "Manyrlu-Koby gully, Upper Kara-Suu locality, ~10 km from Kulada village",
+   "district": "Ongudai district",
+   "lat": 50.645287,
+   "lon": 85.780357,
+   "coord_raw": "map frame: 50.645287, 85.780357 | concordance: 50.645287, 85.780357Т- 1,6 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1995, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/MANKOB1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/MANKOB1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/MANKOB1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/MANKOB1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/MANKOB1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/MANKOB1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A64/RN64.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A64/A64_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Left-hand inscription of the Manyrlu-Koby pair (with A-65)."
+  },
+  {
+   "a_no": "A-65",
+   "name": "Manïrlu-Kobï II",
+   "alt_names": [
+    "MANYRLU-KOBY II",
+    "Манырлу-Кобы II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A65/A65_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A65/A65_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A65/A65_D.HTM",
+   "location_text": "Manyrlu-Koby gully, Upper Kara-Suu locality, ~10 km from Kulada village",
+   "district": "Ongudai district",
+   "lat": 50.645287,
+   "lon": 85.780357,
+   "coord_raw": "map frame: 50.645287, 85.780357 | concordance: 50.645287, 85.780357Т- 1,3 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1995, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/MANKOB2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/MANKOB2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/MANKOB2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/MANKOB2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/MANKOB2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/MANKOB2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A65/RN65.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A65/A65_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-66",
+   "name": "Sogodek",
+   "alt_names": [
+    "Согодек"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A66/A66_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A66/A66_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A66/A66_D.HTM",
+   "location_text": "Sogodek gully, ~15 km from Kulada village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1995, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/SOGOD_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/SOGOD_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/SOGOD_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/SOGOD_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/SOGOD_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/SOGOD_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A66/RN66.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A66/A66_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-67",
+   "name": "Tekpenek",
+   "alt_names": [
+    "Текпенек"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A67/A67_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A67/A67_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A67/A67_D.HTM",
+   "location_text": "North slope of the Tekpenek ridge, between Boochi and Kulada villages",
+   "district": "Ongudai district",
+   "lat": 50.714687,
+   "lon": 85.80291,
+   "coord_raw": "map frame: 50.714687, 85.802910 | concordance: 50.714687,85.802910Т-2,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1995, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/TEKPEN_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/TEKPEN_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/TEKPEN_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/TEKPEN_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/TEKPEN_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/TEKPEN_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/RN67.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A67/A67_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A67/A67_M.PNG"
+   ],
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-68",
+   "name": "Čirik-Taš",
+   "alt_names": [
+    "CHIRIK-TASH",
+    "Чирик-Таш"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A68/A68_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A68/A68_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A68/A68_D.HTM",
+   "location_text": "Chirik-Tash rock, ~5 km from Kulada village (1.5 km SW of Lower Soru tract)",
+   "district": "Ongudai district",
+   "lat": 50.656479,
+   "lon": 85.812126,
+   "coord_raw": "map frame: 50.656479, 85.812126 | concordance: 50.656479, 85.812126Т-2,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1995, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A68/CHIRT_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A68/CHIRT_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A68/CHIRT_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A68/CHIRT_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A68/CHIRT_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A68/CHIRT_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": null,
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A68/A68_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-69",
+   "name": "Bičiktu-Boom VII",
+   "alt_names": [
+    "BICHIKTU-BOOM VII",
+    "Бичикту-Боом VII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A69/A69_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A69/A69_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A69/A69_D.HTM",
+   "location_text": "Dyaan-Koby, crevice at the foot of Mount Art near Bichiktu-Boom",
+   "district": "Ongudai district",
+   "lat": 50.799274,
+   "lon": 85.910561,
+   "coord_raw": "map frame: 50.799274, 85.910561 | concordance: 50.799274, 85.910561Т-1,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1996, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_R.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_VN.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/BICH7_VN.JPG": "site/overview image in map frame"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A69/RN69.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A69/A69_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Badly damaged by a modern '15 km' graffito."
+  },
+  {
+   "a_no": "A-70",
+   "name": "Kara-Boom (Semisart)",
+   "alt_names": [
+    "KARA-BOOM/SEMISART",
+    "Кара-Боом / Семисарт"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A70/A70_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A70/A70_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A70/A70_D.HTM",
+   "location_text": "Kara-Boom rock, Semisart tract, ~4 km SW of Elo village",
+   "district": "Ongudai district",
+   "lat": 50.723431,
+   "lon": 85.578369,
+   "coord_raw": "map frame: 50.723431, 85.578369 | concordance: 50.723431, 85.578369Т-3,5 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1996, E. E. Yamaeva",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/KARABS_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/KARABS_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/KARABS_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/KARABS_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/KARABS_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/KARABS_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/RN70.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A70/A70_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A70/A70_M.PNG"
+   ],
+   "other_ids": {},
+   "notes": "Also called Semisart (tract name)."
+  },
+  {
+   "a_no": "A-71",
+   "name": "Mendür-Sokkon VII",
+   "alt_names": [
+    "MENDUR-SOKKON VII",
+    "Мендур-Соккон VII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A71/A71_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A71/A71_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A71/A71_D.HTM",
+   "location_text": "Beltir-Boom locality, opposite Mendur-Sokkon village",
+   "district": "Ust-Kan district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1997, A. N. Shodoev",
+   "current_location": "NMRA branch museum, Mendur-Sokkon",
+   "object": "stone fragment",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": null,
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A71/MENSOK7_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Barely legible stone fragments in the Mendur-Sokkon village museum."
+  },
+  {
+   "a_no": "A-72",
+   "name": "Ustügi Sarï-Kobï",
+   "alt_names": [
+    "USTYUGI SARY-KOBYV",
+    "Устюги Сары-Кобы"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A72/A72_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A72/A72_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A72/A72_D.HTM",
+   "location_text": "Ustyugi Sary-Koby gully, ~3 km W of Bichiktu-Boom",
+   "district": "Ongudai district",
+   "lat": 50.769279,
+   "lon": 85.844872,
+   "coord_raw": "map frame: 50.769279, 85.844872 | concordance: 50.769279, 85.844872Т - 2,2 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1997, A. T. Urbanov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/SARKOB_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/SARKOB_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/SARKOB_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/SARKOB_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/SARKOB_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/SARKOB_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/RN72.PNG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/RN72(2).PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A72/A72_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A72/A72_M.PNG"
+   ],
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-73",
+   "name": "Mendür-Sokkon VI",
+   "alt_names": [
+    "MENDUR-SOKKON VI",
+    "Мендур-Соккон VI"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A73/A73_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A73/A73_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A73/A73_D.HTM",
+   "location_text": "Kara-Suu gully near Mendur-Sokkon village",
+   "district": "Ust-Kan district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "1997, E. N. Shaldurov",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "fragment of rock or slab",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A73/RN73.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A73/MENSOK6_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {
+    "museum_inventory": "10472"
+   },
+   "notes": "NMRA inv. 10472."
+  },
+  {
+   "a_no": "A-74",
+   "name": "Sakïyla-Kobï I",
+   "alt_names": [
+    "SAKYILA-KOBY I",
+    "Сакыйла-Кобы I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A74/A74_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A74/A74_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A74/A74_D.HTM",
+   "location_text": "~1.5 km from Bely-Boom village",
+   "district": "Ongudai district",
+   "lat": 50.377773,
+   "lon": 87.026077,
+   "coord_raw": "map frame: 50.377773, 87.026077 | concordance: 50.377773, 87.026077Т-4,5 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1999, V. Achapov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/BELBOM1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/BELBOM1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/BELBOM1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/BELBOM1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/BELBOM1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/BELBOM1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A74/RN74.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A74/A74_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-75",
+   "name": "Sakïyla-Kobï II",
+   "alt_names": [
+    "SAKYILA-KOBY II",
+    "Сакыйла Кобы II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A75/A75_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A75/A75_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A75/A75_D.HTM",
+   "location_text": "~1.5 km from Bely-Boom village",
+   "district": "Ongudai district",
+   "lat": 50.377773,
+   "lon": 87.026077,
+   "coord_raw": "map frame: 50.377773, 87.026077 | concordance: 50.377773, 87.026077Т-4,5 м",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "1999, V. Achapov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/BELBOM2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/BELBOM2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/BELBOM2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/BELBOM2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/BELBOM2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/BELBOM2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A75/RN75.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A75/A75_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-76",
+   "name": "Bičiktu-Boom VIII",
+   "alt_names": [
+    "BICHIKTU-BOOM VIII",
+    "Бичикту-Боом VIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A76/A76_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A76/A76_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A76/A76_D.HTM",
+   "location_text": "Mount Art near Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": 50.799648,
+   "lon": 85.910599,
+   "coord_raw": "concordance: 50.799648, 85.910599Т – 1,2 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2001, A. T. Tarbanaev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/BICH8_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/BICH8_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/BICH8_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/BICH8_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/BICH8_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/BICH8_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A76/RN76.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A76/A76_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-77",
+   "name": "Bičiktu-Boom X",
+   "alt_names": [
+    "BICHIKTU-BOOM X",
+    "Бичикту-Боом X"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A77/A77_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A77/A77_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A77/A77_D.HTM",
+   "location_text": "Southern edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "2001, I. L. Kyzlasov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/BICH10_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/BICH10_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/BICH10_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/BICH10_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/BICH10_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/BICH10_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A77/RN77.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A77/A77_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-78",
+   "name": "Kurgak I",
+   "alt_names": [
+    "Кургак I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A78/A78_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A78/A78_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A78/A78_D.HTM",
+   "location_text": "Northern end of Mount Kurgak",
+   "district": "Kosh-Agach district",
+   "lat": 49.84647,
+   "lon": 88.812271,
+   "coord_raw": "concordance: 49.846470, 88.812271Т- 3,2 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2001, D. V. Kubarev and G. V. Kubarev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/KURGAK1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/KURGAK1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/KURGAK1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/KURGAK1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/KURGAK1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/KURGAK1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/RN78.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A78/A78_M2.PNG",
+   "map_urls_extra": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A78/A78_M.PNG"
+   ],
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-79",
+   "name": "Kyzyl-Kabak I",
+   "alt_names": [
+    "Кызыл-Кабак I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A79/A79_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A79/A79_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A79/A79_D.HTM",
+   "location_text": "Right bank of the Bar-Burgazy River, at the foot of Kyzyl-Kabak rock",
+   "district": "Kosh-Agach district",
+   "lat": 49.820412,
+   "lon": 89.175049,
+   "coord_raw": "concordance: 49.820412, 89.175049Т- 1 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2001, V. D. Kubarev",
+   "current_location": "NMRA branch museum, Kokorya village",
+   "object": "stele fragments",
+   "lines": 3,
+   "date_text": "Bronze Age stele reused for an Old Turkic epitaph (per site)",
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/KYZKAB1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/KYZKAB1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/KYZKAB1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/KYZKAB1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/KYZKAB1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/KYZKAB1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A79/RN79.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A79/A79_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Stele fragments reassembled by Kubarev in the Kokorya museum; three long lines."
+  },
+  {
+   "a_no": "A-80",
+   "name": "Kyzyl-Kabak II",
+   "alt_names": [
+    "Кызыл-Кабак II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A80/A80_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A80/A80_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A80/A80_D.HTM",
+   "location_text": "Right bank of the Bar-Burgazy River, at the foot of Kyzyl-Kabak rock",
+   "district": "Kosh-Agach district",
+   "lat": 49.820412,
+   "lon": 89.175049,
+   "coord_raw": "concordance: 49.820412, 89.175049Т- 1 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2001, V. D. Kubarev",
+   "current_location": "NMRA branch museum, Kokorya village",
+   "object": "stele fragments",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/KYZKAB2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/KYZKAB2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/KYZKAB2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/KYZKAB2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/KYZKAB2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/KYZKAB2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A80/RN80.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A80/A80_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-81",
+   "name": "Bičiktu-Boom IX",
+   "alt_names": [
+    "BICHIKTU-BOOM IX",
+    "Бичикту-Боом IX"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A81/A81_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A81/A81_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A81/A81_D.HTM",
+   "location_text": "Western edge of Bichiktu-Boom village",
+   "district": "Ongudai district",
+   "lat": 50.798332,
+   "lon": 85.915756,
+   "coord_raw": "concordance: 50.798332, 85.915756Т -1,5 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2003, A. T. Tarbanaev",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/BICH9_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/BICH9_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/BICH9_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/BICH9_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/BICH9_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/BICH9_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A81/RN81.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A81/A81_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": null
+  },
+  {
+   "a_no": "A-82",
+   "name": "Mendür-Sokkon VIII",
+   "alt_names": [
+    "MENDUR-SOKKON VIII",
+    "Мендур-Соккон VIII"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A82/A82_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A82/A82_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A82/A82_D.HTM",
+   "location_text": "Koyogor gully, ~1.5 km from Mendur-Sokkon village",
+   "district": "Ust-Kan district",
+   "lat": 50.816488,
+   "lon": 84.834633,
+   "coord_raw": "map frame: 50.816488, 84.834633 | concordance: 50.816488, 84.834633Т - 80 см.",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "2003, V. A. Kocheev",
+   "current_location": null,
+   "object": "stele",
+   "lines": 2,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A82/RN82.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A82/MENSOK8_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Stele with two faint vertical lines, Koyogor gully."
+  },
+  {
+   "a_no": "A-83",
+   "name": "Bol’shoj Jaloman",
+   "alt_names": [
+    "BOLSHOY YALOMAN",
+    "Большой Яломан"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A83/A83_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A83/A83_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A83/A83_D.HTM",
+   "location_text": "Bolshoy Yaloman III sanctuary",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "2004, A. A. Tishkin",
+   "current_location": "lost",
+   "object": "inscription (lost)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [],
+   "drawing_urls": [],
+   "image_roles": {},
+   "runic_text_images": null,
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A83/A83_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Lost; no photo or drawing on the page."
+  },
+  {
+   "a_no": "A-84",
+   "name": "Jabogan",
+   "alt_names": [
+    "YABOGAN",
+    "Ябоган"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A84/A84_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A84/A84_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A84/A84_D.HTM",
+   "location_text": "Northwestern edge of Yabogan village",
+   "district": "Ust-Kan district",
+   "lat": 50.91761,
+   "lon": 85.068993,
+   "coord_raw": "map frame: 50.917610, 85.068993 | concordance: 50.917610, 85.068993",
+   "coord_source": "inscription map frame (_D page)",
+   "coord_precision": "exact",
+   "found": "2004, E. E. Shatin",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "slab fragment",
+   "lines": 5,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A84/RN84.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A84/JABAGAN_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Longest and best-preserved inscription of the region (5 lines, 113 runes); slab handed to the museum in 2009."
+  },
+  {
+   "a_no": "A-85",
+   "name": "Inegen I",
+   "alt_names": [
+    "Инегень I"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A85/A85_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A85/A85_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A85/A85_D.HTM",
+   "location_text": "Kezek-Elan tract, ~5 km from the mouth of the Lower Inegen River",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "2005, E. P. Matochkin",
+   "current_location": "school museum, Inegen village",
+   "object": "slab with petroglyphs (horizontal inscription)",
+   "lines": 1,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/INEGEN1_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/INEGEN1_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/INEGEN1_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/INEGEN1_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/INEGEN1_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/INEGEN1_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A85/RN85.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A85/A85_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Horizontal inscription on a petroglyph slab; with A-86 on the same slab."
+  },
+  {
+   "a_no": "A-86",
+   "name": "Inegen II",
+   "alt_names": [
+    "Инегень II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A86/A86_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A86/A86_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A86/A86_D.HTM",
+   "location_text": "Kezek-Elan tract, ~5 km from the mouth of the Lower Inegen River",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "2005, E. P. Matochkin",
+   "current_location": "school museum, Inegen village",
+   "object": "slab with petroglyphs (second inscription along the edge)",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/INEGEN2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/INEGEN2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/INEGEN2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/INEGEN2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/INEGEN2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/INEGEN2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A86/RN86.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A86/A86_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Second inscription along the edge of the A-85 slab."
+  },
+  {
+   "a_no": "A-87",
+   "name": "Kurgak II",
+   "alt_names": [
+    "Кургак II"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A87/A87_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A87/A87_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A87/A87_D.HTM",
+   "location_text": "Northern end of Mount Kurgak",
+   "district": "Kosh-Agach district",
+   "lat": 49.846844,
+   "lon": 88.8118131,
+   "coord_raw": "concordance: 49.846844, 88.8118131Т- 1 м",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2005, O. V. Maychikov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/KURGAK2_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/KURGAK2_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/KURGAK2_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/KURGAK2_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/KURGAK2_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/KURGAK2_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A87/RN87.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A87/A87_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Horizontal surface 70-80 m from Kurgak I (A-78); the concordance longitude has a stray extra digit (88.8118131)."
+  },
+  {
+   "a_no": "A-88",
+   "name": "Tuekta IV",
+   "alt_names": [
+    "Туекта IV"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A88/A88_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A88/A88_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A88/A88_D.HTM",
+   "location_text": "Foot of the southeastern ridge near the Tuekta necropolis",
+   "district": "Ongudai district",
+   "lat": 50.84744,
+   "lon": 85.86289,
+   "coord_raw": "map frame: 50.8475, 85.86278 | concordance: 50.84744, 85.86289, В-901",
+   "coord_source": "site concordance (KONKORDANS_E.HTM)",
+   "coord_precision": "exact",
+   "found": "2006, L. P. Myltygasheva",
+   "current_location": "National Museum of the Altai Republic (NMRA)",
+   "object": "rock fragment",
+   "lines": 3,
+   "date_text": null,
+   "image_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_F.JPG",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_R.JPG"
+   ],
+   "drawing_urls": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_X.PNG"
+   ],
+   "image_roles": {
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_R.JPG": "close-up of inscription area (button \"PHOTO\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_X.PNG": "drawing/copy (button \"COPY\")",
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_F.JPG": "general view, high-resolution original photo (button \"ORIGINAL\")"
+   },
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A88/RN88.PNG"
+   ],
+   "map_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A88/TUEK4_M.PNG",
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Three-line inscription on a rock block moved to NMRA in 2009 after road works; map-frame GPS equals A-51, concordance gives its own point."
+  },
+  {
+   "a_no": "A-89",
+   "name": "Ust’-Uba",
+   "alt_names": [
+    "UST-UBA",
+    "Усть-Уба"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A89/A89_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A89/A89_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A89/A89_D.HTM",
+   "location_text": "Left bank of the Katun near the 'Biryuzovaya Katun' tourist base (Altai Krai side)",
+   "district": "Altai Krai",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "2007, V. V. Chertov",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": "one letter form points to the Yenisei/Kyrgyz period (after 840, up to 11th c.) (per site)",
+   "image_urls": [],
+   "drawing_urls": [],
+   "image_roles": {},
+   "runic_text_images": null,
+   "map_url": null,
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Two signs only; the only inscription on the Altai Krai bank of the Katun; no images on the page."
+  },
+  {
+   "a_no": "A-90",
+   "name": "Tuekta V",
+   "alt_names": [
+    "Туекта V"
+   ],
+   "page_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A90/A90_OE.HTM",
+   "text_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A90/A90_TE.HTM",
+   "map_frame_url": "https://www.altay.uni-frankfurt.de/ENGLISH/A90/A90_D.HTM",
+   "location_text": "Near Tuekta village",
+   "district": "Ongudai district",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_source": null,
+   "coord_precision": "none",
+   "found": "2008, KemGU archaeological team (A. I. Martynov)",
+   "current_location": null,
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": null,
+   "image_urls": [],
+   "drawing_urls": [],
+   "image_roles": {},
+   "runic_text_images": [
+    "https://www.altay.uni-frankfurt.de/ENGLISH/A90/RN90.PNG"
+   ],
+   "map_url": null,
+   "map_urls_extra": null,
+   "other_ids": {},
+   "notes": "Found near the kurgan of the Tuekta I jug; no photo or drawing button on the page."
+  }
+ ]
+}

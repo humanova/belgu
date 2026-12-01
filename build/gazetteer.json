@@ -1,0 +1,3712 @@
+{
+ "note": "Hand-made gazetteer for the find places of the Turkic Academy runic catalogue (TB numbers). Coordinates were entered by hand from general geographic knowledge without any network lookup: province/country entries are approximate centroids, district entries are sum/rayon/town centres, site entries are named localities (about +-10 km; some are less certain). Matching: fold the place text (lowercase; s/g/i/o/u/c/a for Turkish letters; strip soft hyphens; collapse spaces), take every entry with a match string contained in it, and pick the most specific level (site > district > province > country), ties broken by the longest match string. Some strings avoid the Turkish capital I-with-dot (e.g. 'rkutsk', 'c mogolistan', 'h tamir sumun') so they work whatever the consumer does with it. by_tb pins rows whose find place is blank, 'in situ', a museum, or misleading. Regions follow the site's map groups; Kyrgyz finds go to Talas except the Fergana-valley ones (Özgön, Batken), which go to Fergana; Syria/Turkey/Kurgan oblast are filed under Europe for lack of a better group.",
+ "entries": [
+  {
+   "match": [
+    "mogolistan",
+    "mongolia"
+   ],
+   "lon": 103.8,
+   "lat": 46.9,
+   "level": "country",
+   "region": "Orhon",
+   "label": "Mongolia"
+  },
+  {
+   "match": [
+    "cin halk cumhuriyeti",
+    "china"
+   ],
+   "lon": 104.0,
+   "lat": 35.0,
+   "level": "country",
+   "region": "Turfan",
+   "label": "China"
+  },
+  {
+   "match": [
+    "kazakistan",
+    "kazakhstan"
+   ],
+   "lon": 67.0,
+   "lat": 48.0,
+   "level": "country",
+   "region": "Kazakstan",
+   "label": "Kazakhstan"
+  },
+  {
+   "match": [
+    "kirgiz cumhuriyeti",
+    "kirgizistan",
+    "kyrgyzstan"
+   ],
+   "lon": 74.6,
+   "lat": 41.4,
+   "level": "country",
+   "region": "Talas",
+   "label": "Kyrgyzstan"
+  },
+  {
+   "match": [
+    "ozbekistan",
+    "uzbekistan"
+   ],
+   "lon": 64.5,
+   "lat": 41.4,
+   "level": "country",
+   "region": "Fergana",
+   "label": "Uzbekistan"
+  },
+  {
+   "match": [
+    "tacikstan",
+    "tacikistan",
+    "tajikistan"
+   ],
+   "lon": 71.0,
+   "lat": 38.9,
+   "level": "country",
+   "region": "Fergana",
+   "label": "Tajikistan"
+  },
+  {
+   "match": [
+    "rusya"
+   ],
+   "lon": 99.0,
+   "lat": 61.0,
+   "level": "country",
+   "region": "Europe",
+   "label": "Russia"
+  },
+  {
+   "match": [
+    "ukrayna",
+    "ukraine"
+   ],
+   "lon": 31.2,
+   "lat": 48.4,
+   "level": "country",
+   "region": "Europe",
+   "label": "Ukraine"
+  },
+  {
+   "match": [
+    "estonya",
+    "estonia"
+   ],
+   "lon": 25.0,
+   "lat": 58.6,
+   "level": "country",
+   "region": "Europe",
+   "label": "Estonia"
+  },
+  {
+   "match": [
+    "macaristan",
+    "hungary"
+   ],
+   "lon": 19.5,
+   "lat": 47.2,
+   "level": "country",
+   "region": "Europe",
+   "label": "Hungary"
+  },
+  {
+   "match": [
+    "suriye",
+    "syria"
+   ],
+   "lon": 38.5,
+   "lat": 35.0,
+   "level": "country",
+   "region": "Europe",
+   "label": "Syria"
+  },
+  {
+   "match": [
+    "turkiye",
+    "turkey"
+   ],
+   "lon": 35.2,
+   "lat": 39.0,
+   "level": "country",
+   "region": "Europe",
+   "label": "Turkey"
+  },
+  {
+   "match": [
+    "arhangay",
+    "arkhangai"
+   ],
+   "lon": 100.9,
+   "lat": 47.7,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bulgan aym",
+    "bulgan aimag"
+   ],
+   "lon": 103.5,
+   "lat": 48.8,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "ovorhangay",
+    "ovorkhangai"
+   ],
+   "lon": 102.8,
+   "lat": 45.8,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tov aym",
+    "tov aimag"
+   ],
+   "lon": 106.5,
+   "lat": 47.5,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Töv aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hongor aym",
+    "bayankhongor"
+   ],
+   "lon": 100.1,
+   "lat": 45.5,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "suhbaatar aym",
+    "sukhbaatar aimag"
+   ],
+   "lon": 113.9,
+   "lat": 46.3,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Sühbaatar aimag, Mongolia"
+  },
+  {
+   "match": [
+    "dund-gobi",
+    "dund–gobi",
+    "dundgobi",
+    "dund gobi"
+   ],
+   "lon": 106.3,
+   "lat": 45.6,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Dundgobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "selenge aym",
+    "selenge aimag"
+   ],
+   "lon": 106.0,
+   "lat": 49.6,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Selenge aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hovsgol aym",
+    "khovsgol"
+   ],
+   "lon": 99.5,
+   "lat": 50.0,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Hövsgöl aimag, Mongolia"
+  },
+  {
+   "match": [
+    "omnogobi",
+    "omnogovi"
+   ],
+   "lon": 104.0,
+   "lat": 43.5,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Ömnögobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "uvs aym",
+    "ubs aym",
+    "uvs aimag"
+   ],
+   "lon": 92.5,
+   "lat": 49.7,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Uvs aimag, Mongolia"
+  },
+  {
+   "match": [
+    "olgii"
+   ],
+   "lon": 89.9,
+   "lat": 48.5,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hentii aym",
+    "khentii"
+   ],
+   "lon": 110.3,
+   "lat": 47.6,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Hentii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "altay aym",
+    "gobi-altai",
+    "govi-altai"
+   ],
+   "lon": 95.5,
+   "lat": 45.8,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "govisumber"
+   ],
+   "lon": 108.6,
+   "lat": 46.4,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Govisümber aimag, Mongolia"
+  },
+  {
+   "match": [
+    "zavhan aym",
+    "zavkhan"
+   ],
+   "lon": 96.0,
+   "lat": 48.3,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Zavhan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hovd aym",
+    "khovd aimag"
+   ],
+   "lon": 92.0,
+   "lat": 47.0,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "dorno-gobi",
+    "dornogobi",
+    "dornogovi"
+   ],
+   "lon": 110.4,
+   "lat": 44.5,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Dornogobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "dornod aym",
+    "dornod aimag"
+   ],
+   "lon": 114.5,
+   "lat": 47.9,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Dornod aimag, Mongolia"
+  },
+  {
+   "match": [
+    "c mogolistan",
+    "inner mongolia"
+   ],
+   "lon": 113.0,
+   "lat": 43.5,
+   "level": "province",
+   "region": "Orhon",
+   "label": "Inner Mongolia, China"
+  },
+  {
+   "match": [
+    "hasaat sumun",
+    "hasaat somon"
+   ],
+   "lon": 103.17,
+   "lat": 47.47,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Hashaat sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tariyat sumun",
+    "tariyat somon"
+   ],
+   "lon": 99.88,
+   "lat": 48.16,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Tariat sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hoton sumun",
+    "hotont sumun"
+   ],
+   "lon": 102.47,
+   "lat": 47.37,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Hotont sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "erdene mandal sumun",
+    "erdenemandal sumun"
+   ],
+   "lon": 101.37,
+   "lat": 48.53,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Erdenemandal sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tsetserleg sumun"
+   ],
+   "lon": 101.23,
+   "lat": 48.87,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Tsetserleg sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "h tamir sumun"
+   ],
+   "lon": 101.2,
+   "lat": 47.58,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Ih Tamir sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "mogod sumun"
+   ],
+   "lon": 102.99,
+   "lat": 48.27,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Mogod sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayan-agt sumun"
+   ],
+   "lon": 102.05,
+   "lat": 48.54,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bayan-Agt sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "sayhan sumun"
+   ],
+   "lon": 102.63,
+   "lat": 48.66,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Saikhan sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hutag ondor sumun"
+   ],
+   "lon": 102.68,
+   "lat": 49.38,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Hutag-Öndör sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "buregh"
+   ],
+   "lon": 103.8,
+   "lat": 48.95,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Büregkhangai sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "gurvan bulag sumun"
+   ],
+   "lon": 103.5,
+   "lat": 47.73,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Gurvanbulag sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hisigondor sumun"
+   ],
+   "lon": 103.45,
+   "lat": 48.3,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Hishig-Öndör sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "dasincilen"
+   ],
+   "lon": 104.05,
+   "lat": 47.85,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Dashinchilen sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "uyanga sumun"
+   ],
+   "lon": 102.29,
+   "lat": 46.46,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Uyanga sum, Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "ovorhangay aymagi, bogd sumun"
+   ],
+   "lon": 100.76,
+   "lat": 44.67,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bogd sum, Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "nariin teel"
+   ],
+   "lon": 101.45,
+   "lat": 45.97,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Nariinteel sum, Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "baruun bayan ulaan"
+   ],
+   "lon": 101.47,
+   "lat": 45.18,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Baruun Bayan-Ulaan sum, Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "ovorhangay aymagi, olziit sumun"
+   ],
+   "lon": 102.55,
+   "lat": 46.6,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Ölziit sum, Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "delger haan sumun"
+   ],
+   "lon": 104.55,
+   "lat": 46.62,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Delgerhaan sum, Töv aimag, Mongolia"
+  },
+  {
+   "match": [
+    "zaamar sumun"
+   ],
+   "lon": 104.8,
+   "lat": 48.22,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Zaamar sum, Töv aimag, Mongolia"
+  },
+  {
+   "match": [
+    "lun sumun"
+   ],
+   "lon": 105.25,
+   "lat": 47.87,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Lün sum, Töv aimag, Mongolia"
+  },
+  {
+   "match": [
+    "buu tsagaan",
+    "buutsagaan",
+    "buu-tsagaan"
+   ],
+   "lon": 98.69,
+   "lat": 46.17,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Buutsagaan sum, Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bombogor sumun"
+   ],
+   "lon": 99.62,
+   "lat": 46.2,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bömbögör sum, Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hongor aymagi, olziit sumun"
+   ],
+   "lon": 100.85,
+   "lat": 46.6,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Ölziit sum, Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "galuut sumun"
+   ],
+   "lon": 100.12,
+   "lat": 46.7,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Galuut sum, Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "sine jinst"
+   ],
+   "lon": 99.3,
+   "lat": 44.55,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Shinejinst sum, Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayanhongor aymagi, bogd sumun"
+   ],
+   "lon": 100.3,
+   "lat": 44.68,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bogd sum, Bayanhongor aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tuvsinsiree"
+   ],
+   "lon": 111.8,
+   "lat": 46.2,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Tüvshinshiree sum, Sühbaatar aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayandelger somon"
+   ],
+   "lon": 112.35,
+   "lat": 45.73,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bayandelger sum, Sühbaatar aimag, Mongolia"
+  },
+  {
+   "match": [
+    "delgertsogt sumun",
+    "delger tsogt sumun"
+   ],
+   "lon": 106.37,
+   "lat": 46.12,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Delgertsogt sum, Dundgobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "gobi-ugtaal"
+   ],
+   "lon": 107.3,
+   "lat": 46.03,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Gobi-Ugtaal sum, Dundgobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "selenge aymagi, mandal sumun"
+   ],
+   "lon": 106.68,
+   "lat": 48.85,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Mandal sum, Selenge aimag, Mongolia"
+  },
+  {
+   "match": [
+    "sevrey sumun"
+   ],
+   "lon": 102.17,
+   "lat": 43.6,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Sevrei sum, Ömnögobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hanbogd sumun"
+   ],
+   "lon": 107.2,
+   "lat": 43.2,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Hanbogd sum, Ömnögobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "nomgon sumun"
+   ],
+   "lon": 105.15,
+   "lat": 42.84,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Nomgon sum, Ömnögobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "manlay sumun"
+   ],
+   "lon": 106.85,
+   "lat": 44.08,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Manlai sum, Ömnögobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bohmoron sumun"
+   ],
+   "lon": 90.95,
+   "lat": 49.6,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Böhmörön sum, Uvs aimag, Mongolia"
+  },
+  {
+   "match": [
+    "turgen sumun"
+   ],
+   "lon": 91.65,
+   "lat": 49.95,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Türgen sum, Uvs aimag, Mongolia"
+  },
+  {
+   "match": [
+    "sagil sumun"
+   ],
+   "lon": 91.6,
+   "lat": 50.35,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Sagil sum, Uvs aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayannuur sumun"
+   ],
+   "lon": 91.18,
+   "lat": 48.93,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bayannuur sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bugatsumun",
+    "olgii aymagi, bugat sumun"
+   ],
+   "lon": 89.97,
+   "lat": 49.04,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bugat sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "ulaanhus sumun",
+    "ulaan hus sumun"
+   ],
+   "lon": 89.45,
+   "lat": 49.05,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Ulaanhus sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "nogoon nuur sumun"
+   ],
+   "lon": 90.22,
+   "lat": 49.61,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Nogoonnuur sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "altantsogts sumun"
+   ],
+   "lon": 90.45,
+   "lat": 49.05,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Altantsögts sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tsengel sumun"
+   ],
+   "lon": 89.13,
+   "lat": 48.95,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Tsengel sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bor ondor sumun"
+   ],
+   "lon": 109.4,
+   "lat": 46.27,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bor-Öndör sum, Hentii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "batsireet sumun"
+   ],
+   "lon": 110.17,
+   "lat": 48.69,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Batshireet sum, Hentii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tsenhermandal sumun"
+   ],
+   "lon": 109.05,
+   "lat": 47.73,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Tsenhermandal sum, Hentii aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tsagaan uul sumun"
+   ],
+   "lon": 98.78,
+   "lat": 49.55,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Tsagaan-Uul sum, Hövsgöl aimag, Mongolia"
+  },
+  {
+   "match": [
+    "rincenlhumbe sumun"
+   ],
+   "lon": 99.67,
+   "lat": 51.12,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Rinchinlhümbe sum, Hövsgöl aimag, Mongolia"
+  },
+  {
+   "match": [
+    "esonbulag"
+   ],
+   "lon": 96.2,
+   "lat": 46.37,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Esönbulag sum, Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "biger sumun"
+   ],
+   "lon": 97.17,
+   "lat": 45.71,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Biger sum, Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bugat sumun, bugat kayasi"
+   ],
+   "lon": 94.35,
+   "lat": 45.55,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bugat sum, Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "taysir sumun"
+   ],
+   "lon": 96.5,
+   "lat": 46.7,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Taishir sum, Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "candmani sumun"
+   ],
+   "lon": 95.8,
+   "lat": 45.35,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Chandmani sum, Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "h uul sumun"
+   ],
+   "lon": 98.75,
+   "lat": 48.68,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Ih-Uul sum, Zavhan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayantes sumun"
+   ],
+   "lon": 97.65,
+   "lat": 49.7,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Bayantes sum, Zavhan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "erdene buren sumun"
+   ],
+   "lon": 91.45,
+   "lat": 48.5,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Erdenebüren sum, Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "manhan sumun"
+   ],
+   "lon": 92.07,
+   "lat": 47.4,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Manhan sum, Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "buyant sumun"
+   ],
+   "lon": 91.75,
+   "lat": 48.05,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Buyant sum, Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "darvi sumun"
+   ],
+   "lon": 93.62,
+   "lat": 46.95,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Darvi sum, Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "hovd aymagi, altay sumun"
+   ],
+   "lon": 92.3,
+   "lat": 45.8,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Altai sum, Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "dalanjargalan"
+   ],
+   "lon": 109.4,
+   "lat": 45.95,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Dalanjargalan sum, Dornogobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "otog hosuun"
+   ],
+   "lon": 107.98,
+   "lat": 39.1,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Otog banner, Ordos, Inner Mongolia, China"
+  },
+  {
+   "match": [
+    "baotou",
+    "darhan moominggan"
+   ],
+   "lon": 110.43,
+   "lat": 41.7,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Darhan Muminggan banner, Baotou, Inner Mongolia, China"
+  },
+  {
+   "match": [
+    "hosoo tsaydam",
+    "khoshoo tsaidam"
+   ],
+   "lon": 102.83,
+   "lat": 47.56,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Höshöö Tsaidam, Hashaat sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "huis tolgoy",
+    "huis tolgoi"
+   ],
+   "lon": 102.98,
+   "lat": 48.7,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Hüis Tolgoi, Mogod sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "siveet ulaan"
+   ],
+   "lon": 102.25,
+   "lat": 48.55,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Shiveet Ulaan, Bayan-Agt sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "nomgon vadisi"
+   ],
+   "lon": 103.1,
+   "lat": 47.45,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Nomgon valley, Hashaat sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "ongin vadisi",
+    "maantiin burd"
+   ],
+   "lon": 102.18,
+   "lat": 46.33,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Ongi river (Maanit), Uyanga sum, Övörhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayan tsogt",
+    "bayan-zurh",
+    "tsagaan oboo arazisi"
+   ],
+   "lon": 107.48,
+   "lat": 47.69,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Tonyukuk site, Bayan Tsogt, Erdene sum, Töv aimag, Mongolia"
+  },
+  {
+   "match": [
+    "h hosoot vadisi"
+   ],
+   "lon": 104.6,
+   "lat": 46.65,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Ih Höshööt (Küli Chor site), Delgerhaan sum, Töv aimag, Mongolia"
+  },
+  {
+   "match": [
+    "dongoyn siree"
+   ],
+   "lon": 111.0,
+   "lat": 45.95,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Dongoin Shiree, Tüvshinshiree sum, Sühbaatar aimag, Mongolia"
+  },
+  {
+   "match": [
+    "bayan suudal"
+   ],
+   "lon": 106.2,
+   "lat": 48.74,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Bayan Suudal (Boroo), Mandal sum, Selenge aimag, Mongolia"
+  },
+  {
+   "match": [
+    "mogoyn sine us"
+   ],
+   "lon": 102.75,
+   "lat": 48.85,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Mogoin Shine Us, Saikhan sum, Bulgan aimag, Mongolia"
+  },
+  {
+   "match": [
+    "doloon mod",
+    "hoid terh"
+   ],
+   "lon": 99.75,
+   "lat": 48.25,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Hoid Terh river (Tariat), Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "karabalgas",
+    "kara–balgasun",
+    "kara-balgasun"
+   ],
+   "lon": 102.66,
+   "lat": 47.43,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Karabalgasun (Ordu-Baliq), Hotont sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "yamaan us",
+    "hanan had"
+   ],
+   "lon": 92.25,
+   "lat": 45.85,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Yamaan Us, Altai sum, Hovd aimag, Mongolia"
+  },
+  {
+   "match": [
+    "altan had kayasi"
+   ],
+   "lon": 97.1,
+   "lat": 45.75,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Altan Had, Biger sum, Gobi-Altay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "del uul"
+   ],
+   "lon": 106.1,
+   "lat": 44.9,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Del Uul, Ölziit sum, Dundgobi aimag, Mongolia"
+  },
+  {
+   "match": [
+    "tayhar kayasi"
+   ],
+   "lon": 101.55,
+   "lat": 47.62,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Taikhar rock, Ih Tamir sum, Arhangay aimag, Mongolia"
+  },
+  {
+   "match": [
+    "coyr vadisi",
+    "baga sansar"
+   ],
+   "lon": 108.36,
+   "lat": 46.36,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Choir, Govisümber aimag, Mongolia"
+  },
+  {
+   "match": [
+    "sinjan uygur",
+    "sincan uygur",
+    "uygur ozerk",
+    "xinjiang"
+   ],
+   "lon": 85.3,
+   "lat": 41.1,
+   "level": "province",
+   "region": "Turfan",
+   "label": "Xinjiang, China"
+  },
+  {
+   "match": [
+    "le-kazak ozerk"
+   ],
+   "lon": 81.3,
+   "lat": 43.9,
+   "level": "province",
+   "region": "Turfan",
+   "label": "Ili Kazakh Autonomous Prefecture, Xinjiang, China"
+  },
+  {
+   "match": [
+    "kisi konakay"
+   ],
+   "lon": 81.6,
+   "lat": 43.2,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Xiao Hongnahai, Zhaosu county, Ili, Xinjiang, China"
+  },
+  {
+   "match": [
+    "shaanxi"
+   ],
+   "lon": 108.9,
+   "lat": 35.2,
+   "level": "province",
+   "region": "Turfan",
+   "label": "Shaanxi, China"
+  },
+  {
+   "match": [
+    "xian sehri",
+    "zhang du yuan"
+   ],
+   "lon": 108.94,
+   "lat": 34.34,
+   "level": "district",
+   "region": "Turfan",
+   "label": "Xi'an, Shaanxi, China"
+  },
+  {
+   "match": [
+    "gansu"
+   ],
+   "lon": 100.5,
+   "lat": 37.8,
+   "level": "province",
+   "region": "Turfan",
+   "label": "Gansu, China"
+  },
+  {
+   "match": [
+    "dunhuan",
+    "bin buda"
+   ],
+   "lon": 94.81,
+   "lat": 40.04,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Mogao caves, Dunhuang, Gansu, China"
+  },
+  {
+   "match": [
+    "turfan"
+   ],
+   "lon": 89.19,
+   "lat": 42.95,
+   "level": "district",
+   "region": "Turfan",
+   "label": "Turfan, Xinjiang, China"
+  },
+  {
+   "match": [
+    "bezeklik"
+   ],
+   "lon": 89.54,
+   "lat": 42.95,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Bezeklik caves, Turfan, Xinjiang, China"
+  },
+  {
+   "match": [
+    "yargol"
+   ],
+   "lon": 89.06,
+   "lat": 42.95,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Yarkhoto (Jiaohe), Turfan, Xinjiang, China"
+  },
+  {
+   "match": [
+    "kara hoja",
+    "kara hoca"
+   ],
+   "lon": 89.53,
+   "lat": 42.85,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Qocho (Gaochang), Turfan, Xinjiang, China"
+  },
+  {
+   "match": [
+    "sanci hui",
+    "cimsar"
+   ],
+   "lon": 89.18,
+   "lat": 44.0,
+   "level": "district",
+   "region": "Turfan",
+   "label": "Jimsar county, Changji, Xinjiang, China"
+  },
+  {
+   "match": [
+    "aksu ilcesi"
+   ],
+   "lon": 80.26,
+   "lat": 41.17,
+   "level": "province",
+   "region": "Turfan",
+   "label": "Aksu prefecture, Xinjiang, China"
+  },
+  {
+   "match": [
+    "kumtura"
+   ],
+   "lon": 82.68,
+   "lat": 41.7,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Kumtura caves, Kucha, Xinjiang, China"
+  },
+  {
+   "match": [
+    "hoten"
+   ],
+   "lon": 79.92,
+   "lat": 37.11,
+   "level": "district",
+   "region": "Turfan",
+   "label": "Hotan, Xinjiang, China"
+  },
+  {
+   "match": [
+    "miran ilcesi"
+   ],
+   "lon": 88.97,
+   "lat": 39.23,
+   "level": "district",
+   "region": "Turfan",
+   "label": "Miran, Xinjiang, China"
+  },
+  {
+   "match": [
+    "almati bolgesi",
+    "almaty oblast"
+   ],
+   "lon": 78.4,
+   "lat": 44.8,
+   "level": "province",
+   "region": "Kazakstan",
+   "label": "Almaty oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "aktobe"
+   ],
+   "lon": 58.0,
+   "lat": 48.6,
+   "level": "province",
+   "region": "Kazakstan",
+   "label": "Aktobe oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "dogu kazakistan"
+   ],
+   "lon": 82.6,
+   "lat": 48.8,
+   "level": "province",
+   "region": "Kazakstan",
+   "label": "East Kazakhstan oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "cambil bolgesi",
+    "jambil bolgesi"
+   ],
+   "lon": 72.0,
+   "lat": 44.3,
+   "level": "province",
+   "region": "Kazakstan",
+   "label": "Jambyl oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "turkistan bolgesi"
+   ],
+   "lon": 68.5,
+   "lat": 42.6,
+   "level": "province",
+   "region": "Kazakstan",
+   "label": "Turkistan oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "esik sehri"
+   ],
+   "lon": 77.45,
+   "lat": 43.35,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Esik, Almaty oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "lek nehri"
+   ],
+   "lon": 57.2,
+   "lat": 50.7,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Ilek river valley, Aktobe oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "urjar"
+   ],
+   "lon": 81.63,
+   "lat": 47.1,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Urjar district, East Kazakhstan, Kazakhstan"
+  },
+  {
+   "match": [
+    "korday"
+   ],
+   "lon": 74.7,
+   "lat": 43.04,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Korday district, Jambyl oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "turkistan sehri",
+    "kultobe tepesi"
+   ],
+   "lon": 68.27,
+   "lat": 43.29,
+   "level": "site",
+   "region": "Kazakstan",
+   "label": "Kültöbe, Turkistan city, Kazakhstan"
+  },
+  {
+   "match": [
+    "tamgali vadisi"
+   ],
+   "lon": 75.53,
+   "lat": 43.8,
+   "level": "site",
+   "region": "Kazakstan",
+   "label": "Tamgaly, Jambyl district, Almaty oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "akterek"
+   ],
+   "lon": 75.95,
+   "lat": 43.28,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Akterek, Jambyl district, Almaty oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "kuljabasi"
+   ],
+   "lon": 75.3,
+   "lat": 43.55,
+   "level": "site",
+   "region": "Kazakstan",
+   "label": "Kulzhabasy, near Otar station, Kazakhstan"
+  },
+  {
+   "match": [
+    "almali nehri"
+   ],
+   "lon": 75.75,
+   "lat": 43.68,
+   "level": "site",
+   "region": "Kazakstan",
+   "label": "Almaly river valley, N of Kopa station, Almaty oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "karatau koy"
+   ],
+   "lon": 70.47,
+   "lat": 43.18,
+   "level": "district",
+   "region": "Talas",
+   "label": "Karatau, Talas district, Jambyl oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "kemer kayasi"
+   ],
+   "lon": 70.62,
+   "lat": 43.3,
+   "level": "site",
+   "region": "Talas",
+   "label": "Kemer rock, Kyzyltau, NE of Karatau, Kazakhstan"
+  },
+  {
+   "match": [
+    "jambil bolgesi, merke",
+    "merke district"
+   ],
+   "lon": 73.18,
+   "lat": 42.87,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Merke district, Jambyl oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "sandik yaylasi"
+   ],
+   "lon": 73.25,
+   "lat": 42.65,
+   "level": "site",
+   "region": "Kazakstan",
+   "label": "Sandyk plateau, Merke district, Kazakhstan"
+  },
+  {
+   "match": [
+    "juan tobe"
+   ],
+   "lon": 71.37,
+   "lat": 43.03,
+   "level": "site",
+   "region": "Talas",
+   "label": "Juan-Töbe, 15 km N of Taraz, Kazakhstan"
+  },
+  {
+   "match": [
+    "taraz"
+   ],
+   "lon": 71.37,
+   "lat": 42.9,
+   "level": "district",
+   "region": "Talas",
+   "label": "Taraz, Jambyl oblast, Kazakhstan"
+  },
+  {
+   "match": [
+    "kurcum"
+   ],
+   "lon": 83.65,
+   "lat": 48.57,
+   "level": "district",
+   "region": "Kazakstan",
+   "label": "Kurchum district, East Kazakhstan, Kazakhstan"
+  },
+  {
+   "match": [
+    "talas"
+   ],
+   "lon": 72.5,
+   "lat": 42.4,
+   "level": "province",
+   "region": "Talas",
+   "label": "Talas oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "talas sehrinden",
+    "talas sehrinin"
+   ],
+   "lon": 72.24,
+   "lat": 42.52,
+   "level": "district",
+   "region": "Talas",
+   "label": "Talas town, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "saz-bulak",
+    "taldi suu"
+   ],
+   "lon": 72.24,
+   "lat": 42.52,
+   "level": "district",
+   "region": "Talas",
+   "label": "Talas district, Talas oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "ayirtam"
+   ],
+   "lon": 72.33,
+   "lat": 42.47,
+   "level": "site",
+   "region": "Talas",
+   "label": "Ayirtam-Ay, 8 km SE of Talas, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "con-arik"
+   ],
+   "lon": 72.45,
+   "lat": 42.48,
+   "level": "site",
+   "region": "Talas",
+   "label": "Jon-Aryk, Talas valley, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "terek-say"
+   ],
+   "lon": 72.2,
+   "lat": 42.62,
+   "level": "site",
+   "region": "Talas",
+   "label": "Terek-Say pass, N of Talas, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "kuru-bakayir"
+   ],
+   "lon": 71.6,
+   "lat": 42.42,
+   "level": "site",
+   "region": "Talas",
+   "label": "Kuru-Bakayr pass, W Talas valley, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "cacikey"
+   ],
+   "lon": 72.25,
+   "lat": 42.73,
+   "level": "site",
+   "region": "Talas",
+   "label": "Chong- and Kichi-Chachykey, 25 km N of Talas, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "cacoy"
+   ],
+   "lon": 72.25,
+   "lat": 42.78,
+   "level": "site",
+   "region": "Talas",
+   "label": "Kichi-Chachoy, 30 km N of Talas, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "acik tas arazisi"
+   ],
+   "lon": 72.3,
+   "lat": 42.53,
+   "level": "district",
+   "region": "Talas",
+   "label": "Ak-Tash on the Talas river, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "koysari"
+   ],
+   "lon": 77.97,
+   "lat": 42.57,
+   "level": "site",
+   "region": "Talas",
+   "label": "Koysary, Jeti-Ögüz district, Issyk-Kul, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "isik-kol",
+    "isik-gol",
+    "issyk-kul"
+   ],
+   "lon": 77.8,
+   "lat": 42.2,
+   "level": "province",
+   "region": "Talas",
+   "label": "Issyk-Kul oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "ciyin-tas"
+   ],
+   "lon": 76.3,
+   "lat": 42.17,
+   "level": "site",
+   "region": "Talas",
+   "label": "Chiyin-Tash, near Ak-Ölöng, Ton district, Issyk-Kul, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "ornok"
+   ],
+   "lon": 76.9,
+   "lat": 42.63,
+   "level": "site",
+   "region": "Talas",
+   "label": "Örnök, N shore of Issyk-Kul, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "narin"
+   ],
+   "lon": 75.0,
+   "lat": 41.4,
+   "level": "province",
+   "region": "Talas",
+   "label": "Naryn oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "kockor"
+   ],
+   "lon": 75.75,
+   "lat": 42.21,
+   "level": "district",
+   "region": "Talas",
+   "label": "Kochkor district, Naryn oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "kara-suu koyunden"
+   ],
+   "lon": 75.85,
+   "lat": 42.15,
+   "level": "site",
+   "region": "Talas",
+   "label": "Kara-Suu, Kochkor district, Naryn oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "celal-abad"
+   ],
+   "lon": 72.5,
+   "lat": 41.4,
+   "level": "province",
+   "region": "Talas",
+   "label": "Jalal-Abad oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "toktogul"
+   ],
+   "lon": 72.94,
+   "lat": 41.87,
+   "level": "district",
+   "region": "Talas",
+   "label": "Toktogul district, Jalal-Abad oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "batken"
+   ],
+   "lon": 70.8,
+   "lat": 39.9,
+   "level": "province",
+   "region": "Fergana",
+   "label": "Batken oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "ozgon"
+   ],
+   "lon": 73.3,
+   "lat": 40.77,
+   "level": "district",
+   "region": "Fergana",
+   "label": "Özgön (Uzgen), Osh oblast, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "soro basat"
+   ],
+   "lon": 73.25,
+   "lat": 40.81,
+   "level": "site",
+   "region": "Fergana",
+   "label": "Shoro-Bashat, 7 km NW of Özgön, Kyrgyzstan"
+  },
+  {
+   "match": [
+    "fergana bolgesi",
+    "fergana"
+   ],
+   "lon": 71.6,
+   "lat": 40.45,
+   "level": "province",
+   "region": "Fergana",
+   "label": "Fergana oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "os hona"
+   ],
+   "lon": 71.78,
+   "lat": 40.3,
+   "level": "site",
+   "region": "Fergana",
+   "label": "Osh-Khona, S of Fergana city, Uzbekistan"
+  },
+  {
+   "match": [
+    "kuva sehir"
+   ],
+   "lon": 72.07,
+   "lat": 40.52,
+   "level": "site",
+   "region": "Fergana",
+   "label": "Quva, Fergana oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "kaskaderya"
+   ],
+   "lon": 66.0,
+   "lat": 38.7,
+   "level": "province",
+   "region": "Fergana",
+   "label": "Kashkadarya oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "dehkanabad"
+   ],
+   "lon": 66.48,
+   "lat": 38.35,
+   "level": "district",
+   "region": "Fergana",
+   "label": "Dehqonobod district, Kashkadarya, Uzbekistan"
+  },
+  {
+   "match": [
+    "andijan"
+   ],
+   "lon": 72.4,
+   "lat": 40.75,
+   "level": "province",
+   "region": "Fergana",
+   "label": "Andijan oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "merhamet"
+   ],
+   "lon": 72.33,
+   "lat": 40.5,
+   "level": "district",
+   "region": "Fergana",
+   "label": "Marhamat district, Andijan oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "namengan",
+    "namangan"
+   ],
+   "lon": 71.1,
+   "lat": 41.0,
+   "level": "province",
+   "region": "Fergana",
+   "label": "Namangan oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "cartak"
+   ],
+   "lon": 71.82,
+   "lat": 41.07,
+   "level": "district",
+   "region": "Fergana",
+   "label": "Chartak district, Namangan oblast, Uzbekistan"
+  },
+  {
+   "match": [
+    "sfara"
+   ],
+   "lon": 70.63,
+   "lat": 40.12,
+   "level": "district",
+   "region": "Fergana",
+   "label": "Isfara valley, Sughd, Tajikistan"
+  },
+  {
+   "match": [
+    "mug dagi"
+   ],
+   "lon": 68.07,
+   "lat": 39.33,
+   "level": "site",
+   "region": "Fergana",
+   "label": "Mount Mugh, Zarafshan valley, Tajikistan"
+  },
+  {
+   "match": [
+    "voronej"
+   ],
+   "lon": 40.0,
+   "lat": 50.9,
+   "level": "province",
+   "region": "Europe",
+   "label": "Voronezh oblast, Russia"
+  },
+  {
+   "match": [
+    "mayatsk"
+   ],
+   "lon": 39.23,
+   "lat": 50.99,
+   "level": "site",
+   "region": "Europe",
+   "label": "Mayatskoye gorodishche, Don valley, Voronezh oblast, Russia"
+  },
+  {
+   "match": [
+    "rostov"
+   ],
+   "lon": 41.0,
+   "lat": 47.7,
+   "level": "province",
+   "region": "Europe",
+   "label": "Rostov oblast, Russia"
+  },
+  {
+   "match": [
+    "salsk"
+   ],
+   "lon": 41.55,
+   "lat": 46.48,
+   "level": "district",
+   "region": "Europe",
+   "label": "Salsk district, Rostov oblast, Russia"
+  },
+  {
+   "match": [
+    "krivyansk"
+   ],
+   "lon": 40.07,
+   "lat": 47.4,
+   "level": "site",
+   "region": "Europe",
+   "label": "Krivyanskaya, Rostov oblast, Russia"
+  },
+  {
+   "match": [
+    "manic henri",
+    "manic nehri"
+   ],
+   "lon": 42.0,
+   "lat": 46.65,
+   "level": "district",
+   "region": "Europe",
+   "label": "Manych valley, Rostov oblast, Russia"
+  },
+  {
+   "match": [
+    "kalmik"
+   ],
+   "lon": 45.3,
+   "lat": 46.5,
+   "level": "province",
+   "region": "Europe",
+   "label": "Kalmykia, Russia"
+  },
+  {
+   "match": [
+    "kermen tolga"
+   ],
+   "lon": 44.3,
+   "lat": 46.25,
+   "level": "site",
+   "region": "Europe",
+   "label": "Kermen-Tolga kurgans, near Elista, Kalmykia, Russia"
+  },
+  {
+   "match": [
+    "udmurt"
+   ],
+   "lon": 52.9,
+   "lat": 57.4,
+   "level": "province",
+   "region": "Europe",
+   "label": "Udmurtia, Russia"
+  },
+  {
+   "match": [
+    "sedyar"
+   ],
+   "lon": 52.9,
+   "lat": 58.05,
+   "level": "site",
+   "region": "Europe",
+   "label": "Sedyar, Balezino district, Udmurtia, Russia"
+  },
+  {
+   "match": [
+    "perm bolgesi"
+   ],
+   "lon": 56.2,
+   "lat": 59.3,
+   "level": "province",
+   "region": "Europe",
+   "label": "Perm krai, Russia"
+  },
+  {
+   "match": [
+    "veresagin"
+   ],
+   "lon": 54.65,
+   "lat": 58.08,
+   "level": "district",
+   "region": "Europe",
+   "label": "Vereshchagino district, Perm krai, Russia"
+  },
+  {
+   "match": [
+    "karacay-cerkes"
+   ],
+   "lon": 41.8,
+   "lat": 43.85,
+   "level": "province",
+   "region": "Europe",
+   "label": "Karachay-Cherkessia, Russia"
+  },
+  {
+   "match": [
+    "karacayevsk"
+   ],
+   "lon": 41.93,
+   "lat": 43.77,
+   "level": "district",
+   "region": "Europe",
+   "label": "Karachayevsk, Karachay-Cherkessia, Russia"
+  },
+  {
+   "match": [
+    "humara"
+   ],
+   "lon": 41.93,
+   "lat": 43.87,
+   "level": "site",
+   "region": "Europe",
+   "label": "Khumara, Kuban valley, Karachay-Cherkessia, Russia"
+  },
+  {
+   "match": [
+    "arhiz"
+   ],
+   "lon": 41.48,
+   "lat": 43.68,
+   "level": "site",
+   "region": "Europe",
+   "label": "Nizhny Arkhyz, Karachay-Cherkessia, Russia"
+  },
+  {
+   "match": [
+    "tatarstan"
+   ],
+   "lon": 50.9,
+   "lat": 55.5,
+   "level": "province",
+   "region": "Europe",
+   "label": "Tatarstan, Russia"
+  },
+  {
+   "match": [
+    "bilyar"
+   ],
+   "lon": 50.38,
+   "lat": 54.98,
+   "level": "site",
+   "region": "Europe",
+   "label": "Bilyar, Alekseyevsk district, Tatarstan, Russia"
+  },
+  {
+   "match": [
+    "kirov bolgesi"
+   ],
+   "lon": 49.6,
+   "lat": 58.4,
+   "level": "province",
+   "region": "Europe",
+   "label": "Kirov oblast, Russia"
+  },
+  {
+   "match": [
+    "afanasyevo"
+   ],
+   "lon": 53.25,
+   "lat": 58.85,
+   "level": "district",
+   "region": "Europe",
+   "label": "Afanasyevo, Kirov oblast, Russia"
+  },
+  {
+   "match": [
+    "rusya, kurgan"
+   ],
+   "lon": 65.0,
+   "lat": 55.5,
+   "level": "province",
+   "region": "Europe",
+   "label": "Kurgan oblast, Russia"
+  },
+  {
+   "match": [
+    "alabuga"
+   ],
+   "lon": 64.5,
+   "lat": 55.6,
+   "level": "district",
+   "region": "Europe",
+   "label": "Alabuga river, Kurgan oblast, Russia"
+  },
+  {
+   "match": [
+    "donetsk"
+   ],
+   "lon": 37.8,
+   "lat": 48.0,
+   "level": "province",
+   "region": "Europe",
+   "label": "Donetsk oblast, Ukraine"
+  },
+  {
+   "match": [
+    "harkov"
+   ],
+   "lon": 36.5,
+   "lat": 49.6,
+   "level": "province",
+   "region": "Europe",
+   "label": "Kharkiv oblast, Ukraine"
+  },
+  {
+   "match": [
+    "mayaki"
+   ],
+   "lon": 37.67,
+   "lat": 48.95,
+   "level": "site",
+   "region": "Europe",
+   "label": "Mayaki, Siverskyi Donets, Ukraine"
+  },
+  {
+   "match": [
+    "torez"
+   ],
+   "lon": 38.6,
+   "lat": 48.03,
+   "level": "district",
+   "region": "Europe",
+   "label": "Torez, Donetsk oblast, Ukraine"
+  },
+  {
+   "match": [
+    "eshar"
+   ],
+   "lon": 36.43,
+   "lat": 49.75,
+   "level": "site",
+   "region": "Europe",
+   "label": "Eskhar, Zmiiv district, Kharkiv oblast, Ukraine"
+  },
+  {
+   "match": [
+    "novoselovsk"
+   ],
+   "lon": 37.8,
+   "lat": 49.0,
+   "level": "site",
+   "region": "Europe",
+   "label": "Novoselivka gorodishche, Lyman district, Donetsk oblast, Ukraine"
+  },
+  {
+   "match": [
+    "sidorovo"
+   ],
+   "lon": 37.5,
+   "lat": 48.95,
+   "level": "site",
+   "region": "Europe",
+   "label": "Sydorove gorodishche, Donetsk oblast, Ukraine"
+  },
+  {
+   "match": [
+    "tallinn"
+   ],
+   "lon": 24.75,
+   "lat": 59.44,
+   "level": "district",
+   "region": "Europe",
+   "label": "Tallinn area, Estonia"
+  },
+  {
+   "match": [
+    "nagyszentmikl",
+    "torontal"
+   ],
+   "lon": 20.63,
+   "lat": 46.07,
+   "level": "site",
+   "region": "Europe",
+   "label": "Nagyszentmiklós (Sânnicolau Mare), Banat"
+  },
+  {
+   "match": [
+    "szeged",
+    "kiskundorozsma"
+   ],
+   "lon": 20.0566,
+   "lat": 46.2985,
+   "level": "site",
+   "region": "Europe",
+   "label": "Szeged area, Csongrád-Csanád, Hungary"
+  },
+  {
+   "match": [
+    "sura antik",
+    "rakka"
+   ],
+   "lon": 38.8,
+   "lat": 35.92,
+   "level": "site",
+   "region": "Europe",
+   "label": "Sura on the Euphrates, near Raqqa, Syria"
+  },
+  {
+   "match": [
+    "mersin"
+   ],
+   "lon": 34.0,
+   "lat": 36.9,
+   "level": "province",
+   "region": "Europe",
+   "label": "Mersin province, Turkey"
+  },
+  {
+   "match": [
+    "gulnar"
+   ],
+   "lon": 33.4,
+   "lat": 36.34,
+   "level": "district",
+   "region": "Europe",
+   "label": "Gülnar, Mersin, Turkey"
+  },
+  {
+   "match": [
+    "altay cumhuriyeti",
+    "altai republic"
+   ],
+   "lon": 86.5,
+   "lat": 50.7,
+   "level": "province",
+   "region": "Altai",
+   "label": "Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "altay kr",
+    "altai krai"
+   ],
+   "lon": 82.5,
+   "lat": 52.5,
+   "level": "province",
+   "region": "Altai",
+   "label": "Altai krai, Russia"
+  },
+  {
+   "match": [
+    "kos agac",
+    "kos-agac",
+    "kosh-agach"
+   ],
+   "lon": 88.67,
+   "lat": 50.0,
+   "level": "district",
+   "region": "Altai",
+   "label": "Kosh-Agach, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kizil kabak",
+    "bar burgazi",
+    "taldu ayri"
+   ],
+   "lon": 89.0,
+   "lat": 49.8,
+   "level": "site",
+   "region": "Altai",
+   "label": "Bar-Burgazy / Kyzyl-Kabak, SE of Kosh-Agach, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "calgiz tobo"
+   ],
+   "lon": 88.67,
+   "lat": 49.9,
+   "level": "site",
+   "region": "Altai",
+   "label": "Jalgyz-Töbö, S of Kosh-Agach, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kurgak"
+   ],
+   "lon": 88.67,
+   "lat": 49.87,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kurgak, S of Kosh-Agach, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kuray koy"
+   ],
+   "lon": 87.92,
+   "lat": 50.22,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kuray, Kosh-Agach district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "teke turu",
+    "karagem"
+   ],
+   "lon": 87.75,
+   "lat": 50.25,
+   "level": "site",
+   "region": "Altai",
+   "label": "Teke-Turu, Karagem river, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "ust kan"
+   ],
+   "lon": 84.76,
+   "lat": 50.93,
+   "level": "district",
+   "region": "Altai",
+   "label": "Ust-Kan district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "mondur sokkon",
+    "mondur-sokkon"
+   ],
+   "lon": 84.55,
+   "lat": 50.85,
+   "level": "site",
+   "region": "Altai",
+   "label": "Mendur-Sokkon, Ust-Kan district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "yabogan"
+   ],
+   "lon": 85.06,
+   "lat": 50.62,
+   "level": "site",
+   "region": "Altai",
+   "label": "Yabogan, Ust-Kan district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "ust koksinsk"
+   ],
+   "lon": 85.6,
+   "lat": 50.27,
+   "level": "district",
+   "region": "Altai",
+   "label": "Ust-Koksa district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "katanda"
+   ],
+   "lon": 86.18,
+   "lat": 50.17,
+   "level": "site",
+   "region": "Altai",
+   "label": "Katanda, Ust-Koksa district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "onguday"
+   ],
+   "lon": 86.14,
+   "lat": 50.75,
+   "level": "district",
+   "region": "Altai",
+   "label": "Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "tuekta"
+   ],
+   "lon": 85.88,
+   "lat": 50.84,
+   "level": "site",
+   "region": "Altai",
+   "label": "Tuekta, Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kopcegen"
+   ],
+   "lon": 86.32,
+   "lat": 50.12,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kupchegen (Kür-Kechü), Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "bicik"
+   ],
+   "lon": 85.97,
+   "lat": 50.72,
+   "level": "site",
+   "region": "Altai",
+   "label": "Bichiktu-Boom, Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kara tu dagi"
+   ],
+   "lon": 86.0,
+   "lat": 50.68,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kara-Tu, near Bichiktu-Boom, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "cuy geyik"
+   ],
+   "lon": 87.1,
+   "lat": 50.4,
+   "level": "site",
+   "region": "Altai",
+   "label": "Chuy road km 765 (Adyr-Kaya), Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kalbak tas"
+   ],
+   "lon": 86.66,
+   "lat": 50.53,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kalbak-Tash, Chuy road km 721, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "kulada"
+   ],
+   "lon": 86.12,
+   "lat": 50.6,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kulada, Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "manirlu"
+   ],
+   "lon": 86.12,
+   "lat": 50.51,
+   "level": "site",
+   "region": "Altai",
+   "label": "Manyrlu-Kobi, S of Kulada, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "sogodek"
+   ],
+   "lon": 86.0,
+   "lat": 50.52,
+   "level": "site",
+   "region": "Altai",
+   "label": "Sogodek, SW of Kulada, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "semisart"
+   ],
+   "lon": 85.72,
+   "lat": 50.7,
+   "level": "site",
+   "region": "Altai",
+   "label": "Semisart, near Elo, Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "yaloman"
+   ],
+   "lon": 86.53,
+   "lat": 50.48,
+   "level": "site",
+   "region": "Altai",
+   "label": "Bolshoy Yaloman, Ongudai district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "negen nehrinin"
+   ],
+   "lon": 86.7,
+   "lat": 50.42,
+   "level": "site",
+   "region": "Altai",
+   "label": "Kezek-Elan, Nizhny Inegen, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "cuy oozu"
+   ],
+   "lon": 86.65,
+   "lat": 50.4,
+   "level": "site",
+   "region": "Altai",
+   "label": "Chuy-Oozy (Chuya mouth), Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "cemal"
+   ],
+   "lon": 86.0,
+   "lat": 51.4,
+   "level": "district",
+   "region": "Altai",
+   "label": "Chemal district, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "karban"
+   ],
+   "lon": 86.4,
+   "lat": 51.17,
+   "level": "site",
+   "region": "Altai",
+   "label": "Karban, Katun left bank opposite Kuyus, Altai Republic, Russia"
+  },
+  {
+   "match": [
+    "biryuzovaya"
+   ],
+   "lon": 85.6,
+   "lat": 51.75,
+   "level": "site",
+   "region": "Altai",
+   "label": "Biryuzovaya Katun, Altai krai, Russia"
+  },
+  {
+   "match": [
+    "slavgorod",
+    "arhangelskoye"
+   ],
+   "lon": 78.7,
+   "lat": 53.0,
+   "level": "district",
+   "region": "Altai",
+   "label": "Arkhangelskoye, Slavgorod district, Altai krai, Russia"
+  },
+  {
+   "match": [
+    "yanovaya",
+    "tugutup"
+   ],
+   "lon": 83.7,
+   "lat": 52.2,
+   "level": "district",
+   "region": "Altai",
+   "label": "Tugutyup near Yanovaya, Altai krai, Russia"
+  },
+  {
+   "match": [
+    "tiva cumhuriyeti",
+    "tuva cumhuriyeti",
+    "tuva republic"
+   ],
+   "lon": 94.5,
+   "lat": 51.5,
+   "level": "province",
+   "region": "Yenisei",
+   "label": "Tuva Republic, Russia"
+  },
+  {
+   "match": [
+    "uyuk",
+    "uyk nehri"
+   ],
+   "lon": 93.7,
+   "lat": 52.1,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Uyuk valley, Piy-Khem, Tuva, Russia"
+  },
+  {
+   "match": [
+    "tarlak"
+   ],
+   "lon": 93.45,
+   "lat": 52.1,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Tarlak, Uyuk valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "kokton",
+    "arjan"
+   ],
+   "lon": 93.65,
+   "lat": 52.08,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Arzhan / Köktön, Uyuk valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "turan dagi, tiva"
+   ],
+   "lon": 93.92,
+   "lat": 52.15,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Turan, Uyuk valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "oorzak"
+   ],
+   "lon": 93.8,
+   "lat": 52.12,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Oorzak, Uyuk valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "malinovka"
+   ],
+   "lon": 93.6,
+   "lat": 52.2,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Malinovka, Uyuk valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "ottuk das"
+   ],
+   "lon": 93.9,
+   "lat": 51.55,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Ottuk-Dash, Ulug-Khem left bank, Tuva, Russia"
+  },
+  {
+   "match": [
+    "barik dagi"
+   ],
+   "lon": 91.05,
+   "lat": 50.95,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Barlyk, S of Iyi-Tal, Tuva, Russia"
+  },
+  {
+   "match": [
+    "elegest",
+    "kara sug nehrinin"
+   ],
+   "lon": 94.4,
+   "lat": 51.5,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Elegest valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "begre"
+   ],
+   "lon": 92.1,
+   "lat": 51.35,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Begre river, Tuva, Russia"
+  },
+  {
+   "match": [
+    "aldii bel"
+   ],
+   "lon": 92.6,
+   "lat": 51.65,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Aldyy-Bel, Upper Yenisei right bank, Tuva, Russia"
+  },
+  {
+   "match": [
+    "caa hol"
+   ],
+   "lon": 92.6,
+   "lat": 51.58,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Chaa-Khol, Ulug-Khem, Tuva, Russia"
+  },
+  {
+   "match": [
+    "aymirlig"
+   ],
+   "lon": 92.62,
+   "lat": 51.5,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Aymyrlyg, S of Chaa-Khol, Tuva, Russia"
+  },
+  {
+   "match": [
+    "kizil cira"
+   ],
+   "lon": 93.75,
+   "lat": 51.7,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Kyzyl-Chyraa, Bayan-Kol, Tuva, Russia"
+  },
+  {
+   "match": [
+    "ejim"
+   ],
+   "lon": 93.55,
+   "lat": 51.75,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Ezhim river, Tuva, Russia"
+  },
+  {
+   "match": [
+    "bay bulun"
+   ],
+   "lon": 94.1,
+   "lat": 51.7,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Bay-Bulun, Ulug-Khem right bank below Elegest mouth, Tuva, Russia"
+  },
+  {
+   "match": [
+    "herbis baari",
+    "erbek"
+   ],
+   "lon": 93.85,
+   "lat": 51.85,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Erbek, Tuva, Russia"
+  },
+  {
+   "match": [
+    "ongar hovu"
+   ],
+   "lon": 93.93,
+   "lat": 51.85,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Ongar-Khovu, 19 km W of Erbek, Tuva, Russia"
+  },
+  {
+   "match": [
+    "sargal aksi"
+   ],
+   "lon": 95.3,
+   "lat": 51.65,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Sargal-Aksy, Kaa-Khem, 60 km E of Kyzyl, Tuva, Russia"
+  },
+  {
+   "match": [
+    "sanci koy",
+    "sanci vadisi"
+   ],
+   "lon": 92.3,
+   "lat": 51.47,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Shanchy, Chaa-Khol district, Tuva, Russia"
+  },
+  {
+   "match": [
+    "kara bulun"
+   ],
+   "lon": 93.6,
+   "lat": 51.85,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Kara-Bulun, NW of Bayan-Kol, Tuva, Russia"
+  },
+  {
+   "match": [
+    "bayan kol"
+   ],
+   "lon": 93.73,
+   "lat": 51.77,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Bayan-Kol, Tuva, Russia"
+  },
+  {
+   "match": [
+    "hemcik"
+   ],
+   "lon": 91.5,
+   "lat": 51.3,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Khemchik valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "hemcik bom",
+    "hemcik nehri agzi"
+   ],
+   "lon": 92.22,
+   "lat": 51.73,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Khemchik-Bom, Khemchik mouth, Tuva, Russia"
+  },
+  {
+   "match": [
+    "cirgaki"
+   ],
+   "lon": 91.4,
+   "lat": 51.05,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Chyrgaky, Khemchik valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "el baji"
+   ],
+   "lon": 91.3,
+   "lat": 51.2,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "El-Bazhy, Tuva, Russia"
+  },
+  {
+   "match": [
+    "cer carik"
+   ],
+   "lon": 91.5,
+   "lat": 51.25,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Cher-Charyk, Khemchik left bank, Tuva, Russia"
+  },
+  {
+   "match": [
+    "yme koy"
+   ],
+   "lon": 92.0,
+   "lat": 51.35,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Iyme, Khemchik valley, Tuva, Russia"
+  },
+  {
+   "match": [
+    "samagaltay"
+   ],
+   "lon": 95.0,
+   "lat": 50.6,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Samagaltay, Tes-Khem, Tuva, Russia"
+  },
+  {
+   "match": [
+    "sagli koy"
+   ],
+   "lon": 89.85,
+   "lat": 50.32,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Sagly, Ovyur district, Tuva, Russia"
+  },
+  {
+   "match": [
+    "kizil tey"
+   ],
+   "lon": 90.8,
+   "lat": 50.4,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Kyzyl-Tey, Ovyur district, Tuva, Russia"
+  },
+  {
+   "match": [
+    "cinge"
+   ],
+   "lon": 92.95,
+   "lat": 51.55,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Chinge river mouth, Ulug-Khem, Tuva, Russia"
+  },
+  {
+   "match": [
+    "bedelig"
+   ],
+   "lon": 92.95,
+   "lat": 51.58,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Bedelig, Ulug-Khem right bank, Tuva, Russia"
+  },
+  {
+   "match": [
+    "cerbi"
+   ],
+   "lon": 95.2,
+   "lat": 51.6,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Cherbi, Kaa-Khem district, Tuva, Russia"
+  },
+  {
+   "match": [
+    "dogee"
+   ],
+   "lon": 94.53,
+   "lat": 51.73,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Dogee mountain, Kyzyl, Tuva, Russia"
+  },
+  {
+   "match": [
+    "tere hol"
+   ],
+   "lon": 97.4,
+   "lat": 50.65,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Tere-Khol lake, Kaa-Khem district, Tuva, Russia"
+  },
+  {
+   "match": [
+    "por bajin",
+    "por basin"
+   ],
+   "lon": 97.4,
+   "lat": 50.61,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Por-Bazhyn, Tere-Khol lake, Tuva, Russia"
+  },
+  {
+   "match": [
+    "alas vadisi"
+   ],
+   "lon": 89.9,
+   "lat": 51.3,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Alash valley, Bai-Taiga district, Tuva, Russia"
+  },
+  {
+   "match": [
+    "mugur",
+    "sargol"
+   ],
+   "lon": 92.3,
+   "lat": 51.7,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Mugur-Sargol, Ulug-Khem left bank, Tuva, Russia"
+  },
+  {
+   "match": [
+    "edegey"
+   ],
+   "lon": 92.95,
+   "lat": 51.55,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Edegey river, Chinge-Dag, Tuva, Russia"
+  },
+  {
+   "match": [
+    "hakasya",
+    "khakassia"
+   ],
+   "lon": 90.0,
+   "lat": 53.3,
+   "level": "province",
+   "region": "Yenisei",
+   "label": "Khakassia, Russia"
+  },
+  {
+   "match": [
+    "krasnoyar kray"
+   ],
+   "lon": 93.0,
+   "lat": 56.0,
+   "level": "province",
+   "region": "Yenisei",
+   "label": "Krasnoyarsk krai (southern part), Russia"
+  },
+  {
+   "match": [
+    "minusinsk vadisi"
+   ],
+   "lon": 91.3,
+   "lat": 53.7,
+   "level": "province",
+   "region": "Yenisei",
+   "label": "Minusinsk basin, Russia"
+  },
+  {
+   "match": [
+    "minusinsk sehri",
+    "minusinsk ilcesi"
+   ],
+   "lon": 91.69,
+   "lat": 53.71,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Minusinsk, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "oznacennoye"
+   ],
+   "lon": 91.4,
+   "lat": 53.1,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Oznachennoye (Sayanogorsk), Khakassia, Russia"
+  },
+  {
+   "match": [
+    "koybal"
+   ],
+   "lon": 91.3,
+   "lat": 53.3,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Koibal steppe, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "oya nehri"
+   ],
+   "lon": 91.9,
+   "lat": 53.4,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Oya river, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "altin kol"
+   ],
+   "lon": 90.9,
+   "lat": 53.2,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Altyn-Köl lake, Abakan right bank, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "uybat",
+    "uibat",
+    "carkov"
+   ],
+   "lon": 90.45,
+   "lat": 53.65,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Uybat valley near Charkov, Ust-Abakan district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "uybat caa tasi",
+    "uibat viii"
+   ],
+   "lon": 90.4203,
+   "lat": 53.6608,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Uybat chaa-tas cemetery (Uibat VIII), Khakassia, Russia"
+  },
+  {
+   "match": [
+    "uzun oba",
+    "hara kurgan"
+   ],
+   "lon": 90.3,
+   "lat": 53.62,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Uzun-Oba / Khara-Kurgan, Uybat valley, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "tes koyunden"
+   ],
+   "lon": 92.0,
+   "lat": 53.85,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Tes, Tuba left bank, Minusinsk district, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "znamenka",
+    "kopen"
+   ],
+   "lon": 91.05,
+   "lat": 54.32,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Kopyony / Znamenka, Bograd district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "taseba"
+   ],
+   "lon": 91.25,
+   "lat": 53.65,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Tasheba river, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "abakan nehrinin sol kiyisinda, nehrin kaynagina"
+   ],
+   "lon": 89.0,
+   "lat": 52.0,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Upper Abakan river, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "bey nehrinin"
+   ],
+   "lon": 91.05,
+   "lat": 53.15,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Chaptykov, Abakan-Bey confluence, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "salbik",
+    "koton bulak"
+   ],
+   "lon": 90.7,
+   "lat": 54.05,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Salbyk kurgan, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "uytag"
+   ],
+   "lon": 90.9,
+   "lat": 53.4,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Uytag, Abakan-Askiz road, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "ntikol"
+   ],
+   "lon": 90.65,
+   "lat": 54.25,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Intikul lake, Bograd district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "abakan sehrine",
+    "abakan sehrinden"
+   ],
+   "lon": 91.44,
+   "lat": 53.72,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Abakan, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "kunya"
+   ],
+   "lon": 91.45,
+   "lat": 53.93,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Kunya (Kün-Tag), 23 km N of Abakan, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "bellik"
+   ],
+   "lon": 91.3,
+   "lat": 54.45,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Bellyk, Krasnoturansk district, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "monok"
+   ],
+   "lon": 91.07,
+   "lat": 52.97,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Monok, Beya district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "beysk"
+   ],
+   "lon": 91.1,
+   "lat": 53.05,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Beya, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "ceremuska"
+   ],
+   "lon": 92.8,
+   "lat": 53.6,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Cheryomushka, Karatuz river, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "askiz"
+   ],
+   "lon": 90.53,
+   "lat": 53.13,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Askiz district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "salobolino",
+    "linka koy"
+   ],
+   "lon": 92.9,
+   "lat": 53.72,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Shalobolino / Ilyinka, Tuba river, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "efremkino",
+    "togiz as"
+   ],
+   "lon": 89.48,
+   "lat": 54.42,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Efremkino (Togyz-As cave), Shira district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "kopyevo",
+    "sulek"
+   ],
+   "lon": 89.9,
+   "lat": 54.85,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Sulek, SE of Kopyevo, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "ozerskaya"
+   ],
+   "lon": 89.9,
+   "lat": 54.85,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Kara-Yus / Ozerskaya mountain, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "baykalovo"
+   ],
+   "lon": 91.5,
+   "lat": 54.5,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Baykalovo, Krasnoyarsk reservoir, Russia"
+  },
+  {
+   "match": [
+    "tepsey"
+   ],
+   "lon": 91.93,
+   "lat": 53.88,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Tepsey mountain, Tuba mouth, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "tuba nehrinin kaynaginda yer alan turan"
+   ],
+   "lon": 91.95,
+   "lat": 53.85,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Turan mountain, Tuba river, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "novoselovo",
+    "novosyolovo"
+   ],
+   "lon": 91.05,
+   "lat": 55.0,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Novoselovo, Yenisei, Krasnoyarsk krai, Russia"
+  },
+  {
+   "match": [
+    "firkali"
+   ],
+   "lon": 90.4,
+   "lat": 54.6,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Kres-Khaya, Fyrkal lake, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "safronov"
+   ],
+   "lon": 90.5,
+   "lat": 54.4,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Safronovo, Es river, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "lisicya"
+   ],
+   "lon": 90.4,
+   "lat": 54.5,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Lisichya mountain, Karasuk river, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "boyarsk"
+   ],
+   "lon": 90.82,
+   "lat": 54.32,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Boyarskaya mountain, Bograd district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "ozernaya"
+   ],
+   "lon": 90.95,
+   "lat": 54.5,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Ozernaya mountain, Yenisei left bank, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "carih pil",
+    "bolsoy sir"
+   ],
+   "lon": 90.4,
+   "lat": 53.3,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Charykh-Pil, Bolshoy Syr river, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "poltakov"
+   ],
+   "lon": 90.45,
+   "lat": 53.68,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Poltakov, Askiz district, Khakassia, Russia"
+  },
+  {
+   "match": [
+    "rkutsk"
+   ],
+   "lon": 106.0,
+   "lat": 57.0,
+   "level": "province",
+   "region": "Baikal",
+   "label": "Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "saha cumhuriyeti",
+    "yakutia"
+   ],
+   "lon": 129.0,
+   "lat": 66.0,
+   "level": "province",
+   "region": "Baikal",
+   "label": "Sakha (Yakutia), Russia"
+  },
+  {
+   "match": [
+    "muruy"
+   ],
+   "lon": 102.1,
+   "lat": 53.9,
+   "level": "site",
+   "region": "Baikal",
+   "label": "Muruy island, Angara, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "sohtoy"
+   ],
+   "lon": 105.1,
+   "lat": 52.9,
+   "level": "district",
+   "region": "Baikal",
+   "label": "Shokhtoy, Murin river, Ekhirit-Bulagat district, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "narin kunta"
+   ],
+   "lon": 106.2,
+   "lat": 52.9,
+   "level": "district",
+   "region": "Baikal",
+   "label": "Narin-Kunta, Olkhon district, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "davidovo"
+   ],
+   "lon": 105.95,
+   "lat": 53.85,
+   "level": "site",
+   "region": "Baikal",
+   "label": "Davydovo, upper Lena, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "nikolskiy"
+   ],
+   "lon": 105.9,
+   "lat": 53.9,
+   "level": "district",
+   "region": "Baikal",
+   "label": "Nikolsky Ruchey, upper Lena, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "siskinskaya"
+   ],
+   "lon": 105.7,
+   "lat": 54.1,
+   "level": "site",
+   "region": "Baikal",
+   "label": "Shishkino rocks, upper Lena, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "kacuga"
+   ],
+   "lon": 105.88,
+   "lat": 53.96,
+   "level": "district",
+   "region": "Baikal",
+   "label": "Kachug, upper Lena, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "bozoy"
+   ],
+   "lon": 105.0,
+   "lat": 53.2,
+   "level": "district",
+   "region": "Baikal",
+   "label": "Bozoy, Ekhirit-Bulagat district, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "sagan zaba"
+   ],
+   "lon": 106.73,
+   "lat": 52.63,
+   "level": "site",
+   "region": "Baikal",
+   "label": "Sagan-Zaba, Baikal shore, Irkutsk oblast, Russia"
+  },
+  {
+   "match": [
+    "siine"
+   ],
+   "lon": 126.8,
+   "lat": 61.15,
+   "level": "district",
+   "region": "Baikal",
+   "label": "Sinsk, middle Lena, Sakha, Russia"
+  }
+ ],
+ "by_tb": {
+  "TB-1": {
+   "lon": 102.7,
+   "lat": 47.55,
+   "level": "district",
+   "region": "Orhon",
+   "label": "10 km W of Bugat (Höshöö Tsaidam area), Arhangay aimag, Mongolia"
+  },
+  "TB-7": {
+   "lon": 102.18,
+   "lat": 46.33,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Ongi river (Maanit), Uyanga sum, Övörhangay aimag, Mongolia"
+  },
+  "TB-11": {
+   "lon": 102.83,
+   "lat": 47.56,
+   "level": "site",
+   "region": "Orhon",
+   "label": "Höshöö Tsaidam, Hashaat sum, Arhangay aimag, Mongolia"
+  },
+  "TB-44": {
+   "lon": 92.07,
+   "lat": 47.4,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Jargalant Hairhan, Manhan sum, Hovd aimag, Mongolia"
+  },
+  "TB-46": {
+   "lon": 107.25,
+   "lat": 47.75,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Nalaikh, Ulaanbaatar, Mongolia"
+  },
+  "TB-52": {
+   "lon": 104.8,
+   "lat": 48.22,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Zaamar sum, Töv aimag, Mongolia"
+  },
+  "TB-65": {
+   "lon": 89.45,
+   "lat": 49.05,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Ulaanhus sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  "TB-67": {
+   "lon": 90.22,
+   "lat": 49.61,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Nogoonnuur sum, Bayan-Ölgii aimag, Mongolia"
+  },
+  "TB-70": {
+   "lon": 95.75,
+   "lat": 45.2,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Hulsana, Erdene sum, Gobi-Altay aimag, Mongolia"
+  },
+  "TB-87": {
+   "lon": 104.05,
+   "lat": 47.85,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Dashinchilen sum, Bulgan aimag, Mongolia"
+  },
+  "TB-94": {
+   "lon": 97.17,
+   "lat": 45.71,
+   "level": "district",
+   "region": "Orhon",
+   "label": "Biger sum, Gobi-Altay aimag, Mongolia"
+  },
+  "TB-170": {
+   "lon": 94.81,
+   "lat": 40.04,
+   "level": "site",
+   "region": "Turfan",
+   "label": "Mogao caves, Dunhuang, Gansu, China"
+  },
+  "TB-346": {
+   "lon": 41.8,
+   "lat": 43.85,
+   "level": "province",
+   "region": "Europe",
+   "label": "Karachay-Cherkessia, Russia"
+  },
+  "TB-353": {
+   "lon": 40.0,
+   "lat": 54.0,
+   "level": "country",
+   "region": "Europe",
+   "label": "European Russia (exact find place unknown)"
+  },
+  "TB-519": {
+   "lon": 91.05,
+   "lat": 54.32,
+   "level": "site",
+   "region": "Yenisei",
+   "label": "Kopyony / Znamenka, Bograd district, Khakassia, Russia"
+  },
+  "TB-521": {
+   "lon": 91.4,
+   "lat": 51.05,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Chyrgaky, Khemchik valley, Tuva, Russia"
+  },
+  "TB-567": {
+   "lon": 94.5,
+   "lat": 51.5,
+   "level": "province",
+   "region": "Yenisei",
+   "label": "Tuva Republic, Russia"
+  },
+  "TB-590": {
+   "lon": 90.45,
+   "lat": 53.68,
+   "level": "district",
+   "region": "Yenisei",
+   "label": "Poltakov, Askiz district, Khakassia, Russia"
+  },
+  "TB-614": {
+   "lon": 91.3,
+   "lat": 53.7,
+   "level": "province",
+   "region": "Yenisei",
+   "label": "Minusinsk basin, Russia"
+  }
+ }
+}

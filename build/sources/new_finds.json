@@ -1,0 +1,1756 @@
+{
+ "source": "Compiled from open-access articles (Asian Studies NUM, MJAAE, Studia Archaeologica, Yazıt, Archaeology of the Eurasian Steppes, Written Monuments of the Orient, bilig) and press reports, checked against corpus/curation/runic_finds_register.csv for possible matches",
+ "fetched": "2026-11-27",
+ "urls": [
+  "https://arkeonews.net/more-than-1200-petroglyphs-and-a-rare-old-turkic-runic-inscription-found-in-kazakhstan/",
+  "https://astanatimes.com/2026/06/ancient-turkic-runic-inscription-discovered-in-kazakhstan/",
+  "https://dergipark.org.tr/en/pub/bilig/article/1335283",
+  "https://dergipark.org.tr/tr/download/article-file/5375723",
+  "https://dergipark.org.tr/tr/pub/yazit/article/1813749",
+  "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624",
+  "https://journal.num.edu.mn/MJAAE/article/view/6783",
+  "https://journal.num.edu.mn/MJAAE/article/view/7418",
+  "https://journal.num.edu.mn/MJAAE/article/view/9441",
+  "https://journal.num.edu.mn/asianstudies/article/view/10643",
+  "https://journals.rcsi.science/0869-6063/article/view/138841",
+  "https://science.mail.ru/news/37611-stela-s-runami-v-tyve/",
+  "https://turkicacademy.org/smi/deciphering-inscription-ancient-turkic-monument-nomgon-mongolia-reveals-new-insights-history-turkic-khaganate",
+  "https://www.anews.com.tr/art/2024/07/26/ancient-turkic-text-from-9th-century-found-in-china/amp",
+  "https://www.globaltimes.cn/page/202607/1366912.shtml",
+  "https://www.hurriyetdailynews.com/runic-inscription-found-at-binbir-church-site-224427",
+  "https://www.mongoliajol.info/index.php/SA/article/view/2820",
+  "https://www.mongoliajol.info/index.php/SA/article/view/3525",
+  "https://www.mongoliajol.info/index.php/SA/article/view/3526",
+  "https://www.orientalstudies.ru/eng/images/pdf/WMO_v.11_2_23_2025_05.pdf",
+  "https://www.trtworld.com/art-culture/turkic-inscription-of-ilterish-kagan-found-in-mongolia-60057"
+ ],
+ "licence_note": "Facts only (places, dates, object descriptions, bibliographic data). No readings, transcriptions or translations reproduced; 'content type' notes are one-line paraphrases. Underlying articles are mostly CC BY-NC 4.0 (Yazıt, Studia Archaeologica) or journal open access; press items are copyrighted and only summarised.",
+ "field_notes": {
+  "status": "'new find, published' / 'news only' / 'disputed' as requested, plus 're-edition (not a new find)' for Bolshoy-Yaloman III; Nomgon-2 upper part marked 'disputed' only for the honoree identity",
+  "lat/lon": "only where a source prints coordinates; coord_precision explains what the point refers to",
+  "photo_in_publication": "null = not verified (primary article not opened)",
+  "possible_existing_match": "TB-n = Turkic Academy Türk Bitig Yazıtları Kataloğu number; RF-* = row id in corpus/curation/runic_finds_register.csv"
+ },
+ "counts": {
+  "items": 33,
+  "with_coordinates": 2
+ },
+ "items": [
+  {
+   "name": "Baga Khürkhree inscription",
+   "alt_names": [
+    "Бага Хүрхрээ"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "rocky basalt area north of the Baga Khürkhree (Little Waterfall), Tsagaan River, Kharkhorin soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023",
+   "object": "rock (basalt) inscription with associated tamga",
+   "lines": "1 character + tamga",
+   "date_text": "not dated (Turkic/Uyghur period)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Saranbolor Erdembileg",
+     "Batbold Gonchig"
+    ],
+    "year": 2024,
+    "title": "Övörkhangai aimgiin nutgaas shineer ilersen khoyor bichees, tamga [Two newly discovered inscriptions and a seal from Övörkhangai]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(1)",
+    "pages": "116-122",
+    "doi": "10.22353/mjaae.20241301010",
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/7418",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Baga_Khrkhree",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/7418",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Found while recording rock art (Bayartogtokh 2023); single sign read as a word."
+  },
+  {
+   "name": "Ikh Duut inscription",
+   "alt_names": [
+    "Их Дуут",
+    "Tevsh (Tegsh) mountain new inscription 1"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Ikh Duut winter camp, Baga Tevsh mountain, Bayantökhöm bag, Bogd soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023 (October; found by Battulga Tsend)",
+   "object": "rock inscription",
+   "lines": "3",
+   "date_text": "Uyghur period per register; not stated by Badam",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend"
+    ],
+    "year": 2024,
+    "title": "Tevsh (Tegsh)-iin uulaas ilrüülsen runi bichgiin khoyor shine dursgal [Two new runic monuments from Tevsh (Tegsh) mountain]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(1)",
+    "pages": "109-115",
+    "doi": "10.22353/mjaae.2024130109",
+    "url": null,
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    },
+    {
+     "authors": [
+      "Battulga Tsend",
+      "Buyan-Orshikh Basandorj"
+     ],
+     "year": 2024,
+     "title": "Tevshiin runi bicheesüüd [The runic inscriptions of Tevsh mountain]",
+     "venue": "Studia Archaeologica",
+     "volume": "44(1)",
+     "pages": "168-174",
+     "doi": "10.5564/sa.v44i1.3526",
+     "url": "https://www.mongoliajol.info/index.php/SA/article/view/3526",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Ikh_Duut",
+   "sources_checked": [
+    "https://journal.num.edu.mn/asianstudies/article/view/10643",
+    "https://www.mongoliajol.info/index.php/SA/article/view/3526"
+   ],
+   "notes": "Primary MJAAE article not opened (not in approved PDF list); facts from Badam 2026 and SA abstract."
+  },
+  {
+   "name": "Khürmen Khad inscription",
+   "alt_names": [
+    "Хүрмэн хад",
+    "Aduun Khüree inscription"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "basalt stone at the top of Aduun Khüree, Baga Tevsh mountain, Bayantökhöm bag, Bogd soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023 (October; found by Battulga Tsend)",
+   "object": "rock (basalt) inscription",
+   "lines": "2",
+   "date_text": "not stated",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend"
+    ],
+    "year": 2024,
+    "title": "Tevsh (Tegsh)-iin uulaas ilrüülsen runi bichgiin khoyor shine dursgal [Two new runic monuments from Tevsh (Tegsh) mountain]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(1)",
+    "pages": "109-115",
+    "doi": "10.22353/mjaae.2024130109",
+    "url": null,
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Khrmen_Khad",
+   "sources_checked": [
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Short maker's/name formula; tamgas abundant in the area."
+  },
+  {
+   "name": "Khürmen Mukhar inscription",
+   "alt_names": [
+    "Хүрмэн мухар"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Khürmen Mukhar, north of the Orkhon river, Bat-Ölzii soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023 (identified as runic; earlier recorded as a tamga by Bayartogtokh 2023)",
+   "object": "rock inscription",
+   "lines": "2 characters",
+   "date_text": "not dated",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Saranbolor Erdembileg",
+     "Batbold Gonchig"
+    ],
+    "year": 2024,
+    "title": "Övörkhangai aimgiin nutgaas shineer ilersen khoyor bichees, tamga [Two newly discovered inscriptions and a seal from Övörkhangai]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(1)",
+    "pages": "116-122",
+    "doi": "10.22353/mjaae.20241301010",
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/7418",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Khrmen_Mukhar (status 'disputed' there)",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/7418",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Two-sign text read as a single word; runic vs. tamga identification is the open question."
+  },
+  {
+   "name": "Nogoon Uul I inscription",
+   "alt_names": [
+    "Ногоон уулын бичээс I"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Nogoon Uul, border of Darkhan and Bor-Öndör soums, Khentii aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2022 (team of I. Tömör-Ochir)",
+   "object": "rock inscription",
+   "lines": null,
+   "date_text": "not stated",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Azzaya Badam",
+     "Iderkhangai Tömör-Ochir",
+     "Amgalanbat Batdelger"
+    ],
+    "year": 2023,
+    "title": "Nogoon uulyn bichees [The Nogoon Uul inscription]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "12(1)",
+    "pages": "103-107",
+    "doi": "10.22353/mjaae.2023120110",
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/6783",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Nogoon_Uul_I",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/6783"
+   ],
+   "notes": "First reading given in Badam et al. 2023; lines not stated in abstract."
+  },
+  {
+   "name": "Nogoon Uul II inscription",
+   "alt_names": [
+    "Ногоон уулын II бичээс"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Nogoon Uul, Darkhan soum, Khentii aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023 (July; found by Zagarperenlei Tümenbayar during project P2022-4373)",
+   "object": "rock inscription",
+   "lines": "2",
+   "date_text": "not stated",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Azzaya Badam",
+     "Iderkhangai Tömör-Ochir",
+     "Amgalanbat Batdelger"
+    ],
+    "year": 2023,
+    "title": "Nogoon uulyn bichees [The Nogoon Uul inscription]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "12(1)",
+    "pages": "103-107",
+    "doi": "10.22353/mjaae.2023120110",
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/6783",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    },
+    {
+     "authors": [
+      "Zagarperenlei Tümenbayar"
+     ],
+     "year": 2023,
+     "title": "Nogoon uulyn II bicheesiin tukhai",
+     "venue": "Orkhon bichgiin dursgal - Nüüdelchdiin khel, irgenshliin tüükhen survalj bolokh ni (conference, Ulaanbaatar)",
+     "volume": null,
+     "pages": null,
+     "doi": null,
+     "url": null,
+     "open_access": false
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Nogoon_Uul_II",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/6783",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: short speech/announcement formula, 2 lines."
+  },
+  {
+   "name": "Nogoon Uul III inscription",
+   "alt_names": [
+    "Ногоон уулын III бичээс"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "brown rock south of Nogoon Uul, Darkhan soum, Khentii aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023",
+   "object": "rock inscription (faded)",
+   "lines": "2",
+   "date_text": "not stated",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Azzaya Badam",
+     "Iderkhangai Tömör-Ochir",
+     "Amgalanbat Batdelger"
+    ],
+    "year": 2023,
+    "title": "Nogoon uulyn bichees [The Nogoon Uul inscription]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "12(1)",
+    "pages": "103-107",
+    "doi": "10.22353/mjaae.2023120110",
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/6783",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Nogoon_Uul_III",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/6783",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Mentioned only; not yet read (Badam defers it to further verification)."
+  },
+  {
+   "name": "Nomgon-2 stele, upper part (Qutlugh Qaghan / Ilterish inscription)",
+   "alt_names": [
+    "Kutlug Kağan Bitigtaşı",
+    "Nomgon-2",
+    "Nomgon inscription",
+    "Ilteriş Kutlug Kağan yazıtı",
+    "Hangai Jote (TRT World)"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Nomgon-2 site, Nomgon valley, Khashaat soum, Arkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2022 (joint Turkic Academy / Institute of Archaeology MAS expedition; excavations since 2019)",
+   "object": "stone stele (upper part) in memorial complex",
+   "lines": "12 Turkic runic + 6 Sogdian (per Turkic Academy)",
+   "date_text": "Second Turkic Khaganate; attributed to Elterish Qutlugh Qaghan (682-692)",
+   "status": "disputed",
+   "publication": {
+    "authors": [
+     "Turkic Academy & Institute of Archaeology MAS expedition"
+    ],
+    "year": 2022,
+    "title": "Kutlug kağan anıt külliyesi ve yazılı bitig taşı (preliminary report)",
+    "venue": "Türk Kültürü",
+    "volume": "2022/2",
+    "pages": "1-22",
+    "doi": null,
+    "url": null,
+    "open_access": false
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Erkin Ekrem"
+     ],
+     "year": 2023,
+     "title": "Nomgon Yazıtı'ndaki Kutlug Kagan'ın Kimliği Meselesi [The issue of Qutlugh Qaghan's identity in the Nomgon inscription]",
+     "venue": "bilig",
+     "volume": "106",
+     "pages": "33-54",
+     "doi": "10.12995/bilig.10602",
+     "url": "https://dergipark.org.tr/en/pub/bilig/article/1335283",
+     "open_access": true
+    },
+    {
+     "authors": [
+      "Turkic Academy (press release)"
+     ],
+     "year": 2025,
+     "title": "Deciphering the inscription of the ancient Turkic monument Nomgon (Mongolia)",
+     "venue": "turkicacademy.org news, 13 Jan 2025",
+     "volume": null,
+     "pages": null,
+     "doi": null,
+     "url": "https://turkicacademy.org/smi/deciphering-inscription-ancient-turkic-monument-nomgon-mongolia-reveals-new-insights-history-turkic-khaganate",
+     "open_access": true
+    },
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "TB-5 Kutlug Kağan Bitigtaşı (Mon-5; register RF-TB-5)",
+   "sources_checked": [
+    "https://turkicacademy.org/smi/deciphering-inscription-ancient-turkic-monument-nomgon-mongolia-reveals-new-insights-history-turkic-khaganate",
+    "https://dergipark.org.tr/en/pub/bilig/article/1335283",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643",
+    "https://www.trtworld.com/art-culture/turkic-inscription-of-ilterish-kagan-found-in-mongolia-60057"
+   ],
+   "notes": "Find is genuine; 'disputed' refers to the honoree (Ekrem 2023 argues Qapghan Qaghan); preliminary-report citation from search snippet, not opened."
+  },
+  {
+   "name": "Nomgon-2 stele, lower part (second fragment)",
+   "alt_names": [
+    "Nomgon inscription /2nd piece/"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Nomgon-2 site, Nomgon valley, Khashaat soum, Arkhangai aimag; now Cultural Heritage Center of Mongolia",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2023",
+   "object": "stone stele (lower fragment)",
+   "lines": "damaged Turkic runic text (count not given) + 15 lines Chinese on reverse (per Turkic Academy)",
+   "date_text": "as upper part (late 7th c.)",
+   "status": "news only",
+   "publication": {
+    "authors": [
+     "Turkic Academy (press release)"
+    ],
+    "year": 2025,
+    "title": "Deciphering the inscription of the ancient Turkic monument Nomgon (Mongolia)",
+    "venue": "turkicacademy.org news, 13 Jan 2025",
+    "volume": null,
+    "pages": null,
+    "doi": null,
+    "url": "https://turkicacademy.org/smi/deciphering-inscription-ancient-turkic-monument-nomgon-mongolia-reveals-new-insights-history-turkic-khaganate",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "TB-5 (same monument)",
+   "sources_checked": [
+    "https://turkicacademy.org/smi/deciphering-inscription-ancient-turkic-monument-nomgon-mongolia-reveals-new-insights-history-turkic-khaganate",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "No scholarly edition of the lower fragment yet; Badam lists it 'in examination'."
+  },
+  {
+   "name": "Naran Tolgoi I inscription",
+   "alt_names": [
+    "Наран толгой I"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by S. Damchaabadgar & T. Tömörbaatar)",
+   "object": "rock inscription",
+   "lines": "1 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_I",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: short message."
+  },
+  {
+   "name": "Naran Tolgoi II inscription",
+   "alt_names": [
+    "Наран толгой II"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by S. Damchaabadgar & T. Tömörbaatar)",
+   "object": "rock inscription",
+   "lines": "1 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_II",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: lament for a deceased elder sister."
+  },
+  {
+   "name": "Naran Tolgoi III inscription",
+   "alt_names": [
+    "Наран толгой III"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "2 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_III",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: blessing / sacred place and water; scribe signature."
+  },
+  {
+   "name": "Naran Tolgoi IV inscription",
+   "alt_names": [
+    "Наран толгой IV"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "2 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_IV",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: ruler/shaman and army."
+  },
+  {
+   "name": "Naran Tolgoi V inscription",
+   "alt_names": [
+    "Наран толгой V"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "4 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_V",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: memorial for Apa Chur; road-building; scribe signature."
+  },
+  {
+   "name": "Naran Tolgoi VI inscription",
+   "alt_names": [
+    "Наран толгой VI"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "1 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_VI",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: single word."
+  },
+  {
+   "name": "Naran Tolgoi VII inscription",
+   "alt_names": [
+    "Наран толгой VII"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "1 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_VII",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: seasonal words."
+  },
+  {
+   "name": "Naran Tolgoi VIII inscription",
+   "alt_names": [
+    "Наран толгой VIII"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "2 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_VIII",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: announcement formula."
+  },
+  {
+   "name": "Naran Tolgoi IX inscription",
+   "alt_names": [
+    "Наран толгой IX"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "2 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_IX",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: two 'my inscription' signatures."
+  },
+  {
+   "name": "Naran Tolgoi X inscription",
+   "alt_names": [
+    "Наран толгой X"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2024 (found by Battulga Tsend, Nov 2024 field study)",
+   "object": "rock inscription",
+   "lines": "1 (rows in Badam 2026 Table 7)",
+   "date_text": "early-middle Uyghur Khaganate (744-840)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Battulga Tsend",
+     "Sodnomjamts Damchaabadgar",
+     "Tüvshinjargal Tömörbaatar"
+    ],
+    "year": 2024,
+    "title": "Naran tolgoigoos shineer ilrüülsen runi bichgiin dursgal [Newly discovered runic inscriptions from Naran Tolgoi]",
+    "venue": "Mongolian Journal of Anthropology, Archaeology and Ethnology",
+    "volume": "13(2)",
+    "pages": "109-120",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Azzaya Badam"
+     ],
+     "year": 2026,
+     "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+     "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+     "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+     "pages": "14-21",
+     "doi": null,
+     "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_X",
+   "sources_checked": [
+    "https://journal.num.edu.mn/MJAAE/article/view/9441",
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Content type: single word."
+  },
+  {
+   "name": "Naran Tolgoi XI-XIII inscriptions (three)",
+   "alt_names": [
+    "three additional Naran Tolgoi inscriptions"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Mt. Naran Tolgoi, Yesönzüil soum, Övörkhangai aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2025 (summer; Battulga Tsend)",
+   "object": "rock inscriptions (3 separate)",
+   "lines": "1-2 each",
+   "date_text": "not stated",
+   "status": "news only",
+   "publication": {
+    "authors": [
+     "Azzaya Badam"
+    ],
+    "year": 2026,
+    "title": "Regarding Recent Epigraphic Discoveries Dated to Ancient Turkic and Uighur Periods in Mongolia",
+    "venue": "Asian Studies (Asian Studies in Mongolia), National University of Mongolia",
+    "volume": "4(1) [issue dated 2025; published 12 Mar 2026]",
+    "pages": "14-21",
+    "doi": null,
+    "url": "https://journal.num.edu.mn/asianstudies/article/view/10643",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": false,
+   "possible_existing_match": "register RF-NEW-Naran_Tolgoi_XI_XIII",
+   "sources_checked": [
+    "https://journal.num.edu.mn/asianstudies/article/view/10643"
+   ],
+   "notes": "Readings unpublished; known only from Badam's mention."
+  },
+  {
+   "name": "Khar Khoroot inscription",
+   "alt_names": [
+    "Хар хороот",
+    "Har Horoot Yazıtı"
+   ],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "Khar Khoroot rock, Bayanbürd bag, Buutsagaan soum, Bayankhongor aimag",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (admin unit only)",
+   "year_found": "2022",
+   "object": "rock inscription in an incised frame, with tamga",
+   "lines": "1",
+   "date_text": "late Turkic / Uyghur period",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Ankhbayar Batsuuri",
+     "Bao Wenshen",
+     "Buyan-Orshikh Basandorj"
+    ],
+    "year": 2023,
+    "title": "Khar khorootyn runi bichees, tamga [The runic inscriptions and stamps found at the site of Khar khoroot]",
+    "venue": "Studia Archaeologica",
+    "volume": "42(1)",
+    "pages": "79-84",
+    "doi": "10.5564/sa.v42i1.2820",
+    "url": "https://www.mongoliajol.info/index.php/SA/article/view/2820",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Battulga Tsend"
+     ],
+     "year": 2024,
+     "title": "Khar khorootyn bicheesiig nyagtlakhad [Re-examination of the Khar khoroot inscription]",
+     "venue": "Studia Archaeologica",
+     "volume": "44(1)",
+     "pages": "164-167",
+     "doi": "10.5564/sa.v44i1.3525",
+     "url": "https://www.mongoliajol.info/index.php/SA/article/view/3525",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "TB-71 Har Horoot Yazıtı (Mon-71; register RF-TB-71)",
+   "sources_checked": [
+    "https://www.mongoliajol.info/index.php/SA/article/view/2820",
+    "https://www.mongoliajol.info/index.php/SA/article/view/3525"
+   ],
+   "notes": "First reading (gold coins) revised by Tsend 2024 to a memorial/scribe formula."
+  },
+  {
+   "name": "Bayankhongor rock inscription (China-Mongolia survey, 2026)",
+   "alt_names": [],
+   "country": "Mongolia",
+   "region": "Orhon (Mongolia)",
+   "place": "mountainside rock surface, Bayankhongor aimag (soum not given)",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (province only)",
+   "year_found": "2026 (reported 27 Jul 2026)",
+   "object": "rock inscription",
+   "lines": "several",
+   "date_text": "not dated (headline: up to 1,300 years old)",
+   "status": "news only",
+   "publication": {
+    "authors": [
+     "Global Times (after The Paper)"
+    ],
+    "year": 2026,
+    "title": "Runic inscription discovered in Mongolia by China-Mongolia joint team",
+    "venue": "Global Times, 27 Jul 2026",
+    "volume": null,
+    "pages": null,
+    "doi": null,
+    "url": "https://www.globaltimes.cn/page/202607/1366912.shtml",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Bayankhongor_runic_rock_inscription_2026",
+   "sources_checked": [
+    "https://www.globaltimes.cn/page/202607/1366912.shtml"
+   ],
+   "notes": "Inner Mongolia University + Institute of Archaeology MAS; no details released."
+  },
+  {
+   "name": "Kültöbe (Orañğay) inscription",
+   "alt_names": [
+    "Kültöbe Yazıtı",
+    "Orangay limestone inscription",
+    "Күлтөбе"
+   ],
+   "country": "Kazakhstan",
+   "region": "Kazakstan",
+   "place": "Oghuz settlement mound Kültöbe in Orañğay village, Sawran district, Türkistan region (15 km NE of Türkistan city); kept in the Mukhtar Auezov school museum, inv. no. 114",
+   "lat": 43.39972,
+   "lon": 68.375,
+   "coord_raw": "43°23'59\"K 68°22'30\"D (settlement coordinates, Erkoç & Kavaklı 2025 fn. 4)",
+   "coord_precision": "site (settlement mound; exact findspot within it unknown)",
+   "year_found": "1990-2000 (illegal dig, picked up by pupils; museum register 2003); identified as runic 6 Aug 2025",
+   "object": "dolomitic limestone slab, c. 25 x 25 x 5 cm, with wave-shaped tamga/watercourse sign below",
+   "lines": "1 (7 letters + sign)",
+   "date_text": "9th-10th c. (proposed; early Oghuz)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Hayrettin İhsan Erkoç",
+     "Alparslan Kavaklı"
+    ],
+    "year": 2025,
+    "title": "Kültöbe Yazıtı: Erken Oğuzlarda Yazı Kullanımına İlişkin Yeni Bir Buluntu [Kültöbe Inscription: A New Find Regarding the Usage of Writing among the Early Oghuz]",
+    "venue": "YAZIT Kültür Bilimleri Dergisi",
+    "volume": "5(2)",
+    "pages": "236-266",
+    "doi": "10.59902/yazit.1813749",
+    "url": "https://dergipark.org.tr/tr/pub/yazit/article/1813749",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": true,
+   "possible_existing_match": "none; explicitly distinct from TB-221 Kültöbe (Türkistan city / Yesi) — register RF-NEW-Orangay_Kltbe_limestone_inscription",
+   "sources_checked": [
+    "https://dergipark.org.tr/tr/pub/yazit/article/1813749",
+    "https://dergipark.org.tr/tr/download/article-file/5375723"
+   ],
+   "notes": "Two alternative readings proposed; CC BY-NC 4.0 article."
+  },
+  {
+   "name": "Burkhansai gorge inscription ('Er atym Aba')",
+   "alt_names": [
+    "Бұрхансай",
+    "Бурхансай"
+   ],
+   "country": "Kazakhstan",
+   "region": "Kazakstan",
+   "place": "Burkhansai gorge, Zhualy district, Zhambyl region (petroglyph site, >1,200 petroglyphs)",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (district only)",
+   "year_found": "reported 7 June 2026 (site surveyed since 2024)",
+   "object": "rock inscription among petroglyphs",
+   "lines": "5 signs (lines not stated)",
+   "date_text": "preliminary 4th-10th c. AD",
+   "status": "news only",
+   "publication": {
+    "authors": [
+     "Astana Times"
+    ],
+    "year": 2026,
+    "title": "Ancient Turkic Runic Inscription Discovered in Kazakhstan",
+    "venue": "The Astana Times, 21 Jun 2026",
+    "volume": null,
+    "pages": null,
+    "doi": null,
+    "url": "https://astanatimes.com/2026/06/ancient-turkic-runic-inscription-discovered-in-kazakhstan/",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Arkeonews"
+     ],
+     "year": 2026,
+     "title": "More than 1,200 petroglyphs and a rare Old Turkic runic inscription found in Kazakhstan",
+     "venue": "Arkeonews, 10 Jun 2026",
+     "volume": null,
+     "pages": null,
+     "doi": null,
+     "url": "https://arkeonews.net/more-than-1200-petroglyphs-and-a-rare-old-turkic-runic-inscription-found-in-kazakhstan/",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Burkhansai_gorge_inscription",
+   "sources_checked": [
+    "https://astanatimes.com/2026/06/ancient-turkic-runic-inscription-discovered-in-kazakhstan/",
+    "https://arkeonews.net/more-than-1200-petroglyphs-and-a-rare-old-turkic-runic-inscription-found-in-kazakhstan/"
+   ],
+   "notes": "Margulan Institute; Talas-type per B. Zheleznyakov; preliminary reading V. Tishin; monograph planned."
+  },
+  {
+   "name": "Sargata inscription (khum rim)",
+   "alt_names": [
+    "Sargata Yazıtı",
+    "Саргата"
+   ],
+   "country": "Kyrgyzstan",
+   "region": "Talas",
+   "place": "Sargata village, Toktogul district, Jalal-Abad region (Ketmen-Tyube valley)",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (village only)",
+   "year_found": "2018 (by the authors)",
+   "object": "rim of a large ceramic storage jar (khum), signs impressed before firing",
+   "lines": "1 (11 signs)",
+   "date_text": "not dated in 2024 paper (catalogue: Türgesh period)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "T. K. Abdiev",
+     "K. Sh. Tabaldiev"
+    ],
+    "year": 2020,
+    "title": "Novye nakhodki: tyurkskie runicheskie nadpisi na khume i balbale",
+    "venue": "Mongolica",
+    "volume": "23(2)",
+    "pages": "8-14",
+    "doi": null,
+    "url": "https://www.orientalstudies.ru/rus/images/pdf/journals/p_mongolica_23_2_2020_02_abdiev_tabaldiev.pdf",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "T. K. Abdiev",
+      "K. Sh. Tabaldiev"
+     ],
+     "year": 2024,
+     "title": "Dialog kul'tur na primere drevnetyurkskoy runiki Kyrgyzstana [Dialogue of cultures on the example of the ancient Turkic runic of Kyrgyzstan]",
+     "venue": "Arkheologiya evraziyskikh stepey (Archaeology of the Eurasian Steppes)",
+     "volume": "2024(3)",
+     "pages": "429-435",
+     "doi": "10.24852/2587-6112.2024.3.429.435",
+     "url": "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": true,
+   "possible_existing_match": "TB-255 Sargata Yazıtı (Kgz-20; register RF-TB-255)",
+   "sources_checked": [
+    "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624"
+   ],
+   "notes": "Not new: first published 2020; the 2024 paper re-discusses it as evidence of runic use by settled population."
+  },
+  {
+   "name": "Sary-Jaz (Kayyndy river) inscription",
+   "alt_names": [
+    "Надпись из Сары-Жаза"
+   ],
+   "country": "Kyrgyzstan",
+   "region": "Talas",
+   "place": "right bank of the Kayyndy river, tributary of the Sary-Jaz, eastern Kyrgyzstan (Issyk-Kul region)",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (river only)",
+   "year_found": "recent (not dated; before 2024)",
+   "object": "rock inscription",
+   "lines": "1 (single word)",
+   "date_text": "not stated",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "T. K. Abdiev",
+     "K. Sh. Tabaldiev"
+    ],
+    "year": 2024,
+    "title": "Dialog kul'tur na primere drevnetyurkskoy runiki Kyrgyzstana [Dialogue of cultures on the example of the ancient Turkic runic of Kyrgyzstan]",
+    "venue": "Arkheologiya evraziyskikh stepey (Archaeology of the Eurasian Steppes)",
+    "volume": "2024(3)",
+    "pages": "429-435",
+    "doi": "10.24852/2587-6112.2024.3.429.435",
+    "url": "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": true,
+   "possible_existing_match": "none found in register or TB list",
+   "sources_checked": [
+    "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624"
+   ],
+   "notes": "Mentioned briefly with a photo (fig. 2); appears genuinely new to the corpus."
+  },
+  {
+   "name": "Karakol inscription",
+   "alt_names": [
+    "Каракольская надпись"
+   ],
+   "country": "Kyrgyzstan",
+   "region": "Talas",
+   "place": "Karakol gorge near Karakol city, Issyk-Kul region; Karakol historical museum",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (city only)",
+   "year_found": "2012 (April; found by Akyl Ismaev)",
+   "object": "small stone, c. 35 x 25 cm, lines ruled",
+   "lines": "multi-line (count not given)",
+   "date_text": "not stated (religious/Nestorian context argued)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "T. K. Abdiev"
+    ],
+    "year": 2015,
+    "title": "Tainstvennaya nakhodka: Karakol'skaya nadpis'",
+    "venue": "Epigrafika Vostoka",
+    "volume": "31",
+    "pages": "3-10",
+    "doi": null,
+    "url": null,
+    "open_access": false
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "T. K. Abdiev",
+      "K. Sh. Tabaldiev"
+     ],
+     "year": 2024,
+     "title": "Dialog kul'tur na primere drevnetyurkskoy runiki Kyrgyzstana [Dialogue of cultures on the example of the ancient Turkic runic of Kyrgyzstan]",
+     "venue": "Arkheologiya evraziyskikh stepey (Archaeology of the Eurasian Steppes)",
+     "volume": "2024(3)",
+     "pages": "429-435",
+     "doi": "10.24852/2587-6112.2024.3.429.435",
+     "url": "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624",
+     "open_access": true
+    }
+   ],
+   "photo_in_publication": true,
+   "possible_existing_match": "register RF-NEW-Karakol_inscription",
+   "sources_checked": [
+    "https://evrazstep.ru/index.php/aes/article/download/1317/1197/2624"
+   ],
+   "notes": "Older find (2012/2015); included because re-presented in the 2024 lead paper."
+  },
+  {
+   "name": "Karabağ ceramic cup inscription",
+   "alt_names": [
+    "Karabağ Seramik Yazıtı"
+   ],
+   "country": "Uzbekistan",
+   "region": "Fergana",
+   "place": "Karabağ village, Chartak district, Namangan region (Fergana valley)",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (village only)",
+   "year_found": "2021 (April; found by villager S. Hayitmetov in his yard)",
+   "object": "ceramic cup (with large ceramic vessels)",
+   "lines": "1 (4 signs)",
+   "date_text": "not stated in sources checked (catalogue: 8th-9th c.)",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Tuba Tombuloğlu",
+     "Gaybullah Babayar"
+    ],
+    "year": 2022,
+    "title": "Fergana Bölgesi'nde Yeni Bulunan Köktürk Yazıtı Üzerine",
+    "venue": "Uluslararası Sosyal Bilgilerde Yeni Yaklaşımlar Dergisi (IJONASS)",
+    "volume": "6(2)",
+    "pages": "395-417",
+    "doi": "10.38015/sbyy.1220082",
+    "url": null,
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": null,
+   "possible_existing_match": "TB-304 Karabağ Seramik Yazıtı (Uzb-11; register RF-TB-304)",
+   "sources_checked": [
+    "web search snippet only (PDF not opened)"
+   ],
+   "notes": "DOI printed with typo '110.38015' in the PDF per search; facts from abstract snippet."
+  },
+  {
+   "name": "Bolshoy-Yaloman III runic texts",
+   "alt_names": [
+    "Büyük Yaloman Yazıtı",
+    "Urkosh",
+    "Большой Яломан III",
+    "A 83"
+   ],
+   "country": "Russia (Altai Republic)",
+   "region": "Altai",
+   "place": "Bolshoy-Yaloman III petroglyph and kurgan complex, Urkosh area, Onguday district, Altai Republic",
+   "lat": 50.55028,
+   "lon": 86.56937,
+   "coord_raw": "North-50°33.017'; East-086°34.162', alt. 803 m (Tishkin et al., quoted by Aydın 2025)",
+   "coord_precision": "site (complex GPS)",
+   "year_found": "2004 (A. A. Tishkin)",
+   "object": "rock inscriptions (3 runic texts + 1 Old Uyghur-script text)",
+   "lines": "3 texts: 1 line, 2 lines, 1 line",
+   "date_text": "not stated",
+   "status": "re-edition (not a new find)",
+   "publication": {
+    "authors": [
+     "Erhan Aydın"
+    ],
+    "year": 2025,
+    "title": "Bolshoy-Yaloman III Inscription: A New Reading and Interpretation",
+    "venue": "Written Monuments of the Orient",
+    "volume": "11(2) (23)",
+    "pages": "50-64",
+    "doi": "10.55512/wmo653460",
+    "url": "https://www.orientalstudies.ru/eng/images/pdf/WMO_v.11_2_23_2025_05.pdf",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "L. Yu. Tugusheva",
+      "S. G. Klyashtorny",
+      "G. V. Kubarev"
+     ],
+     "year": 2014,
+     "title": "(first edition of the Urkosh runic texts)",
+     "venue": null,
+     "volume": null,
+     "pages": null,
+     "doi": null,
+     "url": null,
+     "open_access": false
+    }
+   ],
+   "photo_in_publication": true,
+   "possible_existing_match": "TB-465 Büyük Yaloman Yazıtı (A 83; register RF-TB-465, RF-NEW-Bolshoy_Yaloman_III_Urkosh_runic_texts)",
+   "sources_checked": [
+    "https://www.orientalstudies.ru/eng/images/pdf/WMO_v.11_2_23_2025_05.pdf"
+   ],
+   "notes": "New reading only; status value outside the requested three because the find dates from 2004."
+  },
+  {
+   "name": "Ayangaty stele",
+   "alt_names": [
+    "стела из Аянгаты"
+   ],
+   "country": "Russia (Tuva)",
+   "region": "Yenisei",
+   "place": "near Ayangaty village (kozhuun not stated in source), Tuva; now National Museum of Tuva",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (village only)",
+   "year_found": "2025 (reported 7 Oct 2025; chance find during road building)",
+   "object": "four-sided stone stele, 97 cm, rhomboid tamga on top, camel image below",
+   "lines": "runic lines on 4 faces (count not given)",
+   "date_text": "8th-11th c.",
+   "status": "news only",
+   "publication": {
+    "authors": [
+     "Olga Platonova (Nauka Mail)"
+    ],
+    "year": 2025,
+    "title": "Stela s runami v Tyve",
+    "venue": "science.mail.ru news, 7 Oct 2025",
+    "volume": null,
+    "pages": null,
+    "doi": null,
+    "url": "https://science.mail.ru/news/37611-stela-s-runami-v-tyve/",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Ayangaty_stele",
+   "sources_checked": [
+    "https://science.mail.ru/news/37611-stela-s-runami-v-tyve/"
+   ],
+   "notes": "Decipherment by National Museum of Tuva with Institute of Linguistics RAS; 3D model made."
+  },
+  {
+   "name": "Kazachiy Bugor pot inscription",
+   "alt_names": [
+    "горшок с Казачьего бугра"
+   ],
+   "country": "Russia (Astrakhan region)",
+   "region": "Europe",
+   "place": "Kazachiy bugor (hillock), Astrakhan region, Lower Volga",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none",
+   "year_found": "not stated (burial excavation)",
+   "object": "hand-made pot from a burial, signs on the body",
+   "lines": null,
+   "date_text": "late 8th-9th c.; Don-type runic script",
+   "status": "new find, published",
+   "publication": {
+    "authors": [
+     "Yu. S. Lebedev",
+     "P. V. Popov"
+    ],
+    "year": 2023,
+    "title": "Pogrebenie VIII-IX vv. iz Astrakhanskoy oblasti i gorshok s runicheskim pis'mom [A burial of the 8th-9th centuries AD in Astrakhan region and a pot with a runic inscription]",
+    "venue": "Rossiyskaya arkheologiya",
+    "volume": "2023(1)",
+    "pages": "178-186",
+    "doi": "10.31857/S0869606323010130",
+    "url": "https://journals.rcsi.science/0869-6063/article/view/138841",
+    "open_access": null
+   },
+   "other_publications": [],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Kazachiy_bugor_pot",
+   "sources_checked": [
+    "https://journals.rcsi.science/0869-6063/article/view/138841"
+   ],
+   "notes": "Open-access status ambiguous on publisher page (open_access=null); linked to Bulgar groups."
+  },
+  {
+   "name": "Hotan wooden plaques (four) and wooden rod BX 3-95",
+   "alt_names": [
+    "Khotan wooden rod"
+   ],
+   "country": "China (Xinjiang)",
+   "region": "Turfan (Xinjiang/East Turkestan)",
+   "place": "Hotan (exact findspot unknown); rod in National Library of China (bought 2007, inv. BX 3-95)",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (region only)",
+   "year_found": "acquired 2007 (rod); plaques not stated",
+   "object": "wooden rod (15 letters + sign) and four wooden plaques",
+   "lines": null,
+   "date_text": "probably 9th c. (Aydın)",
+   "status": "news only",
+   "publication": {
+    "authors": [
+     "Anews"
+    ],
+    "year": 2024,
+    "title": "Ancient Turkic text from 9th century found in China",
+    "venue": "anews.com.tr, 26 Jul 2024",
+    "volume": null,
+    "pages": null,
+    "doi": null,
+    "url": "https://www.anews.com.tr/art/2024/07/26/ancient-turkic-text-from-9th-century-found-in-china/amp",
+    "open_access": true
+   },
+   "other_publications": [
+    {
+     "authors": [
+      "Erhan Aydın"
+     ],
+     "year": 2024,
+     "title": "(new reading of the runic text on the wooden rod from Khotan)",
+     "venue": "Central Asiatic Journal",
+     "volume": "66",
+     "pages": null,
+     "doi": null,
+     "url": null,
+     "open_access": false
+    }
+   ],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Hotan_wooden_plaques; rod earlier read by P. Zieme 2012",
+   "sources_checked": [
+    "https://www.anews.com.tr/art/2024/07/26/ancient-turkic-text-from-9th-century-found-in-china/amp"
+   ],
+   "notes": "Not new finds; plaques' edition by Aydın announced for 2024, not verified."
+  },
+  {
+   "name": "Binbir Kilise rock signs",
+   "alt_names": [
+    "Binbirkilise runic inscription"
+   ],
+   "country": "Türkiye",
+   "region": "WestAsia",
+   "place": "Binbir Kilise site, slopes of Karadağ, Karaman province",
+   "lat": null,
+   "lon": null,
+   "coord_raw": null,
+   "coord_precision": "none (site name only)",
+   "year_found": "2026 (3rd season of surface survey; reported 16 Jul 2026)",
+   "object": "rock-carved signs, possibly with tamgas",
+   "lines": null,
+   "date_text": "not dated (linked by excavators to post-1071 period)",
+   "status": "disputed",
+   "publication": {
+    "authors": [
+     "Hürriyet Daily News"
+    ],
+    "year": 2026,
+    "title": "Runic inscription found at Binbir Church site",
+    "venue": "Hürriyet Daily News, 16 Jul 2026",
+    "volume": null,
+    "pages": null,
+    "doi": null,
+    "url": "https://www.hurriyetdailynews.com/runic-inscription-found-at-binbir-church-site-224427",
+    "open_access": true
+   },
+   "other_publications": [],
+   "photo_in_publication": null,
+   "possible_existing_match": "register RF-NEW-Binbir_Kilise_runic_signs",
+   "sources_checked": [
+    "https://www.hurriyetdailynews.com/runic-inscription-found-at-binbir-church-site-224427"
+   ],
+   "notes": "Press only, survey led by İ. M. Mimiroğlu; Old Turkic identification preliminary and unverified."
+  }
+ ]
+}
