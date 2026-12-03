@@ -6,4 +6,5 @@ __pycache__/
 build/vendor/runiform/files/
 offline/
 bundle/
-.deploy-host
+.deploy.env
+ops/

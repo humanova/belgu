@@ -1,6 +1,6 @@
 # Design direction 2: the catalogue
 
-Supersedes the look of DIRECTION.md (kept as history). What survives from it unchanged unless contradicted here: palette logic, runic rules (RTL, right-aligned, never mirrored, ochre `:` dividers), lightbox, focus ring, motion rules, language switch as text, no-JS reachability, "every item has a source and licence line".
+Supersedes the look of the first direction. What survives from it unchanged unless contradicted here: palette logic, runic rules (RTL, right-aligned, never mirrored, ochre `:` dividers), lightbox, focus ring, motion rules, language switch as text, no-JS reachability, "every item has a source and licence line".
 
 What bitig.kz had and v1 lost: the whole section visible as a list at all times, numbered lines, monospace transcription with `:` dividers, a small drawing beside the text, no wasted screen. We take that spirit and none of its chrome.
 

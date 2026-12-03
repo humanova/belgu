@@ -34,13 +34,21 @@ work when served from any folder.
 
 ## Deploy
 
+`dist/` is plain static files, so any static host or web server will do. `deploy.sh` builds the public edition and
+copies `dist/` there with rsync:
+
 ```bash
-site/deploy.sh          # build --public, rsync dist/ to the server, then purge the Cloudflare cache
+DEPLOY_TARGET=user@host:/var/www/belgu/ site/deploy.sh
 ```
 
-The server address comes from `KAM_HOST` or the untracked file `.deploy-host`; the SSH key from `KAM_KEY`
-(default `~/.ssh/vps_agent`). nginx serves `/var/www/belgu/` behind Cloudflare (`server/belgu.org.conf`, set up with
-`server/install.sh`). The purge runs on the server with the token in its `~/.config/kam/cloudflare`.
+Settings can also go in `site/.deploy.env` (git-ignored, sourced by the script): `DEPLOY_TARGET`, `DEPLOY_SSH` (the ssh
+command rsync uses, e.g. with `-i <key>`) and an optional `after_deploy` function for host-specific steps such as
+emptying a CDN cache. Whatever serves the site should:
+
+- serve `index.html` for directory URLs, and `404.html` for missing pages;
+- not publish `img/bbaw/` or `img/thumb/bbaw/` (Digital Turfan Archive images, present only after a non-public build;
+  `deploy.sh` leaves them out);
+- let `assets/` be cached for long: stylesheets and scripts are linked with `?v=<hash>`.
 
 ### Inputs (all read-only)
 - `corpus/corpus.sqlite`, opened `mode=ro` (falls back to `immutable=1` when no `-wal` file exists and
@@ -70,7 +78,7 @@ Nothing outside `site/` is written. `dist/idx/finds.json` lists every find with 
 | `build/geo.py` | Albers equal-area projection (central meridian 72°E, parallels 38°/56°; frame 14–132°E, 30–67.5°N) and the basemap: Natural Earth 1:50m coastlines, lakes, rivers and land borders when the GeoJSON files are in `raw/naturalearth/` or `build/vendor/naturalearth/`, otherwise the hand-drawn approximate layers (the map says so) |
 | `build/i18n.py`, `build/i18n_tr.py` | UI strings en / tr / kk / ru, region texts |
 | `src/` | CSS, JS, fonts (Noto Sans Old Turkic, OFL), favicon |
-| `design/DIRECTION.md` | visual direction from the design review |
+| `design/DIRECTION-2.md` | visual direction ("the catalogue") |
 | `derived/` | `runic_map.json`, `crosslinks.json`, `glyph_check.png` |
 | `MISSING.md` | generated list of what is missing or uncertain |
 | `src/js/map.js` | interactive map: pan/zoom (drag, wheel, pinch, keys), clustering, tooltips, filters, list of finds in view; reads `idx/map-<lang>.json` |
@@ -148,7 +156,7 @@ encoding) and runiform's "Glyphs by phonemic value". Lines containing the two si
 
 ## License
 
-The code (`build/`, `src/js/`, `src/css/`, `server/`, `deploy.sh`) is under the MIT License, see [LICENSE](LICENSE).
+The code (`build/`, `src/js/`, `src/css/`, `deploy.sh`) is under the MIT License, see [LICENSE](LICENSE).
 Texts, readings, translations, images and data from the sources stay under their own terms, as credited on the site and
 in `dist/idx/images.json`. Vendored files keep their licences: Noto Sans Old Turkic (SIL OFL 1.1, `src/fonts/`), Natural
 Earth (public domain, `build/vendor/naturalearth/`), the Uppsala figures (CC BY-NC-SA 4.0, fetched at build time, not
