@@ -6,14 +6,16 @@ You change the scripts, styles or scripts in `src/`, rebuild, and check the resu
 ## Setup
 
 1. Clone this repository.
-2. Get the build bundle (`belgu-build-bundle-<date>.zip`) from the maintainer and unpack it in the repository root:
+2. Download the build data (`belgu-build-bundle-<date>.zip`) from Zenodo,
+   [doi:10.5281/zenodo.24792708](https://doi.org/10.5281/zenodo.24792708) (always the newest version), and unpack it
+   in the repository root:
 
    ```bash
-   unzip belgu-build-bundle-2026-11-30.zip
+   unzip belgu-build-bundle-2026-12-03.zip
    ```
 
    This adds `bundle/` (the source data the build reads), `build/.cache/` and `dist/img/` (ready-made images).
-   All three are ignored by git. The bundle is for working on the site; do not republish its contents.
+   All three are ignored by git. Each source in the bundle keeps its own terms; credit it as the site does.
 3. Install [uv](https://docs.astral.sh/uv/).
 
 ## Build and preview
@@ -71,3 +73,4 @@ uv run python site/build/bundle.py export
 ```
 
 It traces a public build to collect exactly the files it reads and writes `site/offline/belgu-build-bundle-<date>.zip`.
+Upload it as a new version of the Zenodo record, so the DOI above keeps pointing to the newest bundle.

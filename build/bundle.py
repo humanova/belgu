@@ -39,16 +39,18 @@ IMG_DIRS = ("thumb", "ta", "runiform", "lead", "og")         # img/bitig is copi
 
 README = f"""Belgü build bundle ({DATE})
 
-The part of the research corpus that the public site build reads. Unpack it in the repository root:
+The source data that builds https://belgu.org/: the part of the research corpus that the public site build reads,
+with ready-made images. Get the code from https://github.com/humanova/belgu, unpack this in the repository root:
 
     unzip {NAME}.zip
 
 then build as described in CONTRIBUTING.md. The build finds bundle/ by itself.
 
-Contents come from these sources, under their terms (see the sources table in bundle/corpus/corpus.sqlite):
-Türik Bitig (bitig.kz, 2020 copy), the Turkic Academy's Türk Bitig Yazıtları Kataloğu (texts and photos, used with
-permission), the Uppsala runiform database (CC BY-NC-SA 4.0), VATEC (the Irk Bitig text shown on the site, other
-works by title only). The bundle is for working on the site. Do not republish its contents; ask the maintainer.
+Contents come from these sources: Türik Bitig (bitig.kz, 2020 copy), the Turkic Academy's Türk Bitig Yazıtları
+Kataloğu (texts and photos), A Database of Turkic Runiform Inscriptions, ed. László Károly and Julian Rentzsch
+(Uppsala; CC BY-NC-SA 4.0), and VATEC (the Irk Bitig text; other works by title only). No Digital Turfan Archive
+images. Every record keeps its source, licence note and raw file (bundle/corpus/corpus.sqlite). When you reuse
+anything, credit its source as belgu.org does.
 """
 
 
