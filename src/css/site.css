@@ -331,6 +331,14 @@ a.fn { font: 11px var(--f-mono); color: var(--rust); vertical-align: super; line
   .kv--2 tr { display: table; width: 100%; table-layout: fixed; break-inside: avoid; }
 }
 
+/* the citation an Uppsala record asks for, under its data sheet */
+.cite { max-width: 80ch; margin: 10px 0 0; padding: 8px 12px; border-left: 2px solid var(--ochre); background: var(--img-paper);
+  font: 13px/1.5 var(--f-ui); color: var(--text-muted); }
+.cite__k { display: block; margin-bottom: 2px; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--text); }
+.cite__r { color: var(--text); }
+.cite__l { white-space: nowrap; }
+.cite a { overflow-wrap: anywhere; }
+
 /* literature */
 .lit li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: 4px; padding: 3px 0; font-size: 12px; border-bottom: 1px solid var(--line); }
 .ref__n { color: var(--text-faint); }

@@ -336,6 +336,8 @@ NAV = [("finds/", "finds"), ("map/", "map"), ("dictionary/", "dictionary"), ("si
 TRUNC_SIZE = 1048576
 PLATES_REVIEW, TA_FLAGS, RU_PHOTOS = [], [], {}
 RU_LIC = "CC BY-NC-SA 4.0"
+RU_LIC_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+RU_EDS = "László Károly, Julian Rentzsch"          # editors of the Uppsala runiform database, as each record names them
 SUPP = {}
 GLYPH_V = ""
 NGINX_DENY = re.compile(r"/(data|tmp|bin|content-controllers|inc|interfaces|storage-controllers|templates|tools)")
@@ -1494,6 +1496,32 @@ def gallery_html(groups, notes, depth, lang):
     return f'<div class="cat">{"".join(out)}</div>'
 
 
+_RU_AUTH = re.compile(r"^(?P<who>.+?) (?P<yr>\d{4}), (?P<day>[^.]+)\. ‘(?P<title>.+?)’, in (?P<eds>.+?) \(eds\) (?P<db>.+?) ?, "
+                      r"(?P<place>[^:]+): (?P<pub>.+?)\. URL: .*?\(accessed (?P<acc>[^)]+)\)\s*$")
+
+
+def ru_cite(meta, url, lang):
+    """Under an Uppsala data sheet: the citation the record itself asks for (its authorship line, from the saved page),
+    set as a reference with the editors, the record's address and the database's licence (CC BY-NC-SA: attribution required)."""
+    a = re.sub(r"\s+", " ", (meta or {}).get("authorship") or "").strip()
+    m = _RU_AUTH.match(a)
+    k = {"en": "Cite this record", "tr": "Kaydın künyesi", "kk": "Жазбаға сілтеме", "ru": "Как цитировать запись"}[lang]
+    lic = {"en": "Licence", "tr": "Lisans", "kk": "Лицензия", "ru": "Лицензия"}[lang]
+    if m:
+        p = [x.strip() for x in m["who"].split(",")]
+        who = " & ".join(f"{p[i]}, {p[i + 1]}" if i + 1 < len(p) else p[i] for i in range(0, len(p), 2))
+        eds = " & ".join(x.strip() for x in m["eds"].split(","))
+        ref = (f'{esc(who)} {m["yr"]}, {esc(m["day"])}. ‘{esc(m["title"])}’, in {esc(eds)} (eds), <i>{esc(m["db"].strip())}</i>. '
+               f'{esc(m["place"])}: {esc(m["pub"])}. <a href="{esc(url)}" rel="noopener">{esc(url.split("//", 1)[-1])}</a> (accessed {esc(m["acc"])}).')
+    elif a:
+        ref = esc(a)
+    else:
+        ref = (f'‘{esc(url.rsplit("/", 1)[-1].replace("_", " "))}’, in {esc(RU_EDS.replace(", ", " & "))} (eds), '
+               f'<i>A Database of Turkic Runiform Inscriptions</i>. <a href="{esc(url)}" rel="noopener">{esc(url.split("//", 1)[-1])}</a>.')
+    return (f'<p class="cite"><span class="cite__k">{k}</span> <span class="cite__r">{ref}</span> '
+            f'<span class="cite__l">{lic}: <a href="{RU_LIC_URL}" rel="license noopener">{RU_LIC}</a></span></p>')
+
+
 def kv_table(rows, src_badge=None, cls=""):
     """rows: [(key, value, lang)] or [(key, value, lang, machine-translation record)]"""
     def td(v, lg, m=None):
@@ -1558,7 +1586,7 @@ def sheet_html(D, F, lang, depth):
             elif w["source"] == "runiform":
                 ds = w["meta"].get("datasheet", {})
                 blocks.append(f'<h3 class="sub">Runiform (Uppsala) · {esc(w["title"])} {badge("UPPSALA")}</h3>'
-                              f'{kv_table([(k, v, "en") for k, v in ds.items() if v], cls="kv--2")}')
+                              f'{kv_table([(k, v, "en") for k, v in ds.items() if v], cls="kv--2")}{ru_cite(w["meta"], w["url"], lang)}')
     elif F["kind"] == "tb":
         f = F["f"]
         rows = tb_sheet_rows(f["sheet"], lang)
@@ -1571,7 +1599,7 @@ def sheet_html(D, F, lang, depth):
     else:
         f = F["f"]
         blocks.append(f'<h3 class="sub">Runiform (Uppsala) · {esc(f["title"])} {badge("UPPSALA")}</h3>'
-                      f'{kv_table([(k, v, "en") for k, v in f["datasheet"].items() if v], cls="kv--2")}')
+                      f'{kv_table([(k, v, "en") for k, v in f["datasheet"].items() if v], cls="kv--2")}{ru_cite(f["meta"], f["url"], lang)}')
     return "".join(blocks), sum(b.count("<tr>") for b in blocks)
 
 
@@ -2540,10 +2568,10 @@ def sources_page(D, lang, ta_photos, ext_map):
           "kk": f"688 каталог жазбасы: мерзімдер, деректер, оқылымдар, түрікше аудармалар, әдебиет, PDF-тен алынған суреттер. {n_tb} жазбаның өз беті бар.",
           "ru": f"688 статей каталога: датировки, паспорта, чтения, турецкие переводы, литература, фото и прорисовки из PDF. {n_tb} статей, не совпадающих с объектами bitig, имеют свои страницы."}),
         ("runiform", "A Database of Turkic Runiform Inscriptions (Uppsala)", S["runiform"]["licence"],
-         {"tr": "23 yazıtın (Yenisey ve Avar kemik levhaları) harf çevirisi, okunuşu, İngilizce çevirisi ve künyesi; yayımlar her kayıtta belirtildiği gibi. Unicode Köktürkçe metin, harf çevirisinden ve yazıtın glif envanterinden türetildi. Her yazıt sayfasındaki görseller (dosya adlarında belirtilen yayımlardan çizim ve fotoğraflar, 3B görüntüler) wiki'nin lisansıyla, CC BY-NC-SA 4.0, yazıt sayfalarında gösterilir; her biri kendi dosya sayfasına bağlıdır.",
-          "en": "Transliteration, transcription, English translation and data sheets of 23 inscriptions (Yenisei and the Avar bone plates); editions as cited on each record. Unicode runic derived from the transliteration and the inscription's glyph inventory. The figures on each inscription page (drawings and photos from the publications named in their file names, and 3D renders) are shown on the find pages under the wiki's licence, CC BY-NC-SA 4.0, each linked to its file page.",
-          "kk": "23 жазбаның транслитерациясы, транскрипциясы, ағылшынша аудармасы.",
-          "ru": "Транслитерация, транскрипция, английский перевод 23 надписей."}),
+         {"tr": "Editörler: László Károly ve Julian Rentzsch (Uppsala Üniversitesi, Dilbilim ve Filoloji Bölümü). Her kaydın kendi yazarları vardır; kaydın künyesi yazıt sayfasında veri tablosunun altında verilir. 23 yazıtın (Yenisey ve Avar kemik levhaları) harf çevirisi, okunuşu, İngilizce çevirisi ve künyesi; yayımlar her kayıtta belirtildiği gibi. Unicode Köktürkçe metin, harf çevirisinden ve yazıtın glif envanterinden türetildi. Her yazıt sayfasındaki görseller (dosya adlarında belirtilen yayımlardan çizim ve fotoğraflar, 3B görüntüler) wiki'nin lisansıyla, CC BY-NC-SA 4.0, yazıt sayfalarında gösterilir; her biri kendi dosya sayfasına bağlıdır.",
+          "en": "Edited by László Károly and Julian Rentzsch (Department of Linguistics and Philology, Uppsala University). Each record has its own authors; its citation is given under the data sheet on the find page. Transliteration, transcription, English translation and data sheets of 23 inscriptions (Yenisei and the Avar bone plates); editions as cited on each record. Unicode runic derived from the transliteration and the inscription's glyph inventory. The figures on each inscription page (drawings and photos from the publications named in their file names, and 3D renders) are shown on the find pages under the wiki's licence, CC BY-NC-SA 4.0, each linked to its file page.",
+          "kk": "Редакторлары: Ласло Карой (László Károly) мен Юлиан Ренцш (Julian Rentzsch), Уппсала университеті. Әр жазбаның өз авторлары бар; оның библиографиялық сілтемесі жәдігер бетінде деректер кестесінің астында берілген. 23 жазбаның транслитерациясы, транскрипциясы, ағылшынша аудармасы.",
+          "ru": "Редакторы: Ласло Карой (László Károly) и Юлиан Ренч (Julian Rentzsch), Уппсальский университет. У каждой записи свои авторы; её библиографическая ссылка дана на странице находки под паспортом. Транслитерация, транскрипция, английский перевод 23 надписей."}),
         ("vatec", "VATEC — Vorislamische Alttürkische Texte", S["vatec"]["licence"],
          {"tr": "Irk Bitig satır arası metni (harf çevirisi, okunuş, İngilizce çeviri); bitig'in Irk Bitig nesnesiyle birlikte gösterilir.",
           "en": "Irk Bitig interlinear text (transliteration, transcription, English translation), shown with the bitig Irk Bitig object.",
@@ -2707,25 +2735,25 @@ def about_page(D, lang, missing_html):
         "en": f"""<p>{SITE_NAME} is a catalogue and reading edition of Old Turkic runic inscriptions. It brings together nearly all of the published research, from the major editions and catalogues to the online databases, and shows every edition side by side.</p>
 <p><b>Türik Bitig (bitig.kz)</b>, the site of Abai Kazakh National Pedagogical University, was one of the few places where many inscriptions could be found together with their translations and photographs. This project began when I noticed that the site had gone offline. Its material survives because I had saved a copy of the site in July 2020. It is one of the sources combined here and is credited wherever it is used.</p>
 <p>The catalogue combines the sources below. Many of them describe the same monuments, so their records are merged here into {n_all}.</p>
-<ul><li>{t_bitig} objects from bitig.kz</li><li>{t_tb} entries from the Turkic Academy’s <i>Türk Bitig Yazıtları Kataloğu</i></li><li>{t_ru} inscriptions from Uppsala’s runiform database</li><li>{t_alt} monuments from the catalogue of runic monuments of Gorno-Altai</li><li>The Irk Bitig from VATEC</li><li>{t_bl} runic manuscripts in the British Library</li><li>{t_reg} finds from a register of runic finds compiled for this edition</li><li>{t_lit} references, {t_ay} of them from Erhan Aydın’s supplements to the <i>Türk Runik Bibliyografyası</i> ({ay_links})</li></ul>
+<ul><li>{t_bitig} objects from bitig.kz</li><li>{t_tb} entries from the Turkic Academy’s <i>Türk Bitig Yazıtları Kataloğu</i></li><li>{t_ru} inscriptions from <i>A Database of Turkic Runiform Inscriptions</i> (Uppsala), edited by László Károly and Julian Rentzsch</li><li>{t_alt} monuments from the catalogue of runic monuments of Gorno-Altai</li><li>The Irk Bitig from VATEC</li><li>{t_bl} runic manuscripts in the British Library</li><li>{t_reg} finds from a register of runic finds compiled for this edition</li><li>{t_lit} references, {t_ay} of them from Erhan Aydın’s supplements to the <i>Türk Runik Bibliyografyası</i> ({ay_links})</li></ul>
 <h2>How to cite</h2><p>For readings and translations, cite the edition named in the reader (for {bitig_btn} texts, Bazylkhan 2005). To cite the site itself, give the author, the title, the page URL and the date you consulted it, for example</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Old Turkic runic inscriptions</i>. [page URL], accessed [date].</p>""",
         "tr": f"""<p>{SITE_NAME}, Eski Türk runik yazıtlarının bir kataloğudur. Yayımlanmış çalışmaların neredeyse tamamını, başlıca neşirlerden ve kataloglardan çevrim içi veritabanlarına kadar bir araya getirir ve her yazıtın bütün neşirlerini yan yana gösterir.</p>
 <p>Abay Kazak Ulusal Pedagoji Üniversitesi'nin hazırladığı <b>Türik Bitig (bitig.kz)</b>, pek çok yazıtın çevirisi ve fotoğrafıyla tek bir yerde bulunabildiği nadir sitelerden biriydi. Bu proje sitenin kapandığını fark ettiğimde başladı. Sitenin içeriği Temmuz 2020'de bir kopyasını almış olduğum için bugün de duruyor. Türik Bitig, burada bir araya getirilen kaynaklardan biridir ve kullanıldığı her yerde adı anılır.</p>
 <p>Katalog aşağıdaki kaynaklara dayanmaktadır. Kaynakların çoğu aynı anıtları anlattığından kayıtlar birleştirilmiş ve sonuçta {n_all} kayıt ortaya çıkmıştır.</p>
-<ul><li>bitig.kz'den {t_bitig} kayıt</li><li>Türk Akademisi'nin <i>Türk Bitig Yazıtları Kataloğu</i>'ndan {t_tb} kayıt</li><li>Uppsala'nın runiform veritabanından {t_ru} kayıt</li><li>Dağlık Altay Eski Türkçe anıtlar kataloğundan {t_alt} kayıt</li><li>VATEC'ten Irk Bitig</li><li>British Library'deki Köktürkçe harfli el yazmalarından {t_bl} kayıt</li><li>Bu site için derlenen Eski Türkçe yazıt buluntuları dizininden {t_reg} kayıt</li><li>Erhan Aydın'ın <i>Türk Runik Bibliyografyası</i>'na yazdığı eklerden gelen {t_ay} kayıt dahil, {t_lit} kayıtlık bir literatür listesi ({ay_links})</li></ul>
+<ul><li>bitig.kz'den {t_bitig} kayıt</li><li>Türk Akademisi'nin <i>Türk Bitig Yazıtları Kataloğu</i>'ndan {t_tb} kayıt</li><li>László Károly ve Julian Rentzsch'in editörlüğündeki Uppsala runiform veritabanından (<i>A Database of Turkic Runiform Inscriptions</i>) {t_ru} kayıt</li><li>Dağlık Altay Eski Türkçe anıtlar kataloğundan {t_alt} kayıt</li><li>VATEC'ten Irk Bitig</li><li>British Library'deki Köktürkçe harfli el yazmalarından {t_bl} kayıt</li><li>Bu site için derlenen Eski Türkçe yazıt buluntuları dizininden {t_reg} kayıt</li><li>Erhan Aydın'ın <i>Türk Runik Bibliyografyası</i>'na yazdığı eklerden gelen {t_ay} kayıt dahil, {t_lit} kayıtlık bir literatür listesi ({ay_links})</li></ul>
 <h2>Nasıl kaynak gösterilir</h2><p>Okuma ve çeviriler için okuyucuda adı geçen neşri kaynak gösterin; {bitig_btn} metinlerinde bu, Bazylkhan 2005'tir. Sitenin kendisine atıf yaparken yazarı, site adını, sayfa adresini ve erişim tarihini yazmanız yeterlidir. Örnek olarak</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Eski Türk Yazıtları</i>. [sayfa adresi], erişim tarihi [tarih].</p>""",
         "kk": f"""<p>{SITE_NAME} — көне түрік бітік жазуы ескерткіштерінің каталогы және оқу басылымы. Ол жарияланған зерттеулердің барлығына жуығын — негізгі басылымдар мен каталогтардан бастап онлайн дерекқорларға дейін — біріктіріп, барлық басылымды қатар көрсетеді.</p>
 <p>Абай атындағы ҚазҰПУ жасаған <b>Түрік бітік (bitig.kz)</b> сайты көптеген жазбаны аудармасымен және суретімен бір жерден табуға болатын сирек орындардың бірі еді. Бұл жоба сайттың жабылғанын байқағанымда басталды. Сайттың материалы 2020 жылғы шілдеде оның көшірмесін сақтап қойғандықтан бүгін де бар. Ол мұнда біріктірілген дереккөздердің бірі және пайдаланылған жердің бәрінде көрсетіледі.</p>
 <p>Каталог төмендегі дереккөздерге сүйенеді. Олардың көбі бір ескерткіштерді сипаттайтындықтан, жазбалар біріктіріліп, барлығы {n_all} жазба болды.</p>
-<ul><li>bitig.kz сайтынан {t_bitig} нысан</li><li>Түркі академиясының каталогынан {t_tb} жазба</li><li>Уппсаланың runiform дерекқорынан {t_ru} жазба</li><li>Таулы Алтайдың бітік ескерткіштері каталогынан {t_alt} ескерткіш</li><li>VATEC-тен Ырық бітіг</li><li>Британ кітапханасындағы {t_bl} қолжазба</li><li>Осы басылым үшін жасалған тізілімнен {t_reg} жәдігер</li><li>{t_lit} әдебиет, оның {t_ay} — Э. Айдынның руна библиографиясына қосымшалардан ({ay_links})</li></ul>
+<ul><li>bitig.kz сайтынан {t_bitig} нысан</li><li>Түркі академиясының каталогынан {t_tb} жазба</li><li>Л. Карой мен Ю. Ренцш редакциялаған Уппсаланың runiform дерекқорынан (<i>A Database of Turkic Runiform Inscriptions</i>) {t_ru} жазба</li><li>Таулы Алтайдың бітік ескерткіштері каталогынан {t_alt} ескерткіш</li><li>VATEC-тен Ырық бітіг</li><li>Британ кітапханасындағы {t_bl} қолжазба</li><li>Осы басылым үшін жасалған тізілімнен {t_reg} жәдігер</li><li>{t_lit} әдебиет, оның {t_ay} — Э. Айдынның руна библиографиясына қосымшалардан ({ay_links})</li></ul>
 <h2>Қалай сілтеме жасау керек</h2><p>Оқылымдар мен аудармалар үшін оқу бетінде аталған басылымға сілтеме жасаңыз ({bitig_btn} мәтіндері үшін Bazylkhan 2005). Сайттың өзіне сілтеме жасағанда авторды, атауын, бет мекенжайын және қаралған күнін көрсетіңіз, мысалы</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Көне түрік жазба ескерткіштері</i>. [бет мекенжайы], қаралған күні [күні].</p>""",
         "ru": f"""<p>{SITE_NAME} — каталог и издание древнетюркских рунических надписей. Он объединяет почти всё опубликованное — от основных изданий и каталогов до онлайн-баз данных — и показывает все издания рядом.</p>
 <p>Сайт <b>Türik Bitig (bitig.kz)</b>, созданный КазНПУ им. Абая, был одним из немногих мест, где многие надписи были собраны вместе, с переводами и фотографиями. Этот проект начался, когда я заметил, что сайт закрылся. Его материалы сохранились, потому что в июле 2020 г. я сделал копию сайта. Это один из источников, объединённых здесь, и он указывается везде, где используется.</p>
 <p>Каталог опирается на перечисленные ниже источники. Многие из них описывают одни и те же памятники, поэтому записи объединены (всего после объединения — {n_all}).</p>
-<ul><li>bitig.kz (объектов — {t_bitig})</li><li>Каталог Тюркской академии (статей — {t_tb})</li><li>База runiform, Уппсала (надписей — {t_ru})</li><li>Каталог рунических памятников Горного Алтая (номеров — {t_alt})</li><li>Ирк битиг из VATEC</li><li>Рунические рукописи Британской библиотеки (фрагментов — {t_bl})</li><li>Реестр рунических находок, составленный для этого издания (находок — {t_reg})</li><li>Библиография (работ — {t_lit}, из них {t_ay} — из дополнений Э. Айдына к рунической библиографии; {ay_links})</li></ul>
+<ul><li>bitig.kz (объектов — {t_bitig})</li><li>Каталог Тюркской академии (статей — {t_tb})</li><li>База runiform, Уппсала (<i>A Database of Turkic Runiform Inscriptions</i>, ред. Л. Карой и Ю. Ренч; надписей — {t_ru})</li><li>Каталог рунических памятников Горного Алтая (номеров — {t_alt})</li><li>Ирк битиг из VATEC</li><li>Рунические рукописи Британской библиотеки (фрагментов — {t_bl})</li><li>Реестр рунических находок, составленный для этого издания (находок — {t_reg})</li><li>Библиография (работ — {t_lit}, из них {t_ay} — из дополнений Э. Айдына к рунической библиографии; {ay_links})</li></ul>
 <h2>Как цитировать</h2><p>Чтения и переводы цитируйте по изданию, указанному в читалке (для текстов {bitig_btn} — Bazylkhan 2005). При ссылке на сам сайт укажите автора, название, адрес страницы и дату обращения, например</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Древнетюркские рунические надписи</i>. [адрес страницы], дата обращения [дата].</p>""",
     }[lang]
