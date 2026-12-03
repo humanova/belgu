@@ -2815,17 +2815,17 @@ def about_page(D, lang, missing_html):
     contact = f'<h2>{c_lbl}</h2>{f"<p>{who}</p>" if who else ""}<p>{reach}<br>{em}<br>{xl}</p>'
     code_h, code_li, dl_li, data_li = {
         "en": ("Source code and downloads", "<a href=\"{repo}\">Source code</a> on GitHub",
-               "<a href=\"{rel}\">Download the offline copy</a>: the whole site in one zip file (about 760 MB) that opens in any browser without an internet connection",
-               "<a href=\"{doi}\">Build data</a> on Zenodo: the source data the site is built from (about 920 MB)"),
+               "<a href=\"{rel}\">Download the offline copy</a>: the whole site in one zip file (~760 MB)",
+               "<a href=\"{doi}\">Build data</a> on Zenodo: the source data (~920 MB)"),
         "tr": ("Kaynak kodu ve indirmeler", "<a href=\"{repo}\">Kaynak kodu</a> GitHub’da",
-               "<a href=\"{rel}\">Çevrim dışı kopyayı indirin</a>: sitenin tamamı, internet bağlantısı olmadan her tarayıcıda açılan tek bir zip dosyasında (yaklaşık 760 MB)",
-               "<a href=\"{doi}\">Derleme verileri</a> Zenodo’da: sitenin üretildiği kaynak veriler (yaklaşık 920 MB)"),
+               "<a href=\"{rel}\">Çevrim dışı kopyayı indirin</a>: sitenin tamamı tek bir zip dosyasında (~760 MB)",
+               "<a href=\"{doi}\">Derleme verileri</a> Zenodo’da: kaynak veriler (~920 MB)"),
         "kk": ("Бастапқы код және жүктеулер", "<a href=\"{repo}\">Бастапқы код</a> GitHub-та",
-               "<a href=\"{rel}\">Офлайн нұсқаны жүктеп алу</a>: бүкіл сайт интернетсіз кез келген браузерде ашылатын бір zip файлында (шамамен 760 МБ)",
-               "<a href=\"{doi}\">Құрастыру деректері</a> Zenodo-да: сайт құрастырылатын бастапқы деректер (шамамен 920 МБ)"),
+               "<a href=\"{rel}\">Офлайн нұсқаны жүктеп алу</a>: бүкіл сайт бір zip файлында (~760 МБ)",
+               "<a href=\"{doi}\">Құрастыру деректері</a> Zenodo-да: бастапқы деректер (~920 МБ)"),
         "ru": ("Исходный код и загрузки", "<a href=\"{repo}\">Исходный код</a> на GitHub",
-               "<a href=\"{rel}\">Скачать офлайн-копию</a>: весь сайт в одном zip-файле (около 760 МБ), который открывается в любом браузере без интернета",
-               "<a href=\"{doi}\">Данные для сборки</a> на Zenodo: исходные данные, из которых собирается сайт (около 920 МБ)"),
+               "<a href=\"{rel}\">Скачать офлайн-копию</a>: весь сайт в одном zip-файле (~760 МБ)",
+               "<a href=\"{doi}\">Данные для сборки</a> на Zenodo: исходные данные (~920 МБ)"),
     }[lang]
     code = (f'<h2>{code_h}</h2><ul><li>{code_li.format(repo=GITHUB_REPO)}</li>'
             f'<li>{dl_li.format(rel=GITHUB_REPO + "/releases/latest")}</li>'
