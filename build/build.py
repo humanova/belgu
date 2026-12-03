@@ -2923,6 +2923,8 @@ def missing_report(D, objects, missing_imgs, ta_photos):
           "", "## Register",
           f"- Runic finds register: {sum(1 for F in D.F if F.get('regs'))} finds matched; {sum(1 for F in D.F if F['kind'] == 'x')} finds outside the corpus have pages without readings. Status: " + ", ".join(f"{k} {v}" for k, v in Counter(F.get('status') or '—' for F in D.F).most_common()) + ".",
           f"- {sum(1 for F in D.F if F['loc']['level'] in ('none', 'region'))} finds have no coordinates and are not drawn on the map (listed by region).",
+          f"- {len(D.excluded)} register finds left out (`site/build/excluded_finds.json`): claims the literature does not support, or signs that are not Turkic runic:",
+          *[f"  - {k}: {v}" for k, v in D.excluded.items()],
           "", "## Literature",
           f"- {len(D.biblio)} references in the bibliography" + (" (from `corpus/curation/runic_literature.csv`; catalogue-derived items were split automatically and may be merged or split wrongly)." if D.pubs else ", split automatically from the catalogue lists."),
           f"- {sum(1 for F in D.F if F.get('pubs'))} finds list register publications; {sum(1 for F in D.F if not F.get('pubs') and lit_items(F))} fall back to the catalogue’s own list.",
@@ -3114,7 +3116,8 @@ def main():
     n_ay, n_ayl = supplements.add_aydin(reg_rows, D.pubs)
     n_lf, n_l0, n_l1 = litfix.apply(D.pubs)
     print(f"literature corrections: {n_lf} applied, {n_l0} -> {n_l1} rows")
-    D.F, D.rf2rec = records.attach_register(D.F, reg_rows, D.pubs)
+    D.excluded = {k: v for k, v in load_json(SITE / "build" / "excluded_finds.json", {}).items() if not k.startswith("_")}
+    D.F, D.rf2rec = records.attach_register(D.F, reg_rows, D.pubs, D.excluded)
     n_nm, n_nt = names.apply(D.F)
     print(f"names in the page language: {n_nm} of {n_nt} single-language records")
     al_m, al_up, al_un = supplements.altai(D.F)

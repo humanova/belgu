@@ -1,8 +1,8 @@
-# Missing and uncertain (generated 2026-12-01 by site/build/build.py)
+# Missing and uncertain (generated 2026-12-03 by site/build/build.py)
 
 ## Finds
-- 765 finds: 301 bitig objects, 381 catalogue-only entries (TB), 2 Uppsala-only inscriptions. Catalogue entries describing a bitig object are merged into that object (315 links).
-- 232 finds have no text lines in the corpus.
+- 750 finds: 301 bitig objects, 381 catalogue-only entries (TB), 2 Uppsala-only inscriptions. Catalogue entries describing a bitig object are merged into that object (315 links).
+- 217 finds have no text lines in the corpus.
 - Region of catalogue-only finds comes from the gazetteer; 0 fell back to a rule by catalogue volume.
 
 ## Coordinates
@@ -10,7 +10,7 @@
 - Geocoding uses the hand-made gazetteer `site/build/gazetteer.json` (coordinates from general geographic knowledge, not surveyed); approximate points are drawn as hollow rings and collapsed per shared centre.
 
 ## Lead images
-- 450 finds lead with a black-and-white drawing / copy / estampage; 114 with a photo (no drawing available); 201 without a lead image (no image, or only poor ones such as maps or book pages).
+- 450 finds lead with a black-and-white drawing / copy / estampage; 114 with a photo (no drawing available); 186 without a lead image (no image, or only poor ones such as maps or book pages).
 - Choice is automatic (`site/build/bwpick.py`: greyscale, paper-white share, contrast, size); overrides in `site/build/lead_override.json`.
 
 ## Runic → Unicode
@@ -46,12 +46,28 @@ Objects with ◇ lines: 14 (3), 15 (20), 16 (22), 17 (21), 18 (3), 23 (5), 24 (5
 - 1 links rest on name similarity only; worth a spot check. Manual links and vetoes: `site/build/crosslinks_manual.json`.
 
 ## Register
-- Runic finds register: 758 finds matched; 81 finds outside the corpus have pages without readings. Status: accepted (catalogued) 656, accepted 36, unclear 30, in bitig.kz runic section (not in the TB catalogue) 18, disputed 13, — 7, rejected 5.
-- 97 finds have no coordinates and are not drawn on the map (listed by region).
+- Runic finds register: 743 finds matched; 66 finds outside the corpus have pages without readings. Status: accepted (catalogued) 656, accepted 36, unclear 20, in bitig.kz runic section (not in the TB catalogue) 18, disputed 13, — 7.
+- 82 finds have no coordinates and are not drawn on the map (listed by region).
+- 15 register finds left out (`site/build/excluded_finds.json`): claims the literature does not support, or signs that are not Turkic runic:
+  - RF-NEW-Bekilli_Gktrk_inscriptions: Anatolia; amateur claim shown in an exhibition, press only, no publication (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Binbir_Kilise_runic_signs: Anatolia; press report of possible tamgas, no publication or reading (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Cunni_Maaras_signs: Anatolia; Oghuz tamgas with a few letter-like signs, some matching only the Szekely script; no Turkological edition (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Esatl_rock_inscriptions: Anatolia; single author's claim, dated by him to the 2nd c. AD, no independent assessment (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Karata_Saryar_signs: Anatolia; Oghuz tamgas, not script (Vary/Kosay)
+  - RF-NEW-Kazman_Kktrk_harfli_inscriptions: Anatolia; mentioned without any epigraphic study (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Salihler_Gdl_inscriptions: Anatolia; single author's claim and press statements, no independent assessment (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Savatra_Trkopol_inscription: Anatolia; Greek alphabet, per the excavator (I. Isik, 2022)
+  - RF-NEW-Savatra_runic_prayer_healing_inscription: Anatolia; press only, reading by a non-Turkologist (TBYK II p. 457; Sahin 2025)
+  - RF-NEW-Askheme_stone_Jabrayil: Caucasus; a blog report only, never read or published
+  - RF-NEW-Garga_Dashi_Gargadashy_rock_inscriptions: Caucasus; amateur claim in popular press, no scholarly edition
+  - RF-NEW-Iran_Transcaucasia_readable_runic_writin: Iran/Transcaucasia; one sentence in a survey, no site, image or reading
+  - RF-NEW-Mingachevir_runic_marks: Caucasus; fringe claim; the known writing at Mingachevir is Caucasian Albanian
+  - RF-NEW-Bodrog_Alsb_tuyere_fragment: Hungary; Szekely-Hungarian rovas, not Turkic runic
+  - RF-NEW-Semikarakorsk_brick_signs: Don; builders' marks or tamgas on bricks, not script
 
 ## Literature
 - 2387 references in the bibliography (from `corpus/curation/runic_literature.csv`; catalogue-derived items were split automatically and may be merged or split wrongly).
-- 729 finds list register publications; 2 fall back to the catalogue’s own list.
+- 720 finds list register publications; 2 fall back to the catalogue’s own list.
 
 ## Images
 - 288 gallery images referenced by bitig pages are not in the corpus copy (mirror + Wayback): pictures 288.

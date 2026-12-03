@@ -1,0 +1,18 @@
+{
+  "_doc": "Register finds left out of the edition: claims the scholarly literature does not support, or signs that are not Turkic runic script. Keys are register find_ids (corpus/curation/runic_finds_register.csv); the build keeps the other finds' N- sigla unchanged. Anatolia: the Turkic Academy catalogue (TBYK II, 2025, p. 457) and I. Sahin (Bulletin of the Turkic Academy 2(4), 2025, pp. 39-40) both hold that the Gulnar (Korcoluk) inscription, TB-380, is the only Turkic runic inscription found in Anatolia, and set aside the claims of non-academics and works below basic scholarly standards.",
+  "RF-NEW-Bekilli_Gktrk_inscriptions": "Anatolia; amateur claim shown in an exhibition, press only, no publication (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Binbir_Kilise_runic_signs": "Anatolia; press report of possible tamgas, no publication or reading (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Cunni_Maaras_signs": "Anatolia; Oghuz tamgas with a few letter-like signs, some matching only the Szekely script; no Turkological edition (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Esatl_rock_inscriptions": "Anatolia; single author's claim, dated by him to the 2nd c. AD, no independent assessment (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Karata_Saryar_signs": "Anatolia; Oghuz tamgas, not script (Vary/Kosay)",
+  "RF-NEW-Kazman_Kktrk_harfli_inscriptions": "Anatolia; mentioned without any epigraphic study (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Salihler_Gdl_inscriptions": "Anatolia; single author's claim and press statements, no independent assessment (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Savatra_Trkopol_inscription": "Anatolia; Greek alphabet, per the excavator (I. Isik, 2022)",
+  "RF-NEW-Savatra_runic_prayer_healing_inscription": "Anatolia; press only, reading by a non-Turkologist (TBYK II p. 457; Sahin 2025)",
+  "RF-NEW-Askheme_stone_Jabrayil": "Caucasus; a blog report only, never read or published",
+  "RF-NEW-Garga_Dashi_Gargadashy_rock_inscriptions": "Caucasus; amateur claim in popular press, no scholarly edition",
+  "RF-NEW-Iran_Transcaucasia_readable_runic_writin": "Iran/Transcaucasia; one sentence in a survey, no site, image or reading",
+  "RF-NEW-Mingachevir_runic_marks": "Caucasus; fringe claim; the known writing at Mingachevir is Caucasian Albanian",
+  "RF-NEW-Bodrog_Alsb_tuyere_fragment": "Hungary; Szekely-Hungarian rovas, not Turkic runic",
+  "RF-NEW-Semikarakorsk_brick_signs": "Don; builders' marks or tamgas on bricks, not script"
+}

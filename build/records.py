@@ -231,9 +231,11 @@ def build(D, fnd, all_tb, all_ru, ta_photos, coords_fn, fmt_date, odate, disp_na
     return recs, by_region
 
 
-def attach_register(recs, reg_rows, pubs):
+def attach_register(recs, reg_rows, pubs, excluded=()):
     """Join the research register: status + literature on existing records, new records for finds outside the
-    corpus (kind 'x', no readings), region 'WestAsia' for Caucasus / Anatolia / Syria. Returns (recs, rf -> record)."""
+    corpus (kind 'x', no readings), region 'WestAsia' for Caucasus / Anatolia / Syria. Finds in `excluded`
+    (build/excluded_finds.json) get no page, but keep their place in the N- numbering so other sigla do not move.
+    Returns (recs, rf -> record)."""
     key2rec = {}
     for r in recs:
         if r["kind"] == "bitig":
@@ -271,6 +273,8 @@ def attach_register(recs, reg_rows, pubs):
     new.sort(key=lambda r: r["find_id"])
     used = {r["siglum"] for r in recs}
     for k, row in enumerate(new, 1):
+        if row["find_id"] in excluded:
+            continue
         slug = re.sub(r"[^A-Za-z0-9_-]", "_", row["find_id"].replace("RF-NEW-", ""))
         on = row.get("other_names") or ""
         sig = _e_from(on) if re.match(r"^\s*E\s?\d", on) else None

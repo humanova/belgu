@@ -1,13 +1,13 @@
 # Belgü
 
 A catalogue and reading edition of Old Turkic runic inscriptions, live at <https://belgu.org/>, in English, Turkish,
-Kazakh and Russian. It brings together 765 inscriptions from the published research and shows every edition side by side:
+Kazakh and Russian. It brings together 750 inscriptions from the published research and shows every edition side by side:
 
 - 301 objects from **Türik Bitig (bitig.kz)**, from a copy of the site saved in July 2020
 - 688 entries from the Turkic Academy's *Türk Bitig Yazıtları Kataloğu*
 - 23 inscriptions from Uppsala's runiform database, 87 monuments from the catalogue of runic monuments of Gorno-Altai,
   the Irk Bitig from VATEC and 13 runic manuscripts in the British Library
-- 790 finds from a register of runic finds compiled for this edition, and 2,387 references
+- 775 finds from a register of runic finds compiled for this edition, and 2,387 references
 
 Belgü is not affiliated with bitig.kz or any of its sources; each is credited wherever it is used. The site gives no
 readings of its own, and every displayed item stays traceable to its source record and file (see Traceability below).
