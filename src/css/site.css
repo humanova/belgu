@@ -305,6 +305,12 @@ th.num { text-align: right; }
 .cp { margin-top: 2px; min-height: 24px; font: 11px var(--f-ui); color: var(--text-muted); background: none; border: 1px solid var(--line); border-radius: 2px; cursor: pointer; }
 a.fn { font: 11px var(--f-mono); color: var(--rust); vertical-align: super; line-height: 0; margin-left: 1px; }
 .keys { margin-top: 6px; }
+/* a translation the catalogue prints apart from the text (TB-2): below the reader, as printed */
+.trsep { margin-top: 10px; }
+.trsep summary { cursor: pointer; padding: 4px 0; }
+.trsep ol { list-style: none; margin: 4px 0 0; padding: 0; }
+.trsep li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: 4px; padding: 4px 0; border-bottom: 1px solid var(--line); }
+.trsep .ln-no { color: var(--text-muted); font-size: 12px; }
 .notes summary, .reading summary { cursor: pointer; padding: 4px 0; }
 .fnlist { list-style: decimal; padding-left: 28px; font-size: 12px; color: var(--text-muted); }
 @media (min-width: 1100px) { .fnlist { columns: 2; column-gap: 24px; } .fnlist li { break-inside: avoid; } }

@@ -565,18 +565,23 @@ def mono(s, cls="m"):
 
 
 # =============================================================================== map
-COORD_RE = re.compile(r"N\s*(\d{2})\s*[º°˚]\s*(\d{1,2})?\s*[´'′’`]*[^E]{0,25}?E\s*(\d{2,3})\s*[º°˚]\s*(\d{1,2})?")
+_SEC = r"(?:\s*(\d{1,2}(?:[.,]\d+)?)\s*(?:´´|''|″|\"|[´'′’`]{2}))?"
+COORD_RE = re.compile(r"N\s*(\d{2})\s*[º°˚]\s*(\d{1,2})?\s*[´'′’`]?" + _SEC + r"[^E]{0,25}?E\s*(\d{2,3})\s*[º°˚]\s*(\d{1,2})?\s*[´'′’`]?" + _SEC)
 
 
 def coords(o):
+    """(lon, lat, text, level) from a bitig description's 'N48º47´54´´ – E102º00´45´´'. Seconds count when they are
+    below 60; a position given in whole degrees (no minutes) is only province-level, not exact."""
     for L in ("en", "ru", "kk"):
         h = re.sub(r"<[^>]+>", " ", o["definition"].get(L, {}).get("html", ""))
         m = COORD_RE.search(h)
         if m:
-            lat = int(m.group(1)) + int(m.group(2) or 0) / 60
-            lon = int(m.group(3)) + int(m.group(4) or 0) / 60
+            def part(d, mi, se):
+                s = float(se.replace(",", ".")) if se else 0
+                return int(d) + int(mi or 0) / 60 + (s / 3600 if s < 60 else 0)
+            lat, lon = part(m.group(1), m.group(2), m.group(3)), part(m.group(4), m.group(5), m.group(6))
             if 30 < lat < 63 and 14 < lon < 125:
-                return lon, lat, m.group(0)
+                return lon, lat, m.group(0), "exact" if m.group(2) and m.group(5) else "province"
     return None
 
 
@@ -727,9 +732,18 @@ def st_label(st, lang=None):
 _INTERNAL = re.compile(r"\s*\(?\b(?:scratchpad|corpus/curation|raw|kamcorpus|site/build)/[^\s);]*\)?|\s*\bweb research \d{4}-\d{2}-\d{2}\b")
 
 
+_WORKNOTE = re.compile(r"(?i)\br\d\s+agent\b|\bscript_variety\b|search snippets?\b|\bcheck the mapping\b|\bvenue not confirmed\b|"
+                       r"PDF text (?:could not|was not) (?:be )?extract")
+
+
 def public_text(s):
-    """Register notes without internal file paths or pipeline dates (those stay in the Sources section)."""
-    return re.sub(r"\s{2,}", " ", _INTERNAL.sub("", s or "")).strip(" ;,·")
+    """Register notes without internal file paths, pipeline dates or the researchers' working notes ("r2 agent: …",
+    "check the mapping", "details come from search snippets"): those stay in the register, not on the page."""
+    s = _INTERNAL.sub("", s or "")
+    s = re.sub(r"\s*\([^()]*\)", lambda m: "" if _WORKNOTE.search(m.group(0)) else m.group(0), s)
+    if _WORKNOTE.search(s):
+        s = " ".join(seg for seg in re.split(r"(?<=[.;])\s+", s) if not _WORKNOTE.search(seg))
+    return re.sub(r"\s{2,}", " ", s).strip(" ;,·")
 
 
 def disp_rf(rid, F=None):
@@ -1341,8 +1355,31 @@ def multi_reader_html(D, F, lang, depth):
                  + "</ol></details>")
     html = (f'{bar}<div class="mrw" style="--ntr:{max(1, len(tr_def))}">{head}'
             f'<ol class="reader reader--multi"{f' style="--lnw: {lnw + 2}ch"' if lnw > 4 else ""} aria-label="{esc(t("sec_text", lang))}">{"".join(lis)}</ol></div>'
-            f'{key}<p class="muted small keys">{esc(t("keys", lang))}</p>{notes}')
+            f'{detached_html(eds, lang)}{key}<p class="muted small keys">{esc(t("keys", lang))}</p>{notes}')
     return html, len(order)
+
+
+TR_SEP = {"en": ("Translation printed separately", "The catalogue prints this translation apart from the text; its lines do not match the text's line numbers, so it is shown here as printed."),
+          "tr": ("Ayrı basılmış çeviri", "Katalog bu çeviriyi metinden ayrı basar; satırları metnin satır numaralarına denk gelmediği için burada basıldığı gibi verilir."),
+          "kk": ("Бөлек басылған аударма", "Каталог бұл аударманы мәтіннен бөлек басқан; оның жолдары мәтін жолдарының нөмірлеріне сәйкес келмейді, сондықтан мұнда басылғандай беріледі."),
+          "ru": ("Перевод, напечатанный отдельно", "Каталог печатает этот перевод отдельно от текста; его строки не совпадают с нумерацией строк текста, поэтому он дан здесь так, как напечатан.")}
+
+
+def detached_html(eds, lang):
+    """Translations a catalogue entry prints as a block of their own (finds.tidy_catalogue_lines): shown as printed,
+    under the reader, each line with its record id."""
+    out = []
+    for e in eds:
+        det = (_ALL_TB.get(e.get("wid") or "") or {}).get("detached") if e["kind"] == "turkicacademy" else None
+        if not det:
+            continue
+        h, note = TR_SEP[lang]
+        trl = next((x.get("trl") for x in det if x.get("trl")), None) or "tr"
+        items = "".join(f'<li data-rid="{esc(x["rid"])}"><span class="m ln-no" title="{esc(x["rid"])}">{esc(_line_parts(x, i)[1])}</span>'
+                        f'<span lang="{esc(trl)}">{esc(x["tr"])}</span></li>' for i, x in enumerate(det))
+        out.append(f'<details class="trsep"><summary>{esc(h)} <span class="sig m">{esc(e["sig"])}</span> <span class="m">{len(det)}</span></summary>'
+                   f'<p class="muted small">{esc(note)}</p><ol>{items}</ol></details>')
+    return "".join(out)
 
 
 def cat_lines_html(lines, lang, prefix="l", tr_label="TR"):
@@ -1711,9 +1748,9 @@ def pub_html(p):
     au = p.get("authors") or ""
     yr = p.get("year") or ""
     ti = p.get("title") or ""
-    ve = " ".join(x for x in (p.get("venue"), p.get("volume_pages")) if x)
+    ve = public_text(" ".join(x for x in (p.get("venue"), p.get("volume_pages")) if x))
     if not ti:
-        raw_ = p.get("citation_raw") or ""
+        raw_ = public_text(p.get("citation_raw") or "")
         h = esc(raw_) if len(raw_) < 360 else f'<span class="clamp3" title="{esc(raw_[:1500])}">{esc(raw_)}</span>'
     else:
         h = (f'<span class="au">{esc(au)}</span> {esc(yr)}. <span class="ti">{esc(ti)}</span>' + (f". {esc(ve)}" if ve else ""))
@@ -2013,7 +2050,7 @@ def record_page(D, F, lang, ta_photos):
         rg = F["reg"]
         parts = [f'<p class="warn">{esc(t("not_in_corpus", lang))}</p>']
         if rg.get("notes"):
-            parts.append(f'<div class="prose" lang="en"><p>{esc(rg["notes"])}</p></div>')
+            parts.append(f'<div class="prose" lang="en"><p>{esc(public_text(rg["notes"]))}</p></div>')
         if rg.get("possible_same_as"):
             links_ = []
             for rf in rg["possible_same_as"].split():
@@ -2411,7 +2448,7 @@ def build_biblio(D):
                 prev["finds"] += [F for F in uniq if F not in prev["finds"]]
                 prev["merged"] += 1
                 continue
-            e = {"ref": pub_html(p), "key": fold(" ".join(filter(None, [p.get("authors"), p.get("title"), p.get("venue"), p.get("citation_raw")]))),
+            e = {"ref": pub_html(p), "key": fold(" ".join(filter(None, [p.get("authors"), p.get("title"), public_text(p.get("venue") or ""), public_text(p.get("citation_raw") or "")]))),
                  "year": int(y.group(0)) if y else None, "finds": uniq, "sortkey": fold(p.get("authors") or p.get("citation_raw") or ""), "merged": 0}
             out.append(e)
             if wk:
@@ -2869,7 +2906,7 @@ def search_index(D, lang):
                         docs.append(d)
         elif F["kind"] == "x":
             if F["reg"].get("notes"):
-                docs.append({"t": "p", "h": F["href"] + "#description", "s": F["siglum"], "n": F["name"][lang], "x": F["reg"]["notes"]})
+                docs.append({"t": "p", "h": F["href"] + "#description", "s": F["siglum"], "n": F["name"][lang], "x": public_text(F["reg"]["notes"])})
         else:
             for i, x in enumerate(F["f"]["lines"]):
                 _, tc = strip_face(x.get("tc"))

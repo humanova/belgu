@@ -190,6 +190,7 @@ def load(con, links):
                                      **dict(zip(("tok", "ap"), runic_layers(r)))})
     split_packed_lines(all_tb)
     split_signed_readings(all_tb)
+    tidy_catalogue_lines(all_tb)
     page_offsets(all_tb)
     # runiform
     rlines = {}
@@ -453,9 +454,9 @@ def split_signed_readings(all_tb):
 def bitig_location(o, coords_fn, links, all_tb, all_ru, region_centre):
     """Best location for a bitig object: coordinates in its description, else linked catalogue/runiform entry."""
     c = coords_fn(o)
-    if c:
-        return {"lon": c[0], "lat": c[1], "level": "exact", "label": c[2], "via": "bitig description"}
-    best = None
+    best = {"lon": c[0], "lat": c[1], "level": c[3] if len(c) > 3 else "exact", "label": c[2], "via": "bitig description"} if c else None
+    if best and best["level"] == "exact":
+        return best
     for l in links.get(str(o["oid"]), []):
         f = all_tb.get(l["work_id"]) or all_ru.get(l["work_id"])
         if f and f.get("loc"):
@@ -544,6 +545,67 @@ def split_packed_lines(all_tb):
                 if "1" not in {norm(n) for n, _, _ in seq}:
                     first["u"] = None
         first["split_from_line1"] = True
+
+
+_RID_NUM = re.compile(r"^(.*?:)(\d+)(?:\s*[–—-]\s*(\d+))?$")
+_EMPTY_TR = re.compile(r"^[\s.…·]*$")
+
+
+def _has_text(x):
+    return bool((x.get("tc") or "").strip() or (x.get("tl") or "").strip() or x.get("u") or x.get("tok"))
+
+
+def tidy_catalogue_lines(all_tb):
+    """Reader-shape repairs for catalogue lines, never changing a reading:
+    - drop lines that carry nothing (a bare number, or a translation of only dots: TB-5 '13-19 ......');
+    - within one block, put lines in line-number order (the corpus has TB-14's line 2 last), and a translation keyed by a
+      range ('1–3') right after the last line it covers (TB-1, Sogdian);
+    - split a translation packed into line 1 at its 'N.' markers onto lines that have none (TB-62, TB-148, TB-151);
+    - a block that is all translation, printed apart from a block of text with no translation (TB-2's Brahmi glosses),
+      is taken out of the line-by-line reader into f["detached"]: its lines do not match the text's lines."""
+    for f in all_tb.values():
+        ls = [x for x in f["lines"] if _has_text(x) or not _EMPTY_TR.match(x.get("tr") or "")]
+        blocks = {}
+        for x in ls:
+            m = _RID_NUM.match(x["rid"])
+            blocks.setdefault(m.group(1) if m else None, []).append(x)
+        out = []
+        for pre, bl in blocks.items():
+            ms = [_RID_NUM.match(x["rid"]) for x in bl]
+            if pre is not None and all(ms):
+                bl = [x for _, x in sorted(zip(ms, bl), key=lambda mx: (int(mx[0].group(3) or mx[0].group(2)), bool(mx[0].group(3))))]
+            out.extend(bl)
+        # packed translation on the first text line: "1. … 2. … 3. …"
+        txt = [x for x in out if _has_text(x)]
+        if len(txt) >= 3 and txt[0].get("tr") and not any(x.get("tr") for x in txt[1:]):
+            tr = txt[0]["tr"]
+            parts = re.split(r"(?:^|\s)(\d{1,2})\.\s", tr)
+            nums = [int(parts[k]) for k in range(1, len(parts) - 1, 2)]
+            byno = {}
+            for x in txt:
+                m = _RID_NUM.match(x["rid"])
+                if m and not m.group(3):
+                    byno.setdefault(int(m.group(2)), x)
+            if len(nums) >= 2 and nums == sorted(set(nums)) and set(nums) <= set(byno) and nums[0] in (1, 2):
+                head = parts[0].strip()
+                segs = {n: parts[k + 1].strip() for n, k in zip(nums, range(1, len(parts) - 1, 2))}
+                if head:
+                    segs[1] = f"{head} {segs.get(1, '')}".strip()
+                if 1 in segs and all(segs.values()):
+                    for n, s in segs.items():
+                        byno[n]["tr"] = s
+                        byno[n]["tr_split"] = True
+        # a translation-only block printed apart from text with no translation
+        det = []
+        textual = {pre for pre, bl in blocks.items() if any(_has_text(x) for x in bl)}
+        untranslated = any(_has_text(x) and not x.get("tr") for x in out)
+        for pre, bl in blocks.items():
+            if pre is not None and pre not in textual and untranslated and len(bl) >= 2 and all(x.get("tr") for x in bl):
+                det.extend(bl)
+        if det:
+            f["detached"] = det
+            out = [x for x in out if x not in det]
+        f["lines"] = out
 
 
 # ------------------------------------------------------------------ reading clean-up
