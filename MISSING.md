@@ -1,4 +1,4 @@
-# Missing and uncertain (generated 2026-12-06 by site/build/build.py)
+# Missing and uncertain (generated 2026-12-07 by site/build/build.py)
 
 ## Finds
 - 750 finds: 301 bitig objects, 381 catalogue-only entries (TB), 2 Uppsala-only inscriptions. Catalogue entries describing a bitig object are merged into that object (315 links).

@@ -1937,10 +1937,6 @@ def keys_hint(lang):
 def idstrip(D, F, lang, depth):
     r = rel(depth)
     cells = [(t("k_siglum", lang), f'<span class="m">{esc(F["siglum"])}</span>')]
-    tbs = F.get("tbs") or ([F["f"]["work_id"]] if F["kind"] == "tb" else [])
-    extra_tb = [w.rsplit(":", 1)[-1] for w in tbs if w.rsplit(":", 1)[-1] != F["siglum"]]
-    if extra_tb:
-        cells.append(("TB", " ".join(f'<span class="m">{esc(x)}</span>' for x in extra_tb)))
     EXT_LBL = {"ALTAI": "Gorno-Altai", "BL": "British Library", "3D": "3D"}
     for x in F.get("ext") or []:
         cells.append((EXT_LBL.get(x["src"], x["src"]), f'<a href="{esc(x["url"])}" rel="noopener" title="{esc(x["label"])}">{esc(x["id"] if x["src"] != "3D" else "Sketchfab")} ↗</a>'))
