@@ -11,7 +11,7 @@ It brings together 750 inscriptions and shows every published edition of each si
 - 23 inscriptions from *A Database of Turkic Runiform Inscriptions* (Uppsala), ed. László Károly and Julian Rentzsch
 - 87 monuments from the catalogue of runic monuments of Gorno-Altai, the Irk Bitig from VATEC and 13 runic manuscripts
   in the British Library
-- a register of 775 runic finds and a bibliography of 2,387 references, compiled for this edition
+- a bibliography of 2,387 references, compiled for this edition
 
 Belgü is independent of its sources and credits each one wherever it is used. It gives no readings of its own, and
 every item on a page can be traced to its source record and file. Digital Turfan Archive images are linked, not copied.
