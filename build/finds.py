@@ -163,7 +163,7 @@ def load(con, links):
         sheet = m.get("sheet", {})
         loc = gaz.locate(" ".join(x for x in (place, sheet.get("Yazıtın ilk bulunduğu yerin adı"), title) if x), tb)
         title = re.sub(r"^[∞*†\s]+", "", title or "")          # catalogue headings sometimes start with a stray symbol
-        f = {"id": tb, "kind": "tb", "work_id": wid, "title": title or tb, "alt": alt if alt and alt.strip() not in ("–", "-") else "",
+        f = {"id": tb, "kind": "tb", "work_id": wid, "title": title or tb, "alt": alt if alt and re.sub(r"[\s–—\-,.;:]", "", alt) else "",
              "date_text": dt, "date_from": df, "date_to": dto, "place": place or "", "url": url, "raw": raw, "meta": m,
              "sheet": sheet, "volume": m.get("volume"), "pdf_page": m.get("pdf_page_index"), "loc": loc,
              "region": (loc or {}).get("region"), "lit": literature_section(m.get("other_sections")),
@@ -215,7 +215,7 @@ def load(con, links):
         if loc and not loc.get("region"):
             g2 = gaz.locate(f"{title} {place}")
             loc["region"] = (g2 or {}).get("region")
-        f = {"id": slug, "kind": "u", "work_id": wid, "title": title, "alt": ds.get("Alternative names", ""), "date_text": dt,
+        f = {"id": slug, "kind": "u", "work_id": wid, "title": title, "alt": "" if ds.get("Alternative names", "").strip().lower() in ("no", "none", "-", "–") else ds.get("Alternative names", ""), "date_text": dt,
              "date_from": df, "date_to": dto, "place": place or "", "url": url, "raw": raw, "meta": m, "datasheet": ds,
              "loc": loc, "region": (loc or {}).get("region"), "lit": [], "linked_to": linked.get(wid, []),
              "lines": rlines.get(wid, [])}

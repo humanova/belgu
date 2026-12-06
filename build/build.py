@@ -143,7 +143,7 @@ def disp_name(o, lang):
         or o["names"].get("kk") or o["names"].get("header_kk") or f"Object {o['oid']}"
     n = re.sub(r",\s*The\s*$", "", n).strip()
     n = re.sub(r"\(([eеEЕ])\s*[-–]\s*(\d+)\)", r"(E-\2)", n)
-    m = re.match(r"^(\d+(?:-\d+)?)\s+(\D.*)$", n) if o["section"] == "Altai" else None
+    m = re.match(r"^(\d+(?:-\d+)?)\s*(\D.*)$", n) if o["section"] == "Altai" else None
     return (m.group(2), m.group(1)) if m else (n, None)
 
 
@@ -183,8 +183,18 @@ def fmt_ta_date(txt, lang):
 
 
 PLURAL = {"lines": {"tr": ("satır", "satır"), "en": ("line", "lines"), "kk": ("жол", "жол"), "ru": ("строка", "строки", "строк")},
+          "records": {"ru": ("запись", "записи", "записей")},
+          "articles": {"ru": ("статья", "статьи", "статей")},
           "readings": {"tr": ("diğer okuma", "diğer okuma"), "en": ("other reading", "other readings"), "kk": ("басқа оқылым", "басқа оқылым"),
                        "ru": ("другое чтение", "других чтения", "других чтений")}}
+
+
+def src_summary(n, lang):
+    """"N source records: …" with the Russian noun agreeing with N."""
+    if lang == "ru":
+        w = plural(n, "records", lang).split(" ", 1)[1]
+        return f"{n} {w} источников: файлы, id записей, URL"
+    return t("src_summary", lang).replace("{n}", str(n))
 
 
 def plural(n, key, lang):
@@ -733,7 +743,10 @@ _INTERNAL = re.compile(r"\s*\(?\b(?:scratchpad|corpus/curation|raw|kamcorpus|sit
 
 
 _WORKNOTE = re.compile(r"(?i)\br\d\s+agent\b|\bscript_variety\b|search snippets?\b|\bcheck the mapping\b|\bvenue not confirmed\b|"
-                       r"PDF text (?:could not|was not) (?:be )?extract")
+                       r"PDF text (?:could not|was not) (?:be )?extract|\bnot in TB\b|\bcheck(?:\.|\s+(?:overlap|before|against))|"
+                       r"\bregion set generically\b|\brow above\b|\bmapping uncertain\b|\bnot verified\b|--\s*unverified|"
+                       r"\bstill to be checked\b|\bcould not be verified\b|\bone row for the group\b|\breturned 403\b|"
+                       r"\bmis-placed\b|\bnot stated in (?:the )?source\b|\bTB has (?:a single|two|no)\b|\bexact title not captured\b")
 
 
 def public_text(s):
@@ -1472,7 +1485,7 @@ def gallery_items(D, F, lang, ta_photos):
             withheld = [g for g in gal if g.get("withheld")]
             if missing:
                 keys = ", ".join(g["key"] for g in missing)
-                notes.append(f'<span title="{esc(keys)}">' + t("img_lost", lang).replace("{n}", str(len(missing))) + '</span>')
+                notes.append(f'<span title="{esc(keys)}">' + (t("img_lost", lang).replace("{n}", str(len(missing))) if not (lang == "en" and len(missing) == 1) else "1 more image on bitig.kz was not kept in the 2020 copy.") + '</span>')
             if withheld:
                 notes.append(f'{len(withheld)} ' + {"en": "image(s) from the Digital Turfan Archive (BBAW), viewable at the archive:", "tr": "görsel Dijital Turfan Arşivi'nde (BBAW) görülebilir:",
                                                      "kk": "сурет Турфан цифрлық мұрағатында (BBAW):", "ru": "изобр. в Цифровом Турфанском архиве (BBAW):"}[lang]
@@ -1641,10 +1654,32 @@ def sheet_html(D, F, lang, depth):
     return "".join(blocks), sum(b.count("<tr>") for b in blocks)
 
 
+REG_PRECISION = {"exact": "exact", "site": "lvl_site", "settlement": "lvl_site", "admin-unit": "lvl_district", "region": "lvl_region"}
+
+
+def reg_coord(rg, lang):
+    """The register's coordinates with how precise they are ("—" with the level when it gives the level only)."""
+    p = (rg.get("geo_precision") or "").split(" (")[0].strip()
+    if p in ("", "none"):
+        return ""
+    c = f'{float(rg["lat"]):.4f}, {float(rg["lon"]):.4f}' if rg.get("lat") and rg.get("lon") else "—"
+    return f'{c} ({t(REG_PRECISION[p], lang) if p in REG_PRECISION else p})'
+
+
 def register_sheet(F, lang):
     rg = F["reg"]
-    val = lambda k: st_label(rg[k], lang) if k == "status" else public_text(rg[k]) if k in ("status_source", "source", "notes") else rg[k]
-    rows = [(t(lbl, lang), val(key), "en") for key, lbl in (
+
+    def val(k):
+        if k == "status":
+            return st_label(rg[k], lang)
+        if k == "geo_precision":
+            return reg_coord(rg, lang)
+        if k == "other_names" and rg[k].strip().lower() in ("no", "none", "-", "–"):
+            return ""
+        if k == "status_source" and public_text(rg[k]) == public_text(rg.get("source") or ""):
+            return ""                       # the same citation as the source row below
+        return public_text(rg[k]) if k in ("status_source", "source", "notes", "site", "other_names") else rg[k]
+    rows = [(t(lbl, lang), val(key), lang if key in ("status", "geo_precision") else "en") for key, lbl in (
         ("name", "c_name"), ("other_names", "k_other_names"), ("region", "c_region"), ("country", "k_country"), ("site", "k_site"),
         ("geo_precision", "k_coord"), ("object_type", "k_object"), ("script_variety", "k_script"), ("date_text", "c_date"),
         ("first_published", "k_first_pub"), ("status", "status"), ("status_source", "status_note"), ("source", "k_source"))
@@ -1747,7 +1782,7 @@ def tbyk_link(vol, idx, url, raw, lang, full=False):
 def pub_html(p):
     au = p.get("authors") or ""
     yr = p.get("year") or ""
-    ti = p.get("title") or ""
+    ti = re.sub(r";\s*exact title not captured(?=\])", "", p.get("title") or "")      # a placeholder title keeps its bracket, not the note
     ve = public_text(" ".join(x for x in (p.get("venue"), p.get("volume_pages")) if x))
     if not ti:
         raw_ = public_text(p.get("citation_raw") or "")
@@ -1854,7 +1889,7 @@ def sources_table(D, F, lang, depth, ta_photos):
             tbyk_link(f["volume"], f["pdf_page"], f.get("url"), f.get("raw"), lang) if src == "turkicacademy" else "")
         if any(x.get("u") for x in f["lines"]):
             m = next(x["method"] for x in f["lines"] if x.get("u"))
-            row(f'{esc(t("runic", lang))} → Unicode (derived)', esc(m), "corpus.sqlite: runic_unicode (kamcorpus/derived_runic.py)", src)
+            row(f'{esc(t("runic", lang))} → Unicode ({ {"en": "derived", "tr": "türetilmiş", "kk": "туынды", "ru": "производное"}[lang]})', esc(m), "corpus.sqlite: runic_unicode (kamcorpus/derived_runic.py)", src)
     L = F["loc"]
     if F.get("regs") and F["kind"] != "x":
         row(f'{badge("REG")} {esc(t("reg_h", lang))}', " ".join(esc(r["find_id"]) for r in F["regs"]), "corpus/curation/runic_finds_register.csv", "")
@@ -2114,14 +2149,14 @@ def record_page(D, F, lang, ta_photos):
         secs.append((6, "literature", t("sec_lit", lang), len(lit), literature_html(lit, lang)))
     st, nst = sources_table(D, F, lang, depth, ta_photos)
     secs.append((7, "sources", t("sec_sources", lang), nst,
-                 f'<details class="srcd"><summary>{esc(t("src_summary", lang).replace("{n}", str(nst)))}</summary>{st}</details>'))
+                 f'<details class="srcd"><summary>{esc(src_summary(nst, lang))}</summary>{st}</details>'))
     secs = [(i + 1, k, v, c, h) for i, (_, k, v, c, h) in enumerate(secs)]
     snav = "".join(f'<a href="#{k}">{esc(v)}' + (f'<span class="m n">{c}</span>' if c else "") + '</a>'
                    for n, k, v, c, _ in secs)
     body_secs = "".join(f'<section class="osec" id="{k}" aria-labelledby="h-{k}"><h2 id="h-{k}"><span class="m">{n}</span> {esc(v)}'
                         + (f'<span class="m n">{c}</span>' if c else "") + f'</h2>{h}</section>' for n, k, v, c, h in secs)
     nm_title = f' title="{esc(names.label(F["name_mt"], lang))}"' if F.get("name_mt") and F["name_src"][0] != lang else ""
-    head = (f'<header class="rhead"><p class="rhead__t"><span class="m sig">{esc(F["siglum"])}</span> <span class="h1" role="heading" aria-level="1">{f'<span{nm_title}>{esc(nm)}</span>' if nm_title else esc(nm)}</span></p>'
+    head = (f'<header class="rhead"><div class="rhead__t"><span class="m sig">{esc(F["siglum"])}</span> <h1>{f'<span{nm_title}>{esc(nm)}</span>' if nm_title else esc(nm)}</h1></div>'
             + (f'<p class="alts">{esc(" · ".join(alts))}</p>' if alts else "") + idstrip(D, F, lang, depth) + '</header>')
     st = status_word(F)
     if st in STATUS_CLS:
@@ -2130,8 +2165,13 @@ def record_page(D, F, lang, ta_photos):
         head += (f'<p class="warn warn--{STATUS_CLS[st]}"><b>{esc(t("status", lang))}: {esc(st_label(st, lang))}.</b> {esc(t("warn_" + st, lang))}'
                  + (f' <span class="small muted">{esc(src_)}</span>' if src_ else "") + '</p>')
     elif F.get("regs") and F["kind"] != "x" and F["regs"][0].get("status") == "accepted" and F["regs"][0].get("notes"):
-        note = public_text(re.sub(r"^\s*status note:\s*", "", F["regs"][0]["notes"], flags=re.I))
-        head += f'<p class="warn"><b>{esc(t("status", lang))}:</b> {esc(note[:420])}</p>'
+        note = F["regs"][0]["notes"]
+        note = re.split(r"(?i)\bstatus note:\s*", note, 1)[-1]                        # the status part, not the data-sheet GPS before it
+        note = re.sub(r"^CORPUS FIND [\w-]+\.\s*", "", note)                          # the register's own tag
+        note = public_text(re.sub(r"[;.\s]*=\s*runiform\b.*$", ".", note))           # "= runiform '…'": an internal cross-reference
+        if len(note) > 420:
+            note = note[:420].rsplit(" ", 1)[0].rstrip(" ,;:") + " …"
+        head += f'<p class="warn"><b>{esc(t("status", lang))}:</b> {esc(note)}</p>'
     rail = rail_html(D, F, lang, depth, groups)
     if "<img" not in rail and "<svg" not in rail:
         rail = ""
@@ -2174,16 +2214,17 @@ def record_seo(F, nm, alts, lang, nimg):
         SEO_DESC = load_json(CACHE / "seo_desc.json", {})
     R = REGIONS[F["region"]]
     date = F["date"].get(lang) or ""
-    head = f'{F["siglum"]} {nm}: {t("seo_kind", lang)}, {R["name"][lang]}' + (f", {date}" if date else "") + "."
+    head = (f'{F["siglum"]} {nm}: {t("seo_kind", lang)}, {R["name"][lang]}' + (f", {date}" if date else "")).rstrip(".") + "."
     parts = []
     if F["nlines"]:
         what = ([t("seo_R", lang)] if "R" in F["layers"] else []) + ([t("seo_T", lang)] if "T" in F["layers"] else [])
         tl = [L for L in LANGS if L in F["layers"]]
         if tl:
             what.append(f'{t("seo_trans", lang)} ({", ".join(LANG_NAMES[lang][L] for L in tl)})')
-        parts.append(t("seo_lines", lang).replace("{n}", str(F["nlines"])) + (" — " + ", ".join(what) if what else "") + ".")
+        n_l = plural(F["nlines"], "lines", lang) if lang != "ru" else t("seo_lines", lang).replace("{n}", str(F["nlines"]))
+        parts.append(n_l + (" — " + ", ".join(what) if what else "") + ".")
     if nimg:
-        parts.append(t("seo_imgs", lang).replace("{n}", str(nimg)) + ".")
+        parts.append((t("seo_imgs", lang).replace("{n}", str(nimg)) if not (lang == "en" and nimg == 1) else "1 image") + ".")
     desc = (SEO_DESC.get(F["href"]) or {}).get(lang) or " ".join([head] + parts)
     L = F["lead"]
     card = CARDS.get(f'{lang}/{F["href"].strip("/").split("/")[-1]}')
@@ -2604,7 +2645,7 @@ def sources_page(D, lang, ta_photos, ext_map):
          {"tr": f"688 katalog kaydı: tarihler, künyeler, okunuşlar ve Türkçe tercümeler, literatür listeleri, katalog PDF'lerinden çıkarılan fotoğraf ve çizimler. bitig nesnesi olmayan {n_tb} kaydın kendi sayfası var; diğerleri anlattıkları bitig nesnesinde gösterilir.",
           "en": f"688 catalogue entries: dates, data sheets, readings (Okunuşu) and Turkish translations (Tercümesi), literature lists, photographs and drawings extracted from the catalogue PDFs. {n_tb} entries that are not bitig objects have their own pages; the rest are shown on the bitig object they describe.",
           "kk": f"688 каталог жазбасы: мерзімдер, деректер, оқылымдар, түрікше аудармалар, әдебиет, PDF-тен алынған суреттер. {n_tb} жазбаның өз беті бар.",
-          "ru": f"688 статей каталога: датировки, паспорта, чтения, турецкие переводы, литература, фото и прорисовки из PDF. {n_tb} статей, не совпадающих с объектами bitig, имеют свои страницы."}),
+          "ru": f"688 статей каталога: датировки, паспорта, чтения, турецкие переводы, литература, фото и прорисовки из PDF. {n_tb} {plural(n_tb, "articles", "ru").split(" ", 1)[1]}, не совпадающих с объектами bitig, имеют свои страницы."}),
         ("runiform", "A Database of Turkic Runiform Inscriptions (Uppsala)", S["runiform"]["licence"],
          {"tr": "Editörler: László Károly ve Julian Rentzsch (Uppsala Üniversitesi, Dilbilim ve Filoloji Bölümü). Her kaydın kendi yazarları vardır; kaydın künyesi yazıt sayfasında veri tablosunun altında verilir. 23 yazıtın (Yenisey ve Avar kemik levhaları) harf çevirisi, okunuşu, İngilizce çevirisi ve künyesi; yayımlar her kayıtta belirtildiği gibi. Unicode Köktürkçe metin, harf çevirisinden ve yazıtın glif envanterinden türetildi. Her yazıt sayfasındaki görseller (dosya adlarında belirtilen yayımlardan çizim ve fotoğraflar, 3B görüntüler) wiki'nin lisansıyla, CC BY-NC-SA 4.0, yazıt sayfalarında gösterilir; her biri kendi dosya sayfasına bağlıdır.",
           "en": "Edited by László Károly and Julian Rentzsch (Department of Linguistics and Philology, Uppsala University). Each record has its own authors; its citation is given under the data sheet on the find page. Transliteration, transcription, English translation and data sheets of 23 inscriptions (Yenisei and the Avar bone plates); editions as cited on each record. Unicode runic derived from the transliteration and the inscription's glyph inventory. The figures on each inscription page (drawings and photos from the publications named in their file names, and 3D renders) are shown on the find pages under the wiki's licence, CC BY-NC-SA 4.0, each linked to its file page.",
@@ -2623,10 +2664,30 @@ def sources_page(D, lang, ta_photos, ext_map):
     for sid, title, lic, what in srcs:
         blocks.append(f'<section class="src" id="src-{sid}"><h2 class="h2"><span>{badge(SRC_BADGE[sid])} {esc(title)}</span></h2><p>{esc(what[lang])}</p>'
                       '</section>')
-    blocks.append('<section class="src" id="src-geo"><h2 class="h2"><span>Coordinates</span></h2><p>Exact coordinates come from the bitig.kz descriptions or the Uppsala data sheets. All others are geocoded from the catalogue’s find-place text with a hand-made gazetteer (<code>site/build/gazetteer.json</code>) to a locality, district or province centre and drawn as hollow rings.</p>' + (f'<p>Base map: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> 1:50m coastlines, lakes, rivers and land borders (public domain; vendored copy and checksums in <code>site/build/vendor/naturalearth/</code>), Albers equal-area projection.</p>' if geo.has_natural_earth() else '<p>The base map is drawn by hand and approximate.</p>') + '</section>')
-    blocks.append(f'<section class="src" id="src-fonts"><h2 class="h2"><span>Fonts</span></h2><p>Noto Sans Old Turkic (SIL Open Font License 1.1). '
-                  f'Original-rendering font: bitig.kz <code>fonts/turik.ttf</code> (from <code>{MIRROR_REL}/fonts/turik.ttf</code>), '
-                  f'shown as “Bengu Legacy”. Text fonts are the reader’s system fonts.</p></section>')
+    gz, ne = "<code>site/build/gazetteer.json</code>", "<code>site/build/vendor/naturalearth/</code>"
+    NE = '<a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>'
+    legacy = f"<code>fonts/turik.ttf</code>", f"<code>{MIRROR_REL}/fonts/turik.ttf</code>"
+    geo_t = {
+        "en": ("Coordinates", f"Exact coordinates come from the bitig.kz descriptions or the Uppsala data sheets. All others are geocoded from the catalogue’s find-place text with a hand-made gazetteer ({gz}) to a locality, district or province centre and drawn as hollow rings.",
+               f"Base map: {NE} 1:50m coastlines, lakes, rivers and land borders (public domain; vendored copy and checksums in {ne}), Albers equal-area projection.",
+               "The base map is drawn by hand and approximate.",
+               "Fonts", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Original-rendering font: bitig.kz {legacy[0]} (from {legacy[1]}), shown as “Bengu Legacy”. Text fonts are the reader’s system fonts."),
+        "tr": ("Koordinatlar", f"Kesin koordinatlar bitig.kz tanımlarından veya Uppsala veri sayfalarından gelir. Diğerleri, katalogdaki buluntu yeri metninden elle hazırlanmış bir yer adları dizini ({gz}) ile bir yerleşime, ilçe ya da il merkezine göre konumlandırılır ve içi boş halkalarla gösterilir.",
+               f"Altlık harita: {NE} 1:50m kıyı çizgileri, göller, nehirler ve kara sınırları (kamu malı; projedeki kopyası ve sağlama toplamları {ne} içinde), Albers eş alanlı izdüşümü.",
+               "Altlık harita elle çizilmiştir ve yaklaşıktır.",
+               "Yazı tipleri", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Özgün görünüm yazı tipi: bitig.kz {legacy[0]} ({legacy[1]} kaynağından), “Bengu Legacy” adıyla gösterilir. Metin yazı tipleri okuyucunun sistem yazı tipleridir."),
+        "kk": ("Координаттар", f"Дәл координаттар bitig.kz сипаттамаларынан немесе Уппсала деректер кестелерінен алынған. Қалғандары каталогтағы табылған жер мәтіні бойынша қолмен жасалған жер атаулары тізімі ({gz}) арқылы елді мекенге, аудан немесе облыс орталығына дейін анықталып, іші бос шеңбермен көрсетіледі.",
+               f"Негізгі карта: {NE} 1:50m жағалау сызықтары, көлдер, өзендер мен құрлық шекаралары (қоғамдық игілік; көшірмесі мен бақылау сомалары {ne} ішінде), Альберстің тең аумақты проекциясы.",
+               "Негізгі карта қолмен сызылған және шамамен берілген.",
+               "Қаріптер", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Түпнұсқа көрінісінің қаріпі: bitig.kz {legacy[0]} ({legacy[1]} ішінен), «Bengu Legacy» деген атпен көрсетіледі. Мәтін қаріптері — оқырманның жүйелік қаріптері."),
+        "ru": ("Координаты", f"Точные координаты взяты из описаний bitig.kz или паспортов Уппсальской базы. Остальные определены по тексту каталога о месте находки с помощью составленного вручную справочника ({gz}) с точностью до местности, центра района или области и показаны полыми кружками.",
+               f"Основа карты: {NE} 1:50m — береговые линии, озёра, реки и сухопутные границы (общественное достояние; копия и контрольные суммы в {ne}), равновеликая проекция Альберса.",
+               "Основа карты нарисована вручную и приблизительна.",
+               "Шрифты", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Шрифт исходного отображения: bitig.kz {legacy[0]} (из {legacy[1]}), показан как «Bengu Legacy». Текстовые шрифты — системные шрифты читателя."),
+    }
+    g_h, g_p, g_ne, g_hand, f_h, f_p = geo_t[lang]
+    blocks.append(f'<section class="src" id="src-geo"><h2 class="h2"><span>{g_h}</span></h2><p>{g_p}</p><p>{g_ne if geo.has_natural_earth() else g_hand}</p></section>')
+    blocks.append(f'<section class="src" id="src-fonts"><h2 class="h2"><span>{f_h}</span></h2><p>{f_p}</p></section>')
     rows = []
     for F in D.F:
         rows.append(f'<tr data-k="{esc(F["fk"])}"><td class="m">{esc(F["siglum"])}</td><td><a href="{href(F, lang, depth)}">{esc(F["name"][lang])}</a></td>'

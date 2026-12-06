@@ -12,6 +12,19 @@ from i18n import LANGS, REGIONS
 E_RE = re.compile(r"\(?\b[EЕ]\s*[-–]?\s*(\d{1,3})\b")
 
 
+
+def _site(row):
+    """The register's find place without its working remarks ("(numbering not verified)")."""
+    return re.sub(r"\s*\([^()]*\bnot verified\b[^()]*\)", "", row.get("site") or "").strip()
+
+
+def _clip(s, n):
+    """At most n characters, cut at a word boundary with an ellipsis (never mid-word)."""
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(" ", 1)[0].rstrip(" ,;:(") + " …"
+
+
 def _e_from(s):
     m = E_RE.search(s or "")
     return f"E-{m.group(1)}" if m else None
@@ -284,11 +297,11 @@ def attach_register(recs, reg_rows, pubs, excluded=()):
         used.add(sig)
         region = F_.REGISTER_REGION.get(row.get("region"), "Europe")
         loc = F_.register_coords(row) or {"lon": REGIONS[region]["lon"], "lat": REGIONS[region]["lat"], "level": "none",
-                                          "label": row.get("site") or "", "via": "no coordinates in the register"}
-        site = row.get("site") or ""
+                                          "label": _site(row), "via": "no coordinates in the register"}
+        site = _site(row)
         rec = {"fid": f"x-{slug}", "kind": "x", "href": "f/rf-" + re.sub(r"[^a-z0-9]+", "-", slug.lower()).strip("-") + "/", "reg": row, "regs": [row], "siglum": sig,
                "name": {L: row["name"] for L in LANGS}, "region": region, "loc": loc,
-               "place": ", ".join(p.strip() for p in site.split(",")[:2])[:80], "lead": None, "layers": set(), "nlines": 0,
+               "place": _clip(", ".join(p.strip() for p in site.split(",")[:2]), 80), "lead": None, "layers": set(), "nlines": 0,
                "tc1": "", "nimg": 0, "src": ["REG"], "date": {L: row.get("date_text") or None for L in LANGS}, "dsort": 9999,
                "runic_lines": 0, "sortkey": (3, k)}
         recs.append(rec)

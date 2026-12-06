@@ -1,4 +1,4 @@
-# Missing and uncertain (generated 2026-12-03 by site/build/build.py)
+# Missing and uncertain (generated 2026-12-06 by site/build/build.py)
 
 ## Finds
 - 750 finds: 301 bitig objects, 381 catalogue-only entries (TB), 2 Uppsala-only inscriptions. Catalogue entries describing a bitig object are merged into that object (315 links).
@@ -6,7 +6,7 @@
 - Region of catalogue-only finds comes from the gazetteer; 0 fell back to a rule by catalogue volume.
 
 ## Coordinates
-- exact 71 (bitig description or Uppsala data sheet), site 324, district 229, province 43, country 1, region centre only 18.
+- exact 69 (bitig description or Uppsala data sheet), site 326, district 229, province 43, country 1, region centre only 18.
 - Geocoding uses the hand-made gazetteer `site/build/gazetteer.json` (coordinates from general geographic knowledge, not surveyed); approximate points are drawn as hollow rings and collapsed per shared centre.
 
 ## Lead images
@@ -15,7 +15,7 @@
 
 ## Runic → Unicode
 - bitig: 1550 of 1655 lines as Unicode; **105 lines in 16 objects** shown in the original bitig font (◇): they contain `k` (◁) or `c` (□), whose sound values the sources dispute.
-- Catalogue and Uppsala lines (corpus table `runic_unicode`): high 247, none 143, low 92, medium 35, shape 5. Low / shape lines are shown dimmed with ? / ◇.
+- Catalogue and Uppsala lines (corpus table `runic_unicode`): high 247, none 136, low 92, medium 35, shape 5. Low / shape lines are shown dimmed with ? / ◇.
 
 Objects with ◇ lines: 14 (3), 15 (20), 16 (22), 17 (21), 18 (3), 23 (5), 24 (5), 25 (1), 33 (2), 43 (2), 47 (1), 50 (1), 60 (1), 160 (16), 161 (1), 303 (1)
 
