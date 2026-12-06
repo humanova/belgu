@@ -304,7 +304,10 @@ th.num { text-align: right; }
 .reader.no-tr { --cols: var(--lnw, 2.5rem) minmax(0, 1fr); }
 .cp { margin-top: 2px; min-height: 24px; font: 11px var(--f-ui); color: var(--text-muted); background: none; border: 1px solid var(--line); border-radius: 2px; cursor: pointer; }
 a.fn { font: 11px var(--f-mono); color: var(--rust); vertical-align: super; line-height: 0; margin-left: 1px; }
-.keys { margin-top: 6px; }
+.khint { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; font: 12px var(--f-ui); color: var(--text-muted);
+  border: 1px solid var(--line); border-radius: 2px; cursor: help; }
+.khint:hover, .khint:focus-visible { color: var(--text); }
+@media (hover: none) { .khint { display: none; } }
 /* a translation the catalogue prints apart from the text (TB-2): below the reader, as printed */
 .trsep { margin-top: 10px; }
 .trsep summary { cursor: pointer; padding: 4px 0; }

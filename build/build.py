@@ -900,7 +900,7 @@ def reader_bar(lang, n_marked, with_tl=True, printed=False):
             f'<button type="button" class="chip" data-layer="tc" aria-pressed="true">{esc(t("transcription", lang))}</button>'
             f'<button type="button" class="chip" data-layer="tr" aria-pressed="true">{esc(t("translation", lang))}</button></div>'
             f'{seg}<div class="seg size" role="group" aria-label="{esc(t("text_size", lang))}"><button type="button" data-size="-1">A−</button>'
-            f'<button type="button" data-size="1">A+</button></div>'
+            f'<button type="button" data-size="1">A+</button></div>{keys_hint(lang)}'
             + (f'<p class="legend">{esc(t("conf_legend", lang))}</p>' if n_marked else "") + '</div>'
             + (sign_legend(lang) if printed else ""))
 
@@ -944,7 +944,7 @@ def reader_html(D, o, lang, depth):
                            for k, v in sorted(notes_all.items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0))
                  + "</ol></details>")
     return (f'{reader_bar(lang, n_legacy)}<ol class="reader" data-tl="{lang}" aria-label="{esc(t("sec_text", lang))}">{"".join(lis)}</ol>'
-            f'<p class="muted small keys">{esc(t("keys", lang))}</p>{notes}')
+            f'{notes}')
 
 
 def _line_parts(x, i):
@@ -1330,7 +1330,7 @@ def multi_reader_html(D, F, lang, depth):
            f'<button type="button" class="chip" data-layer="tc" aria-pressed="true">{esc(t("transcription", lang))}</button>'
            f'<button type="button" class="chip" data-layer="tr" aria-pressed="true">{esc(t("translation", lang))}</button></div>'
            + f'<div class="seg size" role="group" aria-label="{esc(t("text_size", lang))}"><button type="button" data-size="-1">A−</button>'
-           f'<button type="button" data-size="1">A+</button></div></div>'
+           f'<button type="button" data-size="1">A+</button></div>{keys_hint(lang)}</div>'
            + (sign_legend(lang) if marked or printed else ""))
     # column header: each column names its edition where it is read (pickers when there is a choice)
     def picker(key, pick, opts, sel):
@@ -1368,7 +1368,7 @@ def multi_reader_html(D, F, lang, depth):
                  + "</ol></details>")
     html = (f'{bar}<div class="mrw" style="--ntr:{max(1, len(tr_def))}">{head}'
             f'<ol class="reader reader--multi"{f' style="--lnw: {lnw + 2}ch"' if lnw > 4 else ""} aria-label="{esc(t("sec_text", lang))}">{"".join(lis)}</ol></div>'
-            f'{detached_html(eds, lang)}{key}<p class="muted small keys">{esc(t("keys", lang))}</p>{notes}')
+            f'{detached_html(eds, lang)}{key}{notes}')
     return html, len(order)
 
 
@@ -1928,6 +1928,12 @@ def sources_table(D, F, lang, depth, ta_photos):
     return f'<div class="tblwrap"><table class="stab stab--src">{head}<tbody>{"".join(rows)}</tbody></table></div>{ft}', len(rows)
 
 
+def keys_hint(lang):
+    """Keyboard shortcuts as a tooltip on the reader toolbar, not a line of text under the reading."""
+    k = esc(t("keys", lang))
+    return f'<span class="khint" tabindex="0" role="img" title="{k}" aria-label="{k}">?</span>'
+
+
 def idstrip(D, F, lang, depth):
     r = rel(depth)
     cells = [(t("k_siglum", lang), f'<span class="m">{esc(F["siglum"])}</span>')]
@@ -1935,8 +1941,6 @@ def idstrip(D, F, lang, depth):
     extra_tb = [w.rsplit(":", 1)[-1] for w in tbs if w.rsplit(":", 1)[-1] != F["siglum"]]
     if extra_tb:
         cells.append(("TB", " ".join(f'<span class="m">{esc(x)}</span>' for x in extra_tb)))
-    if F["kind"] == "bitig":
-        cells.append(("bitig", f'<span class="m">oid {esc(F["oid"])}</span>'))
     EXT_LBL = {"ALTAI": "Gorno-Altai", "BL": "British Library", "3D": "3D"}
     for x in F.get("ext") or []:
         cells.append((EXT_LBL.get(x["src"], x["src"]), f'<a href="{esc(x["url"])}" rel="noopener" title="{esc(x["label"])}">{esc(x["id"] if x["src"] != "3D" else "Sketchfab")} ↗</a>'))
