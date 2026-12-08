@@ -1,4 +1,4 @@
-# Missing and uncertain (generated 2026-12-07 by site/build/build.py)
+# Missing and uncertain (generated 2026-12-08 by site/build/build.py)
 
 ## Finds
 - 750 finds: 301 bitig objects, 381 catalogue-only entries (TB), 2 Uppsala-only inscriptions. Catalogue entries describing a bitig object are merged into that object (315 links).
@@ -64,6 +64,12 @@ Objects with ◇ lines: 14 (3), 15 (20), 16 (22), 17 (21), 18 (3), 23 (5), 24 (5
   - RF-NEW-Mingachevir_runic_marks: Caucasus; fringe claim; the known writing at Mingachevir is Caucasian Albanian
   - RF-NEW-Bodrog_Alsb_tuyere_fragment: Hungary; Szekely-Hungarian rovas, not Turkic runic
   - RF-NEW-Semikarakorsk_brick_signs: Don; builders' marks or tamgas on bricks, not script
+
+## Whereabouts: sources differ
+- 3 finds whose sources disagree on where the object is. Their pages show the dated statements behind a ≠ button; Belgü does not decide between them (`site/build/sources/whereabouts.json`).
+- E-40 Tasheba inscriptions: 2026 held at Minusinsk museum, exhibition hall (Turkic Academy catalogue); 2021 3D model made at Minusinsk museum (RSSDA 3D model VE1079); 1973–75 not found in the museum (bitig.kz after Vasilyev 1983).
+- E-56 Malinovka inscriptions: 2026 held at Minusinsk museum, exhibition hall (Turkic Academy catalogue); 2021 3D model made at Minusinsk museum (RSSDA 3D model VE1083); 1983 lost (bitig.kz after Vasilyev 1983).
+- E-71 «Podkuninskoe»: 2026 lost (Turkic Academy catalogue); 2026 3D model made at Kunstkamera (RSSDA 3D model VE1460; probable match); ≤2020 held at State Hermitage, inv. 2564-1 (bitig.kz).
 
 ## Literature
 - 2387 references in the bibliography (from `corpus/curation/runic_literature.csv`; catalogue-derived items were split automatically and may be merged or split wrongly).

@@ -677,3 +677,19 @@ document.querySelectorAll('.mtw .mtb').forEach(b => {
     b.textContent = on ? b.dataset.on : off;
   });
 });
+
+/* sources differ: place the one popup (HTML popover) next to the ≠ button that opened it */
+(() => {
+  const p = document.getElementById('wb-pop');
+  if (!p) return;
+  let last;
+  document.addEventListener('click', e => { const b = e.target.closest('.wb-btn'); if (b) last = b; }, true);
+  p.addEventListener('toggle', e => {
+    if (e.newState !== 'open' || !last) return;
+    const r = last.getBoundingClientRect(), w = p.offsetWidth, h = p.offsetHeight;
+    let y = r.bottom + 6;
+    if (y + h > innerHeight - 8) y = Math.max(8, r.top - h - 6);
+    p.style.left = Math.min(Math.max(8, r.left - 8), innerWidth - w - 8) + 'px';
+    p.style.top = y + 'px';
+  });
+})();

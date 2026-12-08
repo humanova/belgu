@@ -1,0 +1,287 @@
+{
+ "_about": "Hand-checked statements about where an object is, from the sources, for finds whose sources disagree. Each claim keeps its source record, its exact wording (quote) and the date it refers to (as_of.basis: observation = the date the source reports, publication = the source's publication year, capture = the year an object was photographed for a 3D model, copy_date = undated, as copied in that year). A claim with 'match' was linked to the find by Belgü, not by the source; RSSDA matches rest on RSSDA's table rows (https://rssda.su/tables/ep-tur/) read on 2026-12-07. Belgü shows these statements side by side and does not decide between them. Study: corpus/research/rssda_3d_2026-12/CONTRADICTIONS.md.",
+ "places": {
+  "minusinsk": {
+   "en": "N. M. Martyanov Minusinsk Regional Museum of Local Lore",
+   "en_short": "Minusinsk museum",
+   "tr": "N. M. Martyanov Minusinsk Bölgesel Yerel Kültür Müzesi",
+   "tr_short": "Minusinsk Müzesi",
+   "kk": "Н. М. Мартьянов атындағы Минусинск өлкетану музейі",
+   "kk_short": "Минусинск музейі",
+   "ru": "Минусинский региональный краеведческий музей им. Н. М. Мартьянова",
+   "ru_short": "Минусинский музей"
+  },
+  "hermitage": {
+   "en": "State Hermitage, St Petersburg",
+   "en_short": "State Hermitage",
+   "tr": "Devlet Ermitaj Müzesi, St. Petersburg",
+   "tr_short": "Ermitaj",
+   "kk": "Мемлекеттік Эрмитаж, Санкт-Петербург",
+   "kk_short": "Эрмитаж",
+   "ru": "Государственный Эрмитаж, Санкт-Петербург",
+   "ru_short": "Эрмитаж"
+  },
+  "kunstkamera": {
+   "en": "Kunstkamera (MAE RAS), St Petersburg",
+   "en_short": "Kunstkamera",
+   "tr": "Kunstkamera (Rusya Bilimler Akademisi MAE), St. Petersburg",
+   "tr_short": "Kunstkamera",
+   "kk": "Кунсткамера (РҒА МАЭ), Санкт-Петербург",
+   "kk_short": "Кунсткамера",
+   "ru": "Кунсткамера (МАЭ РАН), Санкт-Петербург",
+   "ru_short": "Кунсткамера"
+  }
+ },
+ "finds": {
+  "tb-535": {
+   "siglum": "E-56",
+   "claims": [
+    {
+     "id": "TB-535#wb-1",
+     "kind": "moved",
+     "place": "minusinsk",
+     "as_of": {
+      "from": 1948,
+      "to": 1948,
+      "basis": "observation"
+     },
+     "source": {
+      "src": "BITIG",
+      "record": "bitig:oid87",
+      "oid": 87
+     },
+     "cites": "vasilyev1983",
+     "quote": {
+      "en": "Rygdylon found again and moved to the Minusinsk museum in 1948.",
+      "kk": "1948 жылы Э.Р.Рыгдылон Минусинск музейіне әкелген.",
+      "ru": "В 1948 г. вторично найден Рыгдылоном и доставлен им в музей в Минусинске."
+     }
+    },
+    {
+     "id": "TB-535#wb-2",
+     "kind": "lost",
+     "as_of": {
+      "to": 1983,
+      "basis": "publication"
+     },
+     "source": {
+      "src": "BITIG",
+      "record": "bitig:oid87",
+      "oid": 87
+     },
+     "cites": "vasilyev1983",
+     "quote": {
+      "en": "The monument has been lost later.",
+      "kk": "Бірақ кейін қайта жоғалған.",
+      "ru": "Впоследствии памятник был утерян."
+     }
+    },
+    {
+     "id": "TB-535#wb-3",
+     "kind": "documented",
+     "place": "minusinsk",
+     "as_of": {
+      "from": 2021,
+      "to": 2021,
+      "basis": "capture"
+     },
+     "source": {
+      "src": "RSSDA",
+      "record": "rssda:VE1083",
+      "model": "VE1083",
+      "url": "https://rssda.su/auxil/ve1083.html"
+     },
+     "quote": {
+      "ru": "© Минусинский краеведческий музей им. Н.М. Мартьянова, хранение, 2021 · © Лаборатория RSSDA, моделирование, 2026"
+     },
+     "match": {
+      "basis": "fpy",
+      "confidence": "strong",
+      "checked": "2026-12-07",
+      "by": "Belgü"
+     }
+    },
+    {
+     "id": "TB-535#wb-4",
+     "kind": "held",
+     "place": "minusinsk",
+     "detail": "exhibition",
+     "as_of": {
+      "to": 2026,
+      "basis": "publication"
+     },
+     "source": {
+      "src": "TA",
+      "record": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-535",
+      "page": "TBYK III/2, p. 70",
+      "url": "https://turkicacademy.org/storage/app/media/books/Turk%20bitig%20Catalog%203/Turk%20Bitig%20Catalog%203_2%20vol-.pdf#page=72",
+      "field": "Yazıtın bugünkü yeri ve adresi"
+     },
+     "quote": {
+      "tr": "N. M. Martyanov adlı Minusinsk Bölgesel Yerel Kültür Müzesi, sergi salonunda, Minusinsk şehri, Rusya Federasyonu"
+     }
+    }
+   ]
+  },
+  "tb-520": {
+   "siglum": "E-40",
+   "claims": [
+    {
+     "id": "TB-520#wb-1",
+     "kind": "moved",
+     "place": "minusinsk",
+     "inv": "43",
+     "as_of": {
+      "from": 1896,
+      "to": 1897,
+      "basis": "observation"
+     },
+     "source": {
+      "src": "BITIG",
+      "record": "bitig:oid118",
+      "oid": 118
+     },
+     "cites": "vasilyev1983",
+     "quote": {
+      "en": "Adriyanov delivered to the Minusinsk museum in 1896-1897. Inv. #43.",
+      "kk": "1896-1897 жж Адрианов Минусинск музейіне әкелген. Инв. № 43.",
+      "ru": "В 1896-1897 гг. доставлен Адриановым в Минусинский музей, инв. №43."
+     }
+    },
+    {
+     "id": "TB-520#wb-2",
+     "kind": "not_located",
+     "place": "minusinsk",
+     "as_of": {
+      "from": 1973,
+      "to": 1975,
+      "basis": "observation"
+     },
+     "source": {
+      "src": "BITIG",
+      "record": "bitig:oid118",
+      "oid": 118
+     },
+     "cites": "vasilyev1983",
+     "quote": {
+      "en": "It had not been found out in the museum in 1973-1975",
+      "kk": "1973 - 1975 жж музейден ескерткіш табылмаған",
+      "ru": "В 1973-1975гг. памятник не был обнаружен в музее"
+     }
+    },
+    {
+     "id": "TB-520#wb-3",
+     "kind": "documented",
+     "place": "minusinsk",
+     "as_of": {
+      "from": 2021,
+      "to": 2021,
+      "basis": "capture"
+     },
+     "source": {
+      "src": "RSSDA",
+      "record": "rssda:VE1079",
+      "model": "VE1079",
+      "url": "https://rssda.su/auxil/ve1079.html"
+     },
+     "quote": {
+      "ru": "© Минусинский краеведческий музей им. Н.М. Мартьянова, хранение, 2021 · © Лаборатория RSSDA, моделирование, 2026"
+     },
+     "match": {
+      "basis": "fpy",
+      "confidence": "strong",
+      "checked": "2026-12-07",
+      "by": "Belgü"
+     }
+    },
+    {
+     "id": "TB-520#wb-4",
+     "kind": "held",
+     "place": "minusinsk",
+     "detail": "exhibition",
+     "as_of": {
+      "to": 2026,
+      "basis": "publication"
+     },
+     "source": {
+      "src": "TA",
+      "record": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-520",
+      "page": "TBYK III/2, p. 8",
+      "url": "https://turkicacademy.org/storage/app/media/books/Turk%20bitig%20Catalog%203/Turk%20Bitig%20Catalog%203_2%20vol-.pdf#page=10",
+      "field": "Yazıtın bugünkü yeri ve adresi"
+     },
+     "quote": {
+      "tr": "N. M. Martyanov adlı Minusinsk Bölgesel Yerel Kültür Müzesi, sergi salonunda, Minusinsk şehri, Rusya Federasyonu"
+     }
+    }
+   ]
+  },
+  "tb-551": {
+   "siglum": "E-71",
+   "claims": [
+    {
+     "id": "TB-551#wb-1",
+     "kind": "held",
+     "place": "hermitage",
+     "inv": "2564-1",
+     "as_of": {
+      "to": 2020,
+      "basis": "copy_date"
+     },
+     "source": {
+      "src": "BITIG",
+      "record": "bitig:oid290",
+      "oid": 290
+     },
+     "quote": {
+      "en": "Stored in The State Hermitage in St-Petersburg, Russian Federation. Curator is K.V.Chugunov. Inv. #2564-1.",
+      "kk": "Ресей федерациясы, Санкт-Петербург Мемлекеттік Эрмитажында сақтаулы. К.В.Чугунов сақтаушысы. Инв. № 2564-1.",
+      "ru": "Хранится в Государственном Эрмитаже, г.Санкт-Петербург, Российской федерации. Хранитель К.В.Чугунов. Инв. № 2564-1."
+     }
+    },
+    {
+     "id": "TB-551#wb-2",
+     "kind": "lost",
+     "as_of": {
+      "to": 2026,
+      "basis": "publication"
+     },
+     "source": {
+      "src": "TA",
+      "record": "turkicacademy:katalog:iii-cilt-ii-bolum:TB-551",
+      "page": "TBYK III/2, p. 122",
+      "url": "https://turkicacademy.org/storage/app/media/books/Turk%20bitig%20Catalog%203/Turk%20Bitig%20Catalog%203_2%20vol-.pdf#page=124",
+      "field": "Yazıtın bugünkü yeri ve adresi"
+     },
+     "quote": {
+      "tr": "Kayıp"
+     }
+    },
+    {
+     "id": "TB-551#wb-3",
+     "kind": "documented",
+     "place": "kunstkamera",
+     "as_of": {
+      "to": 2026,
+      "basis": "publication"
+     },
+     "source": {
+      "src": "RSSDA",
+      "record": "rssda:VE1460",
+      "model": "VE1460",
+      "url": "https://rssda.su/auxil/ve1460.html"
+     },
+     "quote": {
+      "ru": "Куня (Подкунинское) — Кунсткамера · © Лаборатория RSSDA, моделирование, 2026"
+     },
+     "match": {
+      "basis": "name",
+      "confidence": "probable",
+      "checked": "2026-12-07",
+      "by": "Belgü"
+     }
+    }
+   ]
+  }
+ }
+}

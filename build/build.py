@@ -33,6 +33,7 @@ import litfix  # noqa: E402
 import mt  # noqa: E402
 import names  # noqa: E402
 import supplements  # noqa: E402
+import whereabouts  # noqa: E402
 import wordalign  # noqa: E402
 import rowalign  # noqa: E402
 import media  # noqa: E402
@@ -1899,9 +1900,12 @@ def sources_table(D, F, lang, depth, ta_photos):
                 esc(x["id"]), "site/build/sources/altai_frankfurt.json", "", x["url"])
         else:
             row(esc(x["label"]) + (f' · <span class="muted">{esc(x["rights"])}</span>' if x.get("rights") else ""), esc(x["id"]),
-                "site/build/sources/manuscripts_3d_commons.json", "", x["url"])
+                x.get("file") or "site/build/sources/manuscripts_3d_commons.json", "", x["url"])
     for c in F.get("commons") or []:
         row(f'Wikimedia Commons · {esc(c["title"])} · {esc(c["author"])} · {esc(c["licence"])}', "", "site/build/sources/manuscripts_3d_commons.json", "", c["page"])
+    if F.get("wb"):                                  # the ≠ popup's statements, each with its own record
+        row(f'≠ {esc(whereabouts.t("title", lang))}', "<br>".join(esc(c["source"]["record"]) for c in F["wb"] if c["kind"] != "moved"),
+            whereabouts.REL, "", "")
     row(f'{esc(t("k_coord", lang))}: {coord_cell(F, lang, True)}', esc(L.get("via") or ""),
         "site/build/gazetteer.json" if L["level"] not in ("exact", "none", "region") and "register" not in (L.get("via") or "") else (L.get("label") or ""), "")
     head = f'<thead><tr><th>{esc(t("item", lang))}</th><th>{esc(t("record", lang))}</th><th>{esc(t("raw_file", lang))}</th><th>URL</th></tr></thead>'
@@ -1939,7 +1943,7 @@ def idstrip(D, F, lang, depth):
     cells = [(t("k_siglum", lang), f'<span class="m">{esc(F["siglum"])}</span>')]
     EXT_LBL = {"ALTAI": "Gorno-Altai", "BL": "British Library", "3D": "3D"}
     for x in F.get("ext") or []:
-        cells.append((EXT_LBL.get(x["src"], x["src"]), f'<a href="{esc(x["url"])}" rel="noopener" title="{esc(x["label"])}">{esc(x["id"] if x["src"] != "3D" else "Sketchfab")} ↗</a>'))
+        cells.append((EXT_LBL.get(x["src"], x["src"]), f'<a href="{esc(x["url"])}" rel="noopener" title="{esc(x["label"])}">{esc(x.get("text") or (x["id"] if x["src"] != "3D" else "Sketchfab"))} ↗</a>'))
     if F.get("regs"):
         cells.append((t("k_register", lang), " ".join(f'<span class="m" title="{esc(r["find_id"])}">{esc(disp_rf(r["find_id"], F))}</span>' for r in F["regs"][:3])))
     rus = F.get("rus") or ([F["f"]["work_id"]] if F["kind"] == "u" else [])
@@ -1962,10 +1966,11 @@ def idstrip(D, F, lang, depth):
     for key, lbl in (("Yazıtın materyali", "k_material"), ("Yazıtın bugünkü yeri ve adresi", "k_held")):
         v = (sh.get(key) or "").strip()
         m = mt.get(key, v) if lang == "en" and v else None
+        wb = whereabouts.btn(F, lang) if lbl == "k_held" else ""      # first, so the 2-line clamp never hides it
         if m:
-            cells.append((t(lbl, lang), f'<span lang="en" title="{esc(v)} — {esc(mt.label(m))}">{esc(m["en"])}</span>', "clamp"))
+            cells.append((t(lbl, lang), f'{wb}<span lang="en" title="{esc(v)} — {esc(mt.label(m))}">{esc(m["en"])}</span>', "clamp"))
         elif v and v not in ("–", "-"):
-            cells.append((t(lbl, lang) + trmark(lang), f'<span lang="tr" title="{esc(v)}">{esc(v)}</span>', "clamp"))
+            cells.append((t(lbl, lang) + trmark(lang), f'{wb}<span lang="tr" title="{esc(v)}">{esc(v)}</span>', "clamp"))
     st = status_word(F)
     if st:
         rg = F["regs"][0]
@@ -2103,7 +2108,7 @@ def record_page(D, F, lang, ta_photos):
             fl = "".join(f'<li id="fn-{k}" value="{k}">{esc(v)} <a href="#" class="fnback" aria-label="back">↩</a></li>'
                          for k, v in sorted(defn["notes"].items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0))
             secs.append((2, "description", t("sec_desc", lang), None,
-                         f'<div class="prose prose--desc" lang="{dlang}">{desc_heads(defn["html"], lang)}</div>'
+                         f'<div class="prose prose--desc" lang="{dlang}">{whereabouts.mark_desc(desc_heads(defn["html"], lang), F, lang)}</div>'
                          + (f'<h3 class="sub">{esc(t("notes", lang))}</h3><ol class="fnlist">{fl}</ol>' if fl else "")
                          ))
     else:
@@ -2131,9 +2136,11 @@ def record_page(D, F, lang, ta_photos):
             if parts:
                 secs.append((2, "description", t("sec_desc", lang), None, "".join(parts)
                              + f'<p class="small muted">{badge("TA")} {esc(f["volume"] or "")}, PDF p. {f["pdf_page"]}</p>'))
-    if groups or gnotes:
-        secs.append((3, "images", t("sec_images", lang), nimg, gallery_html(groups, gnotes, depth, lang)))
+    t3d = whereabouts.tile(F, lang)                  # RSSDA 3D model: a link tile first in Images
+    if groups or gnotes or t3d:
+        secs.append((3, "images", t("sec_images", lang), nimg, gallery_html(groups, gnotes, depth, lang).replace('<div class="cat">', '<div class="cat">' + t3d, 1)))
     sh, nsh = sheet_html(D, F, lang, depth) if F["kind"] != "x" else register_sheet(F, lang)
+    sh = whereabouts.mark_row(sh, F, lang, SHEET_LABELS["Yazıtın bugünkü yeri ve adresi"].get(lang, "Yazıtın bugünkü yeri ve adresi"))
     if sh:
         secs.append((4, "sheet", t("sec_sheet", lang), nsh or None, sh))
     # every reading of the find is a column choice in the one reader (no separate "Other readings")
@@ -2175,8 +2182,8 @@ def record_page(D, F, lang, ta_photos):
     rail = rail_html(D, F, lang, depth, groups)
     if "<img" not in rail and "<svg" not in rail:
         rail = ""
-    body = (f'<div class="rec{"" if rail else " rec--norail"}"><div class="rec__body">{head}<nav class="snav" aria-label="Sections">{snav}</nav>{body_secs}</div>'
-            f'{rail}</div>')
+    body = (f'<div class="rec{"" if rail else " rec--norail"}"><div class="rec__body">{head}<nav class="snav" aria-label="Sections">{snav}</nav>{body_secs}'
+            f'{whereabouts.popup(F, lang)}</div>{rail}</div>')
     R = REGIONS[F["region"]]
     desc, ld, image = record_seo(F, nm, alts, lang, nimg)
     return shell(lang, F["href"], f'{nm} ({F["siglum"]})', body, depth, desc=desc, body_class="page-record", region=F["region"], fid=F["fid"],
@@ -2831,29 +2838,29 @@ def about_page(D, lang, missing_html):
                  f'<button type="button" class="credpop__x" popovertarget="bitig-credits" popovertargetaction="hide" aria-label="close">×</button></p><dl>'
                  + "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in cred[1]) + "</dl></div>")
     txt = {
-        "en": f"""<p>{SITE_NAME} is a catalogue and reading edition of Old Turkic runic inscriptions. It brings together nearly all of the published research, from the major editions and catalogues to the online databases, and shows every edition side by side.</p>
+        "en": f"""<p>{SITE_NAME} is a catalogue and reading edition of Old Turkic runic inscriptions. It brings together the major editions, catalogues and online databases, and shows the editions of each inscription side by side.</p>
 <p><b>Türik Bitig (bitig.kz)</b>, the site of Abai Kazakh National Pedagogical University, was one of the few places where many inscriptions could be found together with their translations and photographs. This project began when I noticed that the site had gone offline. Its material survives because I had saved a copy of the site in July 2020. It is one of the sources combined here and is credited wherever it is used.</p>
 <p>The catalogue combines the sources below. Many of them describe the same monuments, so their records are merged here into {n_all}.</p>
 <ul><li>{t_bitig} objects from bitig.kz</li><li>{t_tb} entries from the Turkic Academy’s <i>Türk Bitig Yazıtları Kataloğu</i></li><li>{t_ru} inscriptions from <i>A Database of Turkic Runiform Inscriptions</i> (Uppsala), edited by László Károly and Julian Rentzsch</li><li>{t_alt} monuments from the catalogue of runic monuments of Gorno-Altai</li><li>The Irk Bitig from VATEC</li><li>{t_bl} runic manuscripts in the British Library</li><li>{t_lit} references, {t_ay} of them from Erhan Aydın’s supplements to the <i>Türk Runik Bibliyografyası</i> ({ay_links})</li></ul>
-<h2>How to cite</h2><p>For readings and translations, cite the edition named in the reader (for {bitig_btn} texts, Bazylkhan 2005). To cite the site itself, give the author, the title, the page URL and the date you consulted it, for example</p>{bitig_pop}
+<h2>How to cite</h2><p>For readings and translations, cite the edition named on the inscription page (for {bitig_btn} texts, Bazylkhan 2005). To cite the site itself, give the author, the title, the page URL and the date you consulted it, for example</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Old Turkic runic inscriptions</i>. [page URL], accessed [date].</p>""",
-        "tr": f"""<p>{SITE_NAME}, Eski Türk runik yazıtlarının bir kataloğudur. Yayımlanmış çalışmaların neredeyse tamamını, başlıca neşirlerden ve kataloglardan çevrim içi veritabanlarına kadar bir araya getirir ve her yazıtın bütün neşirlerini yan yana gösterir.</p>
-<p>Abay Kazak Ulusal Pedagoji Üniversitesi'nin hazırladığı <b>Türik Bitig (bitig.kz)</b>, pek çok yazıtın çevirisi ve fotoğrafıyla tek bir yerde bulunabildiği nadir sitelerden biriydi. Bu proje sitenin kapandığını fark ettiğimde başladı. Sitenin içeriği Temmuz 2020'de bir kopyasını almış olduğum için bugün de duruyor. Türik Bitig, burada bir araya getirilen kaynaklardan biridir ve kullanıldığı her yerde adı anılır.</p>
-<p>Katalog aşağıdaki kaynaklara dayanmaktadır. Kaynakların çoğu aynı anıtları anlattığından kayıtlar birleştirilmiş ve sonuçta {n_all} kayıt ortaya çıkmıştır.</p>
-<ul><li>bitig.kz'den {t_bitig} kayıt</li><li>Türk Akademisi'nin <i>Türk Bitig Yazıtları Kataloğu</i>'ndan {t_tb} kayıt</li><li>László Károly ve Julian Rentzsch'in editörlüğündeki Uppsala runiform veritabanından (<i>A Database of Turkic Runiform Inscriptions</i>) {t_ru} kayıt</li><li>Dağlık Altay Eski Türkçe anıtlar kataloğundan {t_alt} kayıt</li><li>VATEC'ten Irk Bitig</li><li>British Library'deki Köktürkçe harfli el yazmalarından {t_bl} kayıt</li><li>Erhan Aydın'ın <i>Türk Runik Bibliyografyası</i>'na yazdığı eklerden gelen {t_ay} kayıt dahil, {t_lit} kayıtlık bir literatür listesi ({ay_links})</li></ul>
-<h2>Nasıl kaynak gösterilir</h2><p>Okuma ve çeviriler için okuyucuda adı geçen neşri kaynak gösterin; {bitig_btn} metinlerinde bu, Bazylkhan 2005'tir. Sitenin kendisine atıf yaparken yazarı, site adını, sayfa adresini ve erişim tarihini yazmanız yeterlidir. Örnek olarak</p>{bitig_pop}
+        "tr": f"""<p>{SITE_NAME}, Eski Türk runik yazıtlarının kataloğudur. Başlıca neşirleri, katalogları ve çevrim içi veri tabanlarını bir araya getirir; her yazıtın neşirlerini yan yana gösterir.</p>
+<p>Abay Kazak Ulusal Pedagoji Üniversitesi'nin hazırladığı <b>Türik Bitig (bitig.kz)</b>, pek çok yazıtın çevirisi ve fotoğrafıyla tek bir yerde bulunabildiği nadir sitelerden biriydi. Bu proje, sitenin kapandığını fark etmemle başladı. Temmuz 2020'de aldığım kopya sayesinde sitenin içeriği kaybolmadı. Türik Bitig bu kataloğun kaynaklarından biridir ve kullanıldığı her yerde anılır.</p>
+<p>Katalog aşağıdaki kaynaklara dayanır. Kaynakların çoğu aynı anıtları ele aldığından girişler birleştirildi; katalogda toplam {n_all} yazıt yer alıyor.</p>
+<ul><li>bitig.kz — {t_bitig} nesne</li><li>Türk Akademisi, <i>Türk Bitig Yazıtları Kataloğu</i> — {t_tb} madde</li><li><i>A Database of Turkic Runiform Inscriptions</i> (Uppsala; ed. László Károly, Julian Rentzsch) — {t_ru} yazıt</li><li>Dağlık Altay runik anıtları kataloğu — {t_alt} anıt</li><li>VATEC — Irk Bitig</li><li>British Library — {t_bl} runik el yazması</li><li>Literatür — {t_lit} yayın; bunlardan {t_ay} tanesi Erhan Aydın'ın <i>Türk Runik Bibliyografyası</i> eklerinden ({ay_links})</li></ul>
+<h2>Nasıl kaynak gösterilir</h2><p>Okuma ve çeviriler için yazıt sayfasında belirtilen neşri kaynak gösterin; {bitig_btn} metinlerinde bu neşir Bazylkhan 2005'tir. Sitenin kendisini kaynak gösterirken yazarı, site adını, sayfa adresini ve erişim tarihini belirtin; örneğin:</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Eski Türk Yazıtları</i>. [sayfa adresi], erişim tarihi [tarih].</p>""",
-        "kk": f"""<p>{SITE_NAME} — көне түрік бітік жазуы ескерткіштерінің каталогы және оқу басылымы. Ол жарияланған зерттеулердің барлығына жуығын — негізгі басылымдар мен каталогтардан бастап онлайн дерекқорларға дейін — біріктіріп, барлық басылымды қатар көрсетеді.</p>
+        "kk": f"""<p>{SITE_NAME} — көне түрік бітік жазуы ескерткіштерінің каталогы және оқу басылымы. Ол негізгі басылымдарды, каталогтарды және онлайн дерекқорларды біріктіріп, әр жазбаның басылымдарын қатар көрсетеді.</p>
 <p>Абай атындағы ҚазҰПУ жасаған <b>Түрік бітік (bitig.kz)</b> сайты көптеген жазбаны аудармасымен және суретімен бір жерден табуға болатын сирек орындардың бірі еді. Бұл жоба сайттың жабылғанын байқағанымда басталды. Сайттың материалы 2020 жылғы шілдеде оның көшірмесін сақтап қойғандықтан бүгін де бар. Ол мұнда біріктірілген дереккөздердің бірі және пайдаланылған жердің бәрінде көрсетіледі.</p>
 <p>Каталог төмендегі дереккөздерге сүйенеді. Олардың көбі бір ескерткіштерді сипаттайтындықтан, жазбалар біріктіріліп, барлығы {n_all} жазба болды.</p>
 <ul><li>bitig.kz сайтынан {t_bitig} нысан</li><li>Түркі академиясының каталогынан {t_tb} жазба</li><li>Л. Карой мен Ю. Ренцш редакциялаған Уппсаланың runiform дерекқорынан (<i>A Database of Turkic Runiform Inscriptions</i>) {t_ru} жазба</li><li>Таулы Алтайдың бітік ескерткіштері каталогынан {t_alt} ескерткіш</li><li>VATEC-тен Ырық бітіг</li><li>Британ кітапханасындағы {t_bl} қолжазба</li><li>{t_lit} әдебиет, оның {t_ay} — Э. Айдынның руна библиографиясына қосымшалардан ({ay_links})</li></ul>
-<h2>Қалай сілтеме жасау керек</h2><p>Оқылымдар мен аудармалар үшін оқу бетінде аталған басылымға сілтеме жасаңыз ({bitig_btn} мәтіндері үшін Bazylkhan 2005). Сайттың өзіне сілтеме жасағанда авторды, атауын, бет мекенжайын және қаралған күнін көрсетіңіз, мысалы</p>{bitig_pop}
+<h2>Қалай сілтеме жасау керек</h2><p>Оқылымдар мен аудармалар үшін ескерткіш бетінде аталған басылымға сілтеме жасаңыз ({bitig_btn} мәтіндері үшін Bazylkhan 2005). Сайттың өзіне сілтеме жасағанда авторды, атауын, бет мекенжайын және қаралған күнін көрсетіңіз, мысалы</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Көне түрік жазба ескерткіштері</i>. [бет мекенжайы], қаралған күні [күні].</p>""",
-        "ru": f"""<p>{SITE_NAME} — каталог и издание древнетюркских рунических надписей. Он объединяет почти всё опубликованное — от основных изданий и каталогов до онлайн-баз данных — и показывает все издания рядом.</p>
+        "ru": f"""<p>{SITE_NAME} — каталог и издание древнетюркских рунических надписей. Он объединяет основные издания, каталоги и онлайн-базы данных и показывает издания каждой надписи рядом.</p>
 <p>Сайт <b>Türik Bitig (bitig.kz)</b>, созданный КазНПУ им. Абая, был одним из немногих мест, где многие надписи были собраны вместе, с переводами и фотографиями. Этот проект начался, когда я заметил, что сайт закрылся. Его материалы сохранились, потому что в июле 2020 г. я сделал копию сайта. Это один из источников, объединённых здесь, и он указывается везде, где используется.</p>
 <p>Каталог опирается на перечисленные ниже источники. Многие из них описывают одни и те же памятники, поэтому записи объединены (всего после объединения — {n_all}).</p>
 <ul><li>bitig.kz (объектов — {t_bitig})</li><li>Каталог Тюркской академии (статей — {t_tb})</li><li>База runiform, Уппсала (<i>A Database of Turkic Runiform Inscriptions</i>, ред. Л. Карой и Ю. Ренч; надписей — {t_ru})</li><li>Каталог рунических памятников Горного Алтая (номеров — {t_alt})</li><li>Ирк битиг из VATEC</li><li>Рунические рукописи Британской библиотеки (фрагментов — {t_bl})</li><li>Библиография (работ — {t_lit}, из них {t_ay} — из дополнений Э. Айдына к рунической библиографии; {ay_links})</li></ul>
-<h2>Как цитировать</h2><p>Чтения и переводы цитируйте по изданию, указанному в читалке (для текстов {bitig_btn} — Bazylkhan 2005). При ссылке на сам сайт укажите автора, название, адрес страницы и дату обращения, например</p>{bitig_pop}
+<h2>Как цитировать</h2><p>Чтения и переводы цитируйте по изданию, указанному на странице надписи (для текстов {bitig_btn} — Bazylkhan 2005). При ссылке на сам сайт укажите автора, название, адрес страницы и дату обращения, например</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Древнетюркские рунические надписи</i>. [адрес страницы], дата обращения [дата].</p>""",
     }[lang]
     made = {
@@ -2869,15 +2876,16 @@ def about_page(D, lang, missing_html):
 <li>Reviewed the results page by page, on desktop and phone, and sent back what was wrong, from mistranslated names to merged records.</li>
 <li>Made the editorial calls on names, labels, and what to show.</li></ul>""",
         "tr": """<h2>Nasıl yapıldı</h2>
-<p>Sitenin ve araçlarının yapımında Claude kullanılmıştır. Kaynaklar bu araçlarla toplanmış, katalog PDF'lerinden metinler ve görseller çıkarılmış, aynı anıtı anlatan kayıtlar eşleştirilmiş ve buluntular haritaya yerleştirilmiştir. Çalışma, her biri tek bir göreve ve değişmeyen kurallara bağlı çok sayıda ayrı oturumda yürütülmüştür.</p>
-<p>Yalnızca Türkçesi bulunan açıklamalar ile tek dilde adı olan kayıtların Kazakça ve Rusça adları makine çevirisiyle hazırlanmış, bu metinlerin tamamında makine çevirisi olduğu belirtilmiştir.</p>
-<p>Emin olunamayan eşleşmeler, örneğin katalogdaki fotoğraf levhaları ya da adları birbirine benzeyen kayıtlar, bir yapay zekâ modeliyle kaynaklarına karşı denetlenmiştir. Yalnızca güvenilirliği yüksek eşleşmeler uygulanmış, geri kalanlar “Eksik ve belirsiz” bölümünde listelenmiştir.</p>
-<p>Yazıtların okunuşları ve çevirileri neşirlerden, basıldıkları biçimiyle alınmış ve her satırın kaynağı gösterilmiştir.</p>
+<p>Sitenin ve araçlarının yapımında Claude kullanıldı. Bu araçlar kaynakları topladı, katalog PDF'lerinden metinleri ve görselleri çıkardı, aynı anıta ait kayıtları eşleştirdi ve buluntuları haritaya yerleştirdi. Çalışma, her biri tek bir göreve ve sabit kurallara bağlı çok sayıda ayrı oturumda yürüdü.</p>
+<p>İki tür metin makine çevirisiyle hazırlandı: yalnızca Türkçesi bulunan açıklamalar ve tek dilde adı olan kayıtların Kazakça ve Rusça adları. Bu metinlerin her biri sitede makine çevirisi olarak işaretlidir.</p>
+<p>Katalogdaki fotoğraf levhaları ya da adları birbirine benzeyen kayıtlar gibi kesinleştirilemeyen eşleşmeler, bir yapay zekâ modeliyle kaynaklarıyla karşılaştırılarak denetlendi. Yalnızca güvenilirliği yüksek eşleşmeler uygulandı; geri kalanlar aşağıdaki “Eksik ve belirsiz” bölümünde listelendi.</p>
+<p>Yazıtların okunuşları ve çevirileri neşirlerden basıldıkları gibi alındı; her satırın kaynağı gösterildi.</p>
 <h2>Katkım</h2><ul>
-<li>bitig.kz'nin 2020'de bir kopyasını aldım; buradaki metinlerin bir kısmı o kopyadan geliyor.</li>
-<li>Kataloğa nelerin gireceğine ve bir sayfada neler olacağına karar verdim.</li>
-<li>Paralel çalışan yapay zekâ ajanlarının uyacağı kuralları koydum. Kaynaktaki hiçbir şey düzeltilmeyecek, kaynağına kadar izlenemeyen hiçbir şey gösterilmeyecek, makinenin ürettiği her şey işaretlenecek.</li>
-<li>Adlar, etiketler ve neyin gösterileceği gibi editoryel kararları verdim.</li></ul>""",
+<li>bitig.kz'nin 2020'de bir kopyasını aldım; sitenin metinleri bu kopya sayesinde burada korunuyor.</li>
+<li>Kataloğa nelerin gireceğine ve bir yazıt sayfasında neler yer alacağına karar verdim.</li>
+<li>Paralel çalışan yapay zekâ ajanları için kuralları belirledim: kaynaktaki hiçbir şey düzeltilmeyecek, kaydı ve dosyası belirtilemeyen hiçbir şey sitede yer almayacak, makinenin ürettiği her şey işaretlenecek.</li>
+<li>Sonuçları bilgisayarda ve telefonda sayfa sayfa inceledim; yanlış çevrilmiş adlardan hatalı birleştirilmiş kayıtlara kadar her hatayı düzeltilmek üzere geri gönderdim.</li>
+<li>Adlar, etiketler ve neyin gösterileceği konusundaki editoryel kararları verdim.</li></ul>""",
         "kk": """<h2>Қалай жасалды</h2>
 <p>Сайт пен оның құралдарын жасауда Claude қолданылды. Құралдар дереккөздерді жинайды, каталог PDF-терінен мәтін мен суреттерді алады, бір ескерткішті сипаттайтын жазбаларды сәйкестендіреді және олжаларды картаға орналастырады. Жұмыс әрқайсысына бір тапсырма мен тұрақты ережелер берілген көптеген бөлек сессияларда жүрді.</p>
 <p>Тек түрік тілінде бар сипаттамалар машиналық аудармамен аударылды, бір ғана тілде аталған жазбалардың қазақша және орысша атаулары да солай. Мұндай әр мәтін машиналық аударма деп белгіленген.</p>
@@ -3029,6 +3037,7 @@ def missing_report(D, objects, missing_imgs, ta_photos):
           f"- {sum(1 for F in D.F if F['loc']['level'] in ('none', 'region'))} finds have no coordinates and are not drawn on the map (listed by region).",
           f"- {len(D.excluded)} register finds left out (`site/build/excluded_finds.json`): claims the literature does not support, or signs that are not Turkic runic:",
           *[f"  - {k}: {v}" for k, v in D.excluded.items()],
+          *whereabouts.missing_lines(D.F),
           "", "## Literature",
           f"- {len(D.biblio)} references in the bibliography" + (" (from `corpus/curation/runic_literature.csv`; catalogue-derived items were split automatically and may be merged or split wrongly)." if D.pubs else ", split automatically from the catalogue lists."),
           f"- {sum(1 for F in D.F if F.get('pubs'))} finds list register publications; {sum(1 for F in D.F if not F.get('pubs') and lit_items(F))} fall back to the catalogue’s own list.",
@@ -3226,6 +3235,8 @@ def main():
     print(f"names in the page language: {n_nm} of {n_nt} single-language records")
     al_m, al_up, al_un = supplements.altai(D.F)
     ms_n, ms_new, m3_n, cm_n = supplements.media_links(D.F)
+    n_wb, n_wb3 = whereabouts.attach(D.F)
+    print(f"whereabouts: {n_wb} finds where sources differ, {n_wb3} RSSDA 3D links")
     n_, up_, al_un = review_items.apply_altai(D.F, al_un, REVIEW)
     al_m, al_up = al_m + n_, al_up + up_
     n_, ms_new = review_items.apply_bl(D.F, ms_new, REVIEW)
