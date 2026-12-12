@@ -184,6 +184,8 @@ def build(D, fnd, all_tb, all_ru, ta_photos, coords_fn, fmt_date, odate, disp_na
         recs.append({"fid": f"o{oid}", "kind": "bitig", "href": None, "oid": oid, "o": o, "siglum": sig, "name": names,
                      "region": o["section"], "loc": loc, "place": place_label(place_src or loc), "lead": lead, "layers": layers,
                      "nlines": len(lines), "tc1": next((re.sub(r"\[\d+\]", "", l["tc"]) for l in lines if l["tc"]), ""),
+                     "ru1": next((l["u"] for l in lines if l.get("status") == "unicode" and l.get("u")), ""),
+                     "tr1": {L: next((re.sub(r"\[\d+\]", "", l["tr"][L]) for l in lines if (l.get("tr") or {}).get(L)), "") for L in LANGS},
                      "nimg": nimg, "src": src, "date": date, "dsort": dsort, "tbs": tbs, "rus": rus,
                      "runic_lines": sum(1 for l in lines if l["status"] == "unicode"),
                      "sortkey": (0, int(oid))})
@@ -222,6 +224,8 @@ def build(D, fnd, all_tb, all_ru, ta_photos, coords_fn, fmt_date, odate, disp_na
                      # a line read by several scholars is split into one piece per reading ('#1', '#2' …): count it once
                      "nlines": sum(1 for l in lines if not (l.get("split") and not l["rid"].endswith("#1"))),
                      "tc1": next((l.get("tc") or l.get("tl") for l in lines if (l.get("tc") or l.get("tl"))), "") or "",
+                     "ru1": next((l["u"] for l in lines if l.get("u")), "") or "",
+                     "tr1": {"tr" if f["kind"] == "tb" else "en": next((l["tr"] for l in lines if l.get("tr")), "") or ""},
                      "nimg": nimg, "src": src, "date": {L: fmt_date(f.get("date_text"), L) for L in LANGS},
                      "dsort": f.get("date_from") or 9999, "runic_lines": sum(1 for l in lines if l.get("u")), "sortkey": sortkey})
     # bitig objects: the catalogue number is the key where there is one (first object to claim it), else b-<oid>
@@ -302,7 +306,7 @@ def attach_register(recs, reg_rows, pubs, excluded=()):
         rec = {"fid": f"x-{slug}", "kind": "x", "href": "f/rf-" + re.sub(r"[^a-z0-9]+", "-", slug.lower()).strip("-") + "/", "reg": row, "regs": [row], "siglum": sig,
                "name": {L: row["name"] for L in LANGS}, "region": region, "loc": loc,
                "place": _clip(", ".join(p.strip() for p in site.split(",")[:2]), 80), "lead": None, "layers": set(), "nlines": 0,
-               "tc1": "", "nimg": 0, "src": ["REG"], "date": {L: row.get("date_text") or None for L in LANGS}, "dsort": 9999,
+               "tc1": "", "ru1": "", "tr1": {}, "nimg": 0, "src": ["REG"], "date": {L: row.get("date_text") or None for L in LANGS}, "dsort": 9999,
                "runic_lines": 0, "sortkey": (3, k)}
         recs.append(rec)
         rf2rec[row["find_id"]] = rec

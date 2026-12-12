@@ -877,6 +877,7 @@ body.ix-open { overflow: hidden; }
   .ftab .c-co { display: none; }
   .ftab .c-ln { width: auto; overflow: visible; font-size: 12px; color: var(--text-muted); white-space: nowrap; }
   .ftab .c-ln:not(:empty)::before { content: attr(data-u) ": "; }
+  #lt .c-ln { display: none; }                       /* home "Longest texts": the order already says it */
   /* map: filters folded, a taller map */
   .mapfilt > summary { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 2px; cursor: pointer;
     font: 600 12px var(--f-ui); text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted); border-bottom: 1px solid var(--line); }
@@ -1021,3 +1022,56 @@ abbr[title] { cursor: inherit; }
   .hs ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); column-gap: 12px; }
 }
 @media (hover: none) { .mapstrip__hint { display: none; } }
+
+/* Map page preview: a find shown beside the map (desktop) or in a sheet from the bottom (phone) without leaving the page */
+@media (min-width: 721px) { .mapapp__main { grid-template-columns: minmax(0, 1fr) 24rem; } }
+.maptip__strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; margin-bottom: 4px; }
+.maptip__strip img { width: 100%; height: 38px; object-fit: contain; background: var(--img-paper); }
+.maptip { max-width: 290px; }
+.pv { flex: 1 1 0; min-height: 0; overflow-y: auto; font: 13px/1.4 var(--f-ui); }
+.pv:focus { outline: none; }
+.pv__bar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: 6px; padding: 6px 8px; background: var(--bg); border-bottom: 1px solid var(--line); -webkit-user-select: none; user-select: none; }
+.pv__grip { display: none; }
+.pv__b { height: 28px; min-width: 28px; padding: 0 8px; font: 12px var(--f-ui); color: var(--text); background: var(--bg-raised); border: 1px solid var(--line-ctl); border-radius: 2px; cursor: pointer; }
+.pv__b:disabled { opacity: .35; cursor: default; }
+.pv__nav { display: inline-flex; align-items: center; gap: 4px; margin-left: auto; }
+.pv__i { font-size: 11px; color: var(--text-muted); min-width: 4.5em; text-align: center; }
+.pv__x { margin-left: 4px; font-size: 16px; padding: 0; width: 28px; }
+.pv__nav + .pv__x { margin-left: 4px; }
+.pv__bar > .pv__b[data-a=back] + .pv__x, .pv__grip + .pv__x { margin-left: auto; }
+.pv__body { padding: 10px 12px 14px; }
+.pv__img { display: flex; align-items: center; justify-content: center; height: 220px; background: var(--img-paper); }
+.pv__img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.pv__h { margin: 10px 0 2px; font: 600 15px/1.3 var(--f-ui); }
+.pv__h .m { font-weight: 400; color: var(--text-muted); margin-right: 4px; }
+.pv__m { margin: 0; color: var(--text-muted); font-size: 12px; }
+.pv__ru { margin: 10px 0 2px; font-size: 20px; overflow-wrap: anywhere; }
+.pv__tc { margin: 0 0 4px; font: 13px/1.45 var(--f-mono); }
+.pv__tr { margin: 0; font: 14px/1.45 var(--f-text); }
+.pv__go { display: inline-block; margin-top: 12px; padding: 7px 12px; color: var(--on-accent); background: var(--ochre); border-radius: 2px; text-decoration: none; font-weight: 600; }
+.pv__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.pv__grid a { display: flex; flex-direction: column; gap: 2px; color: var(--text); text-decoration: none; font-size: 11px; line-height: 1.25; }
+.pv__grid a span { height: 72px; background: var(--img-paper); }
+.pv__grid img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.pv__grid b { font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pv__grid i { font-style: normal; color: var(--text-muted); }
+.pv__grid a:hover b { color: var(--ochre); }
+.pv__rest { list-style: none; margin: 10px 0 0; padding: 0; font-size: 12px; }
+.pv__rest li { padding: 3px 0; border-top: 1px solid var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pv__rest a { color: var(--text); text-decoration: none; }
+.pv__rest .m { color: var(--text-muted); margin-right: 4px; }
+.pv-ring { fill: none; stroke: var(--text); stroke-width: calc(2px * var(--k)); pointer-events: none; }
+@media (max-width: 720px) {
+  .mapapp.pv-open .pv { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; max-height: 48vh; background: var(--bg-raised);
+    border-top: 1px solid var(--line-ctl); border-radius: 12px 12px 0 0; box-shadow: 0 -6px 24px rgba(0,0,0,.18); touch-action: pan-y;
+    padding-bottom: env(safe-area-inset-bottom); transition: max-height .2s ease; }
+  .mapapp.pv-full .pv { max-height: 86vh; }
+  .pv__bar { padding: 14px 10px 8px; border-radius: 12px 12px 0 0; background: var(--bg-raised); touch-action: none; }
+  .pv__grip { display: block; position: absolute; top: 5px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: var(--line-ctl); }
+  .pv__b { height: 34px; min-width: 34px; }
+  .pv__x { width: 34px; }
+  .mapapp:not(.pv-full) .pv__img { height: 130px; }
+  .pv__grid { grid-template-columns: repeat(2, 1fr); }
+  .pv__grid a span { height: 90px; }
+  .mapapp.pv-open .mapapp__list .h2, .mapapp.pv-open .vlist { display: block; }
+}

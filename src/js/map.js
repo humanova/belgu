@@ -70,7 +70,7 @@
 
   let raf = 0;
   const schedule = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; render(); }); };
-  let groups = [];
+  let groups = [], lastView = [];
   function render() {
     const k = px();
     if (!isFinite(k) || k <= 0) return;
@@ -99,15 +99,19 @@
       } else {
         const x = gr.reduce((a, f) => a + f.x, 0) / gr.length, y = gr.reduce((a, f) => a + f.y, 0) / gr.length;
         const r = (gr.length < 10 ? 8 : gr.length < 50 ? 10 : 13) * k;
-        h += `<a class="cl" href="#" data-i="${i}" role="button" aria-label="${gr.length} ${esc(ui.finds || '')}: ${esc(ui.zoom || 'zoom in')}">` +
+        h += `<a class="cl" href="#" data-i="${i}" role="button" aria-label="${esc(nf(gr.length))}: ${esc(ui.zoom || 'zoom in')}">` +
           (coarse ? `<circle class="hit" cx="${x}" cy="${y}" r="${Math.max(r, 22 * k)}"/>` : '') +
           `<circle cx="${x}" cy="${y}" r="${r}" stroke-width="${k}"/><text x="${x}" y="${y + 3.5 * k}" style="font-size:${10 * k}px">${gr.length}</text></a>`;
       }
     });
     g.innerHTML = h;
+    if (sel && ring && ring.isConnected) { ring.setAttribute('r', 11 * k); ring.style.display = pass(sel) ? '' : 'none'; }
     // list of finds in view
     inView.sort((a, b) => a.s.localeCompare(b.s, undefined, { numeric: true }));
-    nview.textContent = inView.length;
+    nview.textContent = inView.length; lastView = inView;
+    if (cur && cur.live && !pv.hidden) { const i = inView.findIndex(x => x.id === cur.f.id), c = $('.pv__i', pv);
+      if (c) c.textContent = i < 0 ? `– / ${inView.length}` : `${i + 1} / ${inView.length}`;
+      const pb = $('[data-a=prev]', pv), nb = $('[data-a=next]', pv); if (pb) pb.disabled = i <= 0; if (nb) nb.disabled = i < 0 || i >= inView.length - 1; }
     vlist.innerHTML = inView.slice(0, 400).map(f => `<li data-id="${f.id}"><a href="${base}${f.h}" title="${esc([place(f), f.dt].filter(Boolean).join(' · '))}">` +
       `<span class="m">${esc(f.s)}</span><span class="vn">${esc(f.n)}</span></a></li>`).join('') +
       (inView.length > 400 ? `<li class="muted">+ ${inView.length - 400}</li>` : '');
@@ -118,17 +122,23 @@
   }
 
   const place = f => (/^[NS]\s?\d+°/.test(f.p || '') ? '' : f.p || '');
+  const nf = n => { const w = ui.fw || [ui.finds]; if (w.length < 3) return `${n} ${w[n === 1 ? 0 : w.length - 1]}`;   // ru: one / few / many
+    return `${n} ${w[n % 10 === 1 && n % 100 !== 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2]}`; };
   /* tooltip */
   const showTip = (el, e) => {
     const i = +el.dataset.i; const gr = groups[i]; if (!gr) return;
     if (gr.length === 1) {
       const f = gr[0];
-      tip.innerHTML = (f.th ? `<span class="maptip__img"><img src="${root}${f.th}" alt=""></span>` : '') +
+      tip.innerHTML = (f.im ? `<span class="maptip__img"><img src="${root}${f.im}" alt=""></span>` : '') +
         `<b class="m">${esc(f.s)}</b> ${esc(f.n)}<br><span class="muted">${esc(place(f))}${f.dt ? ' · ' + esc(f.dt) : ''}</span><br>` +
         `<span class="small">${f.lv === 'exact' ? '● ' + esc(ui.exact) : '○ ' + esc(ui.approx) + ': ' + esc(ui['lvl_' + f.lv] || f.lv)}</span>` +
         (f.st && f.st !== 'accepted' ? ` <span class="badge badge--rust">${esc(f.st)}</span>` : '');
     } else {
-      tip.innerHTML = `<b>${gr.length}</b> ${esc(ui.finds)}: ` + gr.slice(0, 8).map(f => `<span class="m">${esc(f.s)}</span>`).join(' ') + (gr.length > 8 ? ' …' : '');
+      const ims = gr.filter(f => f.im).slice(0, 6);
+      tip.innerHTML = (ims.length ? `<span class="maptip__strip">${ims.map(f => `<img src="${root}${f.im}" alt="">`).join('')}</span>` : '') +
+        `${esc(nf(gr.length)).replace(/^\d+/, '<b>$&</b>')} · <span class="muted">${esc(placeOf(gr))}</span><br>` +
+        gr.slice(0, 3).map(f => `<span class="m">${esc(f.s)}</span> ${esc(f.n)}`).join('<br>') +
+        (gr.length > 3 ? `<br><span class="muted">+ ${gr.length - 3}${ui.all ? ' · ' + esc(ui.all) : ''}</span>` : '');
     }
     tip.hidden = false;
     const r = app.querySelector('.mapapp__map').getBoundingClientRect();
@@ -145,16 +155,86 @@
   g.addEventListener('click', e => {
     const a = e.target.closest('a.cl'); if (!a) return;
     e.preventDefault(); const gr = groups[+a.dataset.i]; if (!gr) return;
-    if (fitW(gr) < vb.w * 0.8) { unpin(); fit(gr); return; }
-    // finds sharing one (district / locality) coordinate never split: list them instead
-    pinned = true; tip.classList.add('is-pin');
-    tip.innerHTML = `<button type="button" class="maptip__x" aria-label="close">×</button><b>${gr.length}</b> ${esc(ui.finds)} · ` +
-      `<span class="muted">${esc(gr[0].p || '')}</span><ol>` + gr.map(f => `<li><a href="${base}${f.h}"><span class="m">${esc(f.s)}</span> ${esc(f.n)}</a></li>`).join('') + '</ol>';
-    tip.hidden = false; const first = tip.querySelector('ol a'); first && first.focus();
+    unpin(); tip.hidden = true;
+    if (fitW(gr) < vb.w * 0.8) fit(gr);          // finds sharing one coordinate never split: the sheet lists them
+    sheet(gr);
   });
   tip.addEventListener('click', e => { if (e.target.closest('.maptip__x')) { unpin(); svg.focus(); } });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && pinned) { unpin(); svg.focus(); } });
   svg.addEventListener('pointerdown', () => { if (pinned) unpin(); });
+
+  /* preview: a click shows a find beside the map (a sheet from the bottom on a phone) instead of leaving the page */
+  const aside = $('.mapapp__list'), head = $('.h2', aside);
+  const pv = document.createElement('div'); pv.className = 'pv'; pv.hidden = true; pv.setAttribute('role', 'region'); aside.appendChild(pv);
+  const REG = {}; $$('#mf-region option').forEach(o => { if (o.value) REG[o.value] = o.textContent; });
+  const placeOf = gr => { if (gr.length === 1) return gr[0].p || REG[gr[0].r] || ''; const c = {}; gr.forEach(f => c[f.r] = (c[f.r] || 0) + 1);
+    const r = Object.keys(c).sort((a, b) => c[b] - c[a])[0]; return REG[r] || r || ''; };
+  const mod = e => e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1;
+  let ring = null, sel = null;
+  const mark = f => { sel = f; if (!ring) { ring = document.createElementNS(NS, 'circle'); ring.setAttribute('class', 'pv-ring'); }
+    if (f && f.x != null) { ring.setAttribute('cx', f.x); ring.setAttribute('cy', f.y); ring.setAttribute('r', 11 * px()); svg.appendChild(ring); } else ring.remove(); };
+  let trigger = null, cur = null;            // cur: what the preview shows; trigger: where focus goes back on close
+  const close = () => { pv.hidden = true; pv.innerHTML = ''; vlist.hidden = false; head.hidden = false; app.classList.remove('pv-open', 'pv-full'); mark(null); cur = null;
+    const t = trigger && (trigger.isConnected ? trigger : trigger.dataset && $(`#vlist li[data-id="${trigger.closest('li')?.dataset.id}"] a`)); trigger = null;
+    if (t && t.isConnected && !t.closest('[hidden]')) t.focus(); else if (pv.contains(document.activeElement) || document.activeElement === document.body) svg.focus(); };
+  const bar = (extra, back) => `<div class="pv__bar"><span class="pv__grip" aria-hidden="true"></span>${back ? `<button type="button" class="pv__b" data-a="back">← ${esc(back)}</button>` : ''}${extra || ''}` +
+    `<button type="button" class="pv__b pv__x" data-a="close" aria-label="${esc(ui.close)}">×</button></div>`;
+  const open = () => { const a = document.activeElement; if (!pv.contains(a) && a !== document.body) trigger = a;
+    vlist.hidden = true; head.hidden = true; pv.hidden = false; app.classList.add('pv-open'); pv.scrollTop = 0; pv.focus({ preventScroll: true }); };
+  pv.tabIndex = -1;
+  function show(f, list, from) {          // from: the group it was picked from, where Back returns
+    if (!f) return;
+    const live = !list; list = list || lastView;
+    let i = list.findIndex(x => x.id === f.id); if (i < 0) { list = [f]; i = 0; }
+    cur = { f, live };
+    const tr = f.t1 ? `<p class="pv__tr">${f.tl ? `<span class="tlm">${esc(f.tl.toUpperCase())}</span> <span lang="${esc(f.tl)}">${esc(f.t1)}</span>` : esc(f.t1)}</p>` : '';
+    pv.innerHTML = bar(live || list.length > 1 ? `<span class="pv__nav"><button type="button" class="pv__b" data-a="prev" aria-label="${esc(ui.prev)}" ${i ? '' : 'disabled'}>‹</button>` +
+        `<span class="m pv__i">${i + 1} / ${list.length}</span><button type="button" class="pv__b" data-a="next" aria-label="${esc(ui.next)}" ${i < list.length - 1 ? '' : 'disabled'}>›</button></span>` : '', from ? ui.group || ui.back : ui.back) +
+      `<div class="pv__body">${f.im ? `<a class="pv__img" href="${base}${f.h}"><img src="${root}${f.im}" alt=""></a>` : ''}` +
+      `<h3 class="pv__h"><span class="m">${esc(f.s)}</span> ${esc(f.n)}</h3>` +
+      `<p class="pv__m">${esc([f.dt, place(f), REG[f.r]].filter(Boolean).filter((v, j, a) => a.indexOf(v) === j).join(' · '))}</p>` +
+      (f.r1 ? `<p class="rune pv__ru" lang="otk" dir="rtl">${esc(f.r1)}</p>` : '') + (f.c1 ? `<p class="pv__tc" lang="otk-Latn">${esc(f.c1)}</p>` : '') + tr +
+      `<a class="pv__go" href="${base}${f.h}">${esc(ui.open)} →</a></div>`;
+    pv.setAttribute('aria-label', f.s + ' ' + f.n);
+    pv.querySelector('[data-a=back]').onclick = from ? () => sheet(from) : close; pv.querySelector('[data-a=close]').onclick = close;
+    const go = d => { if (live) { list = lastView; i = list.findIndex(x => x.id === f.id); if (i < 0) return; } const n = list[i + d]; if (n) show(n, live ? null : list, from); };
+    pv.querySelector('[data-a=prev]')?.addEventListener('click', () => go(-1));
+    pv.querySelector('[data-a=next]')?.addEventListener('click', () => go(1));
+    pv._go = go; open(); mark(f);
+  }
+  function sheet(gr) {
+    const withImg = gr.filter(f => f.im), rest = gr.filter(f => !f.im);
+    pv.innerHTML = bar() + `<div class="pv__body"><h3 class="pv__h">${esc(nf(gr.length))} <span class="muted">· ${esc(placeOf(gr))}</span></h3>` +
+      (withImg.length ? `<div class="pv__grid">${withImg.map(f => `<a href="${base}${f.h}" data-id="${f.id}"><span><img src="${root}${f.im}" alt="" loading="lazy"></span><b>${esc(f.n)}</b><i class="m">${esc(f.s)}</i></a>`).join('')}</div>` : '') +
+      (rest.length ? `<ul class="pv__rest">${rest.map(f => `<li><a href="${base}${f.h}" data-id="${f.id}"><span class="m">${esc(f.s)}</span> ${esc(f.n)}</a></li>`).join('')}</ul>` : '') + '</div>';
+    pv.setAttribute('aria-label', nf(gr.length));
+    pv.querySelector('[data-a=close]').onclick = close; cur = null;
+    const order = [...withImg, ...rest];
+    pv.querySelectorAll('a[data-id]').forEach(a => a.addEventListener('click', e => { if (mod(e)) return; e.preventDefault(); show(byId.get(a.dataset.id), order, gr); }));
+    pv._go = null; open(); mark(null);
+  }
+  g.addEventListener('click', e => { const a = e.target.closest('a.pt'); if (!a || mod(e)) return; e.preventDefault(); unpin(); tip.hidden = true; show(byId.get(a.dataset.id)); });
+  vlist.addEventListener('click', e => { const a = e.target.closest('li[data-id] a'); if (!a || mod(e)) return; e.preventDefault(); show(byId.get(a.closest('li').dataset.id)); });
+  document.addEventListener('keydown', e => {
+    if (pv.hidden || /input|select|textarea/i.test(e.target.tagName)) return;
+    if (e.key === 'Escape') close(); else if (pv._go && e.key === 'ArrowRight' && !svg.contains(e.target)) pv._go(1); else if (pv._go && e.key === 'ArrowLeft' && !svg.contains(e.target)) pv._go(-1);
+  });
+  // phone: the preview is a sheet from the bottom; drag its top edge up for more, down to close; swipe sideways for the next find
+  let sw = null;
+  pv.addEventListener('pointerdown', e => {
+    if (!narrow.matches || e.target.closest('button, a')) return;
+    sw = { x: e.clientX, y: e.clientY, bar: !!e.target.closest('.pv__bar') };
+    if (sw.bar) try { pv.setPointerCapture(e.pointerId); } catch (_) { }
+  });
+  pv.addEventListener('pointerup', e => {
+    if (!sw) return; const dx = e.clientX - sw.x, dy = e.clientY - sw.y, bar = sw.bar; sw = null;
+    if (bar) {                                   // the top edge: drag up for the full sheet, down to shrink or close; a tap toggles
+      if (Math.abs(dy) < 8 && Math.abs(dx) < 8) app.classList.toggle('pv-full');
+      else if (dy < -30) app.classList.add('pv-full');
+      else if (dy > 30) { if (app.classList.contains('pv-full')) app.classList.remove('pv-full'); else close(); }
+    } else if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && pv._go) pv._go(dx < 0 ? 1 : -1);
+  });
+  pv.addEventListener('pointercancel', () => { sw = null; });
 
   /* list <-> marker highlight */
   vlist.addEventListener('mouseover', e => {

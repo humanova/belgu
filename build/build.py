@@ -185,6 +185,7 @@ def fmt_ta_date(txt, lang):
 
 PLURAL = {"lines": {"tr": ("satır", "satır"), "en": ("line", "lines"), "kk": ("жол", "жол"), "ru": ("строка", "строки", "строк")},
           "records": {"ru": ("запись", "записи", "записей")},
+          "finds": {"tr": ("yazıt", "yazıt"), "en": ("inscription", "inscriptions"), "kk": ("ескерткіш", "ескерткіш"), "ru": ("надпись", "надписи", "надписей")},
           "articles": {"ru": ("статья", "статьи", "статей")},
           "readings": {"tr": ("diğer okuma", "diğer okuma"), "en": ("other reading", "other readings"), "kk": ("басқа оқылым", "басқа оқылым"),
                        "ru": ("другое чтение", "других чтения", "других чтений")}}
@@ -2405,7 +2406,7 @@ def home_page(D, lang):
             f'{map_svg(lang, depth, D.F, box=bbox(plotted(D.F), aspect=1.75), counts=False, water_labels=False, overview=True, disp=760)}</div>'
             f'{map_legend(D.F, lang, more=f"{r}{lang}/map/")}{home_start(D, lang, depth)}</figure>'
             f'<h2 class="h2"><span>{esc(t("regions", lang))}</span><span class="m n">{len(REGION_ORDER)}</span></h2>{regions_table(D, lang, depth)}'
-            f'<h2 class="h2"><span>{esc(t("longest", lang))} <span class="m n">10 {esc(t("of", lang))} {len(D.F)}</span></span>'
+            f'<h2 class="h2"><span>{esc(t("longest", lang))}</span>'
             f'<a href="{r}{lang}/finds/">{esc(t("all_finds", lang))} →</a></h2>{finds_table(longest, lang, depth, "lt", show_region=True)}</div>')
     site = {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE_URL + "#site", "name": SITE_NAME, "alternateName": ["Belgu", t("corpus_h1", lang)],
             "url": canon(lang, "index.html"), "inLanguage": HTML_LANG[lang], "description": t("identity", lang),
@@ -2491,6 +2492,21 @@ def map_page(D, lang, path="map/"):
                  desc=t("seo_map", lang).replace("{n}", str(len(D.F))))
 
 
+def preview_fields(F, lang):
+    """Map page preview: a picture and the opening of the text, so a find can be looked at without leaving the map.
+    The translation is the reader's language when the source has it, else the source's own, tagged with its language."""
+    tr = F.get("tr1") or {}
+    tl = lang if tr.get(lang) else next((L for L in (lang, "en", "tr", "ru", "kk") if tr.get(L)), "")
+    clip = lambda s, n: (s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + " …") if s else ""
+    out = {"im": vurl(F["lead"]["thumb"]) if F["lead"] and F["lead"].get("thumb") else None, "ln": F["nlines"],
+           "r1": (F.get("ru1") or "")[:70], "c1": clip(re.sub(r"\s+", " ", F.get("tc1") or ""), 110)}
+    if tl:
+        out["t1"] = clip(re.sub(r"\s+", " ", tr[tl]), 160)
+        if tl != lang:
+            out["tl"] = tl
+    return out
+
+
 def map_data(D, lang):
     out = []
     for F in D.F:
@@ -2503,8 +2519,11 @@ def map_data(D, lang):
                     "sv": F.get("sv") or "", "d0": F.get("d0"), "d1": F.get("d1"), "dt": F["date"].get(lang) or "",
                     "st": (status_word(F) or "").split(" ")[0] if status_word(F) not in (None, "bitig.kz") else "accepted",
                     "t": 1 if F["nlines"] else 0, "d": 1 if F["lead"] and F["lead"].get("drawing") else 0,
-                    "p": F["place"], "th": vurl(F["lead"]["thumb"]) if F["lead"] and F["lead"].get("drawing") and F["lead"].get("thumb") else None})
+                    "p": F["place"], "th": vurl(F["lead"]["thumb"]) if F["lead"] and F["lead"].get("drawing") and F["lead"].get("thumb") else None,
+                    **preview_fields(F, lang)})
     ui = {"exact": t("exact", lang), "approx": t("approx", lang), "finds": t("st_finds", lang), "zoom": t("zoom_in", lang),
+          **{k: t("pv_" + k, lang) for k in ("open", "back", "group", "all", "prev", "next", "close")},
+          "fw": list(PLURAL["finds"][lang]),
           **{f"lvl_{k}": t("lvl_" + k, lang) for k in ("site", "district", "province", "country", "region")}}
     return {"ui": ui, "finds": out, "w": geo.W, "h": geo.H}
 
@@ -2764,6 +2783,7 @@ COOL_SKIP = ("f/tb-463/", "f/tb-1/", "f/tb-427/",               # strip with pri
              "f/tb-278/", "f/tb-364/", "f/tb-365/", "f/tb-366/", "f/tb-373/", "f/tb-374/", "f/tb-73/",
              "f/tb-75/", "f/tb-625/", "f/tb-641/", "f/tb-602/", "f/tb-626/", "f/tb-473/",
              "f/tb-631/", "f/tb-215/")   # taken off by hand
+COOL_DROP = ("f/tb-300/",)   # taken off by hand after the picks, so nothing moves up into its place
 
 
 COOL_FIRST = ("f/tb-8/", "f/tb-17/", "f/tb-295/", "f/tb-353/", "f/tb-50/")
@@ -2797,6 +2817,7 @@ def cool_html(D, lang):
         picks.append((fam, F, v))
         if len(picks) == 60:
             break
+    picks = [p for p in picks if p[1]["href"] not in COOL_DROP]
     if not picks:
         return ""
     # a calm rhythm: take the kinds in turn (best first in each) instead of all vessels, then all mirrors
