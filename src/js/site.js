@@ -625,6 +625,49 @@
       });
     }, { passive: true });
   }
+  /* home map: a card for the point under the pointer, and the "Start with" list pins its inscription on the map */
+  document.querySelectorAll('.mapstrip--home').forEach(fig => {
+    const wrap = fig.querySelector('.mapstrip__map'), svg = wrap && wrap.querySelector('svg.map');
+    if (!svg) return;
+    const NS = 'http://www.w3.org/2000/svg', k = parseFloat(svg.style.getPropertyValue('--k')) || 1;
+    const pts = [...svg.querySelectorAll('a.pt')], byFid = new Map();
+    pts.forEach(a => (a.dataset.fids || '').split(' ').forEach(f => byFid.set(f, a)));
+    const card = document.createElement('div'); card.className = 'mapcard'; card.hidden = true; wrap.appendChild(card);
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    const at = a => { const c = a.querySelector('circle:not(.hit)'); return [+c.getAttribute('cx'), +c.getAttribute('cy')]; };
+    const px = (x, y) => { const m = svg.getScreenCTM(), p = svg.createSVGPoint(), b = wrap.getBoundingClientRect(); p.x = x; p.y = y; const q = p.matrixTransform(m); return [q.x - b.left + wrap.scrollLeft, q.y - b.top]; };
+    const hover = matchMedia('(hover: hover)').matches;
+    if (hover) pts.forEach(a => {
+      const tt = a.querySelector('title'); if (tt && a.dataset.name) { a.setAttribute('aria-label', tt.textContent); tt.remove(); }
+      const show = () => {
+        if (!a.dataset.name) return;
+        const n = +a.dataset.n || 1, more = n > 1 ? ' · ' + esc((wrap.dataset.more || '').replace('{n}', n - 1)) : '';
+        card.innerHTML = (a.dataset.img ? `<img src="${esc(a.dataset.img)}" alt="">` : '') +
+          `<div><b>${esc(a.dataset.name)}</b><div class="mapcard__m"><span class="m">${esc(a.dataset.sig)}</span>${more}</div></div>`;
+        card.hidden = false;
+        const [x, y] = px(...at(a)), w = card.offsetWidth, h = card.offsetHeight;
+        let L = x + 14; if (L + w > wrap.scrollLeft + wrap.clientWidth - 6) L = x - w - 14;
+        card.style.left = Math.max(6, L) + 'px'; card.style.top = Math.max(6, Math.min(y - h / 2, wrap.clientHeight - h - 6)) + 'px';
+      };
+      a.addEventListener('mouseenter', show); a.addEventListener('focus', show);
+      a.addEventListener('mouseleave', () => { card.hidden = true; }); a.addEventListener('blur', () => { card.hidden = true; });
+    });
+    const pin = document.createElementNS(NS, 'g'); pin.setAttribute('class', 'hs-pin'); svg.appendChild(pin);
+    const unpin = () => { pin.replaceChildren(); svg.classList.remove('is-focus'); pts.forEach(a => a.classList.remove('is-on')); fig.querySelectorAll('.hs a.is-hot').forEach(l => l.classList.remove('is-hot')); };
+    fig.querySelectorAll('.hs a[data-fid]').forEach(l => {
+      const on = () => {
+        unpin(); const a = byFid.get(l.dataset.fid); l.classList.add('is-hot'); if (!a) return;
+        svg.classList.add('is-focus'); a.classList.add('is-on');
+        const [x, y] = at(a), left = px(x, y)[0] - wrap.scrollLeft > wrap.clientWidth * 0.6;
+        const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', 9 * k); pin.appendChild(c);
+        const tx = document.createElementNS(NS, 'text'); tx.setAttribute('x', x + (left ? -14 : 14) * k); tx.setAttribute('y', y + 4 * k);
+        tx.setAttribute('text-anchor', left ? 'end' : 'start'); tx.style.fontSize = (13 * k) + 'px';
+        tx.textContent = l.querySelector('.hs__n').textContent; pin.appendChild(tx);
+      };
+      if (hover) { l.addEventListener('mouseenter', on); l.addEventListener('mouseleave', unpin); }   // a tap just opens the page
+      l.addEventListener('focus', on); l.addEventListener('blur', unpin);
+    });
+  });
   /* home map strip on a phone: open centred on where the finds are, not on its left edge */
   document.querySelectorAll('.mapstrip__map').forEach(st => {
     if (st.scrollWidth <= st.clientWidth + 4) return;

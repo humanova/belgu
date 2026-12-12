@@ -640,13 +640,15 @@ def map_svg(lang, depth, Fs, box=None, cls="", sel=None, region_labels=True, wat
             rr *= min(len(group), 25) ** .5 / (1.6 if site else 1.9)
             rr = max(rr, (2 if site else 3) * k)
         hit = f'<circle class="hit" cx="{x:.1f}" cy="{y:.1f}" r="{max(rr, 7 * k):.2f}"/>' if overview else ""
-        pts.append((0, f'<a class="pt {"pt--s" if site else "pt--a"}{" is-sel" if is_sel else ""}" href="{tgt}" data-fids="{fids}">{hit}<circle cx="{x:.1f}" cy="{y:.1f}" '
+        card = card_attrs(group, lang, depth) if overview else ""
+        pts.append((0, f'<a class="pt {"pt--s" if site else "pt--a"}{" is-sel" if is_sel else ""}" href="{tgt}" data-fids="{fids}"{card}>{hit}<circle cx="{x:.1f}" cy="{y:.1f}" '
                        f'r="{rr:.2f}" stroke-width="{k:.2f}"/>{cnt}<title>{esc(tip)}</title></a>'))
     for F in exact:
         x, y = geo.xy(F["loc"]["lon"], F["loc"]["lat"])
         is_sel = F["fid"] == sel
         hit = f'<circle class="hit" cx="{x:.1f}" cy="{y:.1f}" r="{7 * k:.2f}"/>' if overview else ""
-        pts.append((1, f'<a class="pt pt--e{" is-sel" if is_sel else ""}" href="{href(F, lang, depth)}" data-fids="{F["fid"]}">{hit}'
+        card = card_attrs([F], lang, depth) if overview else ""
+        pts.append((1, f'<a class="pt pt--e{" is-sel" if is_sel else ""}" href="{href(F, lang, depth)}" data-fids="{F["fid"]}"{card}>{hit}'
                        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{(4 if is_sel else (3 if overview else 2.5)) * k:.2f}"/><title>{esc(F["siglum"])} {esc(F["name"][lang])}</title></a>'))
     pts.sort(key=lambda p: (p[0], "is-sel" in p[1]))
     parts += [p for _, p in pts]
@@ -669,6 +671,13 @@ def map_svg(lang, depth, Fs, box=None, cls="", sel=None, region_labels=True, wat
                          f'<tspan class="rlbl__n">{n}</tspan></text></a>')
     parts.append("</svg>")
     return "".join(parts)
+
+
+def card_attrs(group, lang, depth):
+    """Home map: what the hover card shows for a point (the longest text there, and how many more share the spot)."""
+    F = max(group, key=lambda F: (F["nlines"], bool(F["lead"])))
+    img = f' data-img="{rel(depth)}{F["lead"]["thumb"]}"' if F["lead"] else ""
+    return f' data-name="{esc(F["name"][lang])}" data-sig="{esc(F["siglum"])}" data-n="{len(group)}"{img}'
 
 
 def map_counts(Fs):
@@ -2366,6 +2375,24 @@ def regions_table(D, lang, depth):
     return f'<div class="tblwrap"><table class="stab rtab"><thead><tr>{th}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
 
 
+HOME_PICKS = ("TB-8", "TB-12", "TB-170", "E-1", "TB-447", "TB-295", "TB-367")   # well-known texts from across the regions
+
+
+def home_start(D, lang, depth):
+    """A short list of well-known inscriptions beside the home map; pointing at one pins it on the map (site.js)."""
+    by = {F["siglum"]: F for F in D.F}
+    lis = []
+    for sig in HOME_PICKS:
+        F = by.get(sig)
+        if not F or F["loc"]["level"] in ("none", "region", "country"):
+            continue
+        meta = REGIONS[F["region"]]["short"][lang] + (f' · {plural(F["nlines"], "lines", lang)}' if F["nlines"] else "")
+        lis.append(f'<li><a href="{href(F, lang, depth)}" data-fid="{F["fid"]}">{thumb_html(F, depth, cls="hs__th")}'
+                   f'<span class="hs__n">{esc(F["name"][lang])}</span><span class="hs__m">{esc(meta)}</span></a></li>')
+    return (f'<aside class="hs"><h2 class="hs__h">{esc(t("home_start", lang))}</h2><ol>{"".join(lis)}</ol>'
+            f'<a class="hs__all" href="{rel(depth)}{lang}/finds/">{esc(t("all_finds", lang))} →</a></aside>')
+
+
 def home_page(D, lang):
     depth = 1
     r = rel(depth)
@@ -2373,7 +2400,10 @@ def home_page(D, lang):
     body = (f'<div class="pg home"><div class="titlerow"><h1>{esc(t("corpus_h1", lang))}</h1><p class="muted">{esc(t("identity", lang))} '
             f'<a href="{r}{lang}/about/">{esc(t("learn_more", lang))} →</a></p></div>'
             f'{stats_strip(D, lang)}'
-            f'<figure class="mapstrip"><div class="mapstrip__map">{map_svg(lang, depth, D.F, counts=False, water_labels=False, overview=True)}</div>{map_legend(D.F, lang, more=f"{r}{lang}/map/")}</figure>'
+            f'<figure class="mapstrip mapstrip--home"><div class="mapstrip__map" data-more="{esc(t("home_more", lang))}">'
+            f'<p class="mapstrip__hint">{esc(t("home_hint", lang))}</p>'
+            f'{map_svg(lang, depth, D.F, box=bbox(plotted(D.F), aspect=1.75), counts=False, water_labels=False, overview=True, disp=760)}</div>'
+            f'{map_legend(D.F, lang, more=f"{r}{lang}/map/")}{home_start(D, lang, depth)}</figure>'
             f'<h2 class="h2"><span>{esc(t("regions", lang))}</span><span class="m n">{len(REGION_ORDER)}</span></h2>{regions_table(D, lang, depth)}'
             f'<h2 class="h2"><span>{esc(t("longest", lang))} <span class="m n">10 {esc(t("of", lang))} {len(D.F)}</span></span>'
             f'<a href="{r}{lang}/finds/">{esc(t("all_finds", lang))} →</a></h2>{finds_table(longest, lang, depth, "lt", show_region=True)}</div>')
@@ -2671,26 +2701,24 @@ def sources_page(D, lang, ta_photos, ext_map):
     for sid, title, lic, what in srcs:
         blocks.append(f'<section class="src" id="src-{sid}"><h2 class="h2"><span>{badge(SRC_BADGE[sid])} {esc(title)}</span></h2><p>{esc(what[lang])}</p>'
                       '</section>')
-    gz, ne = "<code>site/build/gazetteer.json</code>", "<code>site/build/vendor/naturalearth/</code>"
     NE = '<a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>'
-    legacy = f"<code>fonts/turik.ttf</code>", f"<code>{MIRROR_REL}/fonts/turik.ttf</code>"
     geo_t = {
-        "en": ("Coordinates", f"Exact coordinates come from the bitig.kz descriptions or the Uppsala data sheets. All others are geocoded from the catalogue’s find-place text with a hand-made gazetteer ({gz}) to a locality, district or province centre and drawn as hollow rings.",
-               f"Base map: {NE} 1:50m coastlines, lakes, rivers and land borders (public domain; vendored copy and checksums in {ne}), Albers equal-area projection.",
+        "en": ("Coordinates", f"Exact coordinates come from the bitig.kz descriptions or the Uppsala data sheets. All others are geocoded from the catalogue’s find-place text with a hand-made gazetteer to a locality, district or province centre and drawn as hollow rings.",
+               f"Base map: {NE} 1:50m coastlines, lakes, rivers and land borders (public domain), Albers equal-area projection.",
                "The base map is drawn by hand and approximate.",
-               "Fonts", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Original-rendering font: bitig.kz {legacy[0]} (from {legacy[1]}), shown as “Bengu Legacy”. Text fonts are the reader’s system fonts."),
-        "tr": ("Koordinatlar", f"Kesin koordinatlar bitig.kz tanımlarından veya Uppsala veri sayfalarından gelir. Diğerleri, katalogdaki buluntu yeri metninden elle hazırlanmış bir yer adları dizini ({gz}) ile bir yerleşime, ilçe ya da il merkezine göre konumlandırılır ve içi boş halkalarla gösterilir.",
-               f"Altlık harita: {NE} 1:50m kıyı çizgileri, göller, nehirler ve kara sınırları (kamu malı; projedeki kopyası ve sağlama toplamları {ne} içinde), Albers eş alanlı izdüşümü.",
+               "Fonts", "Noto Sans Old Turkic (SIL Open Font License 1.1). Original-rendering font: bitig.kz’s own runic font, shown here as “Bengu Legacy”. Text fonts are the reader’s system fonts."),
+        "tr": ("Koordinatlar", f"Kesin koordinatlar bitig.kz tanımlarından veya Uppsala veri sayfalarından gelir. Diğerleri, katalogdaki buluntu yeri metninden elle hazırlanmış bir yer adları dizini ile bir yerleşime, ilçe ya da il merkezine göre konumlandırılır ve içi boş halkalarla gösterilir.",
+               f"Altlık harita: {NE} 1:50m kıyı çizgileri, göller, nehirler ve kara sınırları (kamu malı), Albers eş alanlı izdüşümü.",
                "Altlık harita elle çizilmiştir ve yaklaşıktır.",
-               "Yazı tipleri", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Özgün görünüm yazı tipi: bitig.kz {legacy[0]} ({legacy[1]} kaynağından), “Bengu Legacy” adıyla gösterilir. Metin yazı tipleri okuyucunun sistem yazı tipleridir."),
-        "kk": ("Координаттар", f"Дәл координаттар bitig.kz сипаттамаларынан немесе Уппсала деректер кестелерінен алынған. Қалғандары каталогтағы табылған жер мәтіні бойынша қолмен жасалған жер атаулары тізімі ({gz}) арқылы елді мекенге, аудан немесе облыс орталығына дейін анықталып, іші бос шеңбермен көрсетіледі.",
-               f"Негізгі карта: {NE} 1:50m жағалау сызықтары, көлдер, өзендер мен құрлық шекаралары (қоғамдық игілік; көшірмесі мен бақылау сомалары {ne} ішінде), Альберстің тең аумақты проекциясы.",
+               "Yazı tipleri", "Noto Sans Old Turkic (SIL Open Font License 1.1). Özgün görünüm yazı tipi: bitig.kz'nin kendi runik yazı tipi, burada “Bengu Legacy” adıyla gösterilir. Metin yazı tipleri okuyucunun sistem yazı tipleridir."),
+        "kk": ("Координаттар", f"Дәл координаттар bitig.kz сипаттамаларынан немесе Уппсала деректер кестелерінен алынған. Қалғандары каталогтағы табылған жер мәтіні бойынша қолмен жасалған жер атаулары тізімі арқылы елді мекенге, аудан немесе облыс орталығына дейін анықталып, іші бос шеңбермен көрсетіледі.",
+               f"Негізгі карта: {NE} 1:50m жағалау сызықтары, көлдер, өзендер мен құрлық шекаралары (қоғамдық игілік), Альберстің тең аумақты проекциясы.",
                "Негізгі карта қолмен сызылған және шамамен берілген.",
-               "Қаріптер", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Түпнұсқа көрінісінің қаріпі: bitig.kz {legacy[0]} ({legacy[1]} ішінен), «Bengu Legacy» деген атпен көрсетіледі. Мәтін қаріптері — оқырманның жүйелік қаріптері."),
-        "ru": ("Координаты", f"Точные координаты взяты из описаний bitig.kz или паспортов Уппсальской базы. Остальные определены по тексту каталога о месте находки с помощью составленного вручную справочника ({gz}) с точностью до местности, центра района или области и показаны полыми кружками.",
-               f"Основа карты: {NE} 1:50m — береговые линии, озёра, реки и сухопутные границы (общественное достояние; копия и контрольные суммы в {ne}), равновеликая проекция Альберса.",
+               "Қаріптер", "Noto Sans Old Turkic (SIL Open Font License 1.1). Түпнұсқа көрінісінің қаріпі: bitig.kz сайтының өз бітік қаріпі, мұнда «Bengu Legacy» деген атпен көрсетіледі. Мәтін үшін оқырманның жүйелік қаріптері қолданылады."),
+        "ru": ("Координаты", f"Точные координаты взяты из описаний bitig.kz или паспортов Уппсальской базы. Остальные определены по тексту каталога о месте находки с помощью составленного вручную справочника с точностью до местности, центра района или области и показаны полыми кружками.",
+               f"Основа карты: береговые линии, озёра, реки и сухопутные границы {NE} 1:50m (общественное достояние), равновеликая проекция Альберса.",
                "Основа карты нарисована вручную и приблизительна.",
-               "Шрифты", f"Noto Sans Old Turkic (SIL Open Font License 1.1). Шрифт исходного отображения: bitig.kz {legacy[0]} (из {legacy[1]}), показан как «Bengu Legacy». Текстовые шрифты — системные шрифты читателя."),
+               "Шрифты", "Noto Sans Old Turkic (SIL Open Font License 1.1). Шрифт исходного отображения: собственный рунический шрифт bitig.kz, здесь показан как «Bengu Legacy». Для текста используются системные шрифты читателя."),
     }
     g_h, g_p, g_ne, g_hand, f_h, f_p = geo_t[lang]
     blocks.append(f'<section class="src" id="src-geo"><h2 class="h2"><span>{g_h}</span></h2><p>{g_p}</p><p>{g_ne if geo.has_natural_earth() else g_hand}</p></section>')
@@ -2734,7 +2762,8 @@ COOL_ADD = {
 }
 COOL_SKIP = ("f/tb-463/", "f/tb-1/", "f/tb-427/",               # strip with printed caption, dimension diagram, graffiti panel
              "f/tb-278/", "f/tb-364/", "f/tb-365/", "f/tb-366/", "f/tb-373/", "f/tb-374/", "f/tb-73/",
-             "f/tb-75/", "f/tb-625/", "f/tb-641/", "f/tb-602/", "f/tb-626/", "f/tb-473/")   # taken off by hand
+             "f/tb-75/", "f/tb-625/", "f/tb-641/", "f/tb-602/", "f/tb-626/", "f/tb-473/",
+             "f/tb-631/", "f/tb-215/")   # taken off by hand
 
 
 COOL_FIRST = ("f/tb-8/", "f/tb-17/", "f/tb-295/", "f/tb-353/", "f/tb-50/")
@@ -2847,7 +2876,7 @@ def about_page(D, lang, missing_html):
         "tr": f"""<p>{SITE_NAME}, Eski Türk runik yazıtlarının kataloğudur. Başlıca neşirleri, katalogları ve çevrim içi veri tabanlarını bir araya getirir; her yazıtın neşirlerini yan yana gösterir.</p>
 <p>Abay Kazak Ulusal Pedagoji Üniversitesi'nin hazırladığı <b>Türik Bitig (bitig.kz)</b>, pek çok yazıtın çevirisi ve fotoğrafıyla tek bir yerde bulunabildiği nadir sitelerden biriydi. Bu proje, sitenin kapandığını fark etmemle başladı. Temmuz 2020'de aldığım kopya sayesinde sitenin içeriği kaybolmadı. Türik Bitig bu kataloğun kaynaklarından biridir ve kullanıldığı her yerde anılır.</p>
 <p>Katalog aşağıdaki kaynaklara dayanır. Kaynakların çoğu aynı anıtları ele aldığından girişler birleştirildi; katalogda toplam {n_all} yazıt yer alıyor.</p>
-<ul><li>bitig.kz — {t_bitig} nesne</li><li>Türk Akademisi, <i>Türk Bitig Yazıtları Kataloğu</i> — {t_tb} madde</li><li><i>A Database of Turkic Runiform Inscriptions</i> (Uppsala; ed. László Károly, Julian Rentzsch) — {t_ru} yazıt</li><li>Dağlık Altay runik anıtları kataloğu — {t_alt} anıt</li><li>VATEC — Irk Bitig</li><li>British Library — {t_bl} runik el yazması</li><li>Literatür — {t_lit} yayın; bunlardan {t_ay} tanesi Erhan Aydın'ın <i>Türk Runik Bibliyografyası</i> eklerinden ({ay_links})</li></ul>
+<ul><li>bitig.kz: {t_bitig} kayıt</li><li>Türk Akademisi'nin <i>Türk Bitig Yazıtları Kataloğu</i>: {t_tb} kayıt</li><li>Uppsala'daki <i>A Database of Turkic Runiform Inscriptions</i> (ed. László Károly ve Julian Rentzsch): {t_ru} kayıt</li><li>Dağlık Altay runik anıtları kataloğu: {t_alt} kayıt</li><li>British Library'deki runik el yazmaları: {t_bl} kayıt</li><li>VATEC: Irk Bitig</li><li>Literatür: {t_lit} yayın, bunların {t_ay} tanesi Erhan Aydın'ın <i>Türk Runik Bibliyografyası</i> eklerinden ({ay_links})</li></ul>
 <h2>Nasıl kaynak gösterilir</h2><p>Okuma ve çeviriler için yazıt sayfasında belirtilen neşri kaynak gösterin; {bitig_btn} metinlerinde bu neşir Bazylkhan 2005'tir. Sitenin kendisini kaynak gösterirken yazarı, site adını, sayfa adresini ve erişim tarihini belirtin; örneğin:</p>{bitig_pop}
 <p class="cite">Erbasan, Emir. 2026. <i>{SITE_NAME} — Eski Türk Yazıtları</i>. [sayfa adresi], erişim tarihi [tarih].</p>""",
         "kk": f"""<p>{SITE_NAME} — көне түрік бітік жазуы ескерткіштерінің каталогы және оқу басылымы. Ол негізгі басылымдарды, каталогтарды және онлайн дерекқорларды біріктіріп, әр жазбаның басылымдарын қатар көрсетеді.</p>
