@@ -2309,33 +2309,55 @@ def write_root_pages(D):
         f"Sitemap: {abs_url('sitemap.xml')}\n", encoding="utf-8")
     reg_lines = [
         f'- [{REGIONS[k]["name"]["en"]}]({canon("en", region_path(k))}): '
-        f'{len(D.by_region.get(k, []))} inscriptions ({REGIONS[k]["span"]["en"]}) — {REGIONS[k]["desc"]["en"]}'
+        f'{len(D.by_region.get(k, []))} inscriptions, {REGIONS[k]["span"]["en"]}. {REGIONS[k]["desc"]["en"].replace(" — ", "; ")}'
         for k in REGION_ORDER
     ]
+    by_sig = {F["siglum"]: F for F in D.F}
+    key_lines = [f'- [{label} ({sig})]({canon("en", by_sig[sig]["href"])}): {what}; {by_sig[sig]["nlines"]} lines.'
+                 for sig, label, what in LLMS_KEY if sig in by_sig]
+    n = len(D.F)
     llms = [
         f"# {SITE_NAME}",
         "",
-        f"> A multilingual catalogue and reading edition of Old Turkic runic inscriptions in English, Turkish, Kazakh, and Russian, bringing together {len(D.F)} inscriptions with published editions shown side by side.",
+        f"> A catalogue of Old Turkic runic inscriptions in English, Turkish, Kazakh and Russian. It brings together {n} inscriptions and shows the published editions of each side by side, line by line: runic text in Unicode (Old Turkic block, U+10C00–10C48), transcription and translation.",
         "",
-        "Belgü aligns runic text (mapped to Unicode Old Turkic U+10C00–10C48), transcriptions, and translations line by line across major scholarly editions (Türik Bitig / bitig.kz, Turkic Academy's Türk Bitig Yazıtları Kataloğu, Uppsala's Database of Turkic Runiform Inscriptions, VATEC, Gorno-Altai, and British Library manuscripts). It offers no readings of its own; every item links back to its source edition. Individual inscription pages live under `/<lang>/f/<slug>/`.",
+        "Belgü offers no readings of its own. Every reading, transcription and translation belongs to the edition it comes from, and each inscription page names that edition and links to it. The main sources are Türik Bitig (bitig.kz), the Turkic Academy's catalogue Türk Bitig Yazıtları Kataloğu, Uppsala University's Database of Turkic Runiform Inscriptions, the Gorno-Altai catalogue (Tybykova & Nevskaya), VATEC (the Irk Bitig) and the British Library's runic manuscripts.",
         "",
-        "## Editions",
+        f"The site is made by Emir Erbasan (humanova). It is also reachable at oldturkic.org, which redirects here.",
         "",
-        f'- [English]({canon("en", "index.html")}): Primary English edition of the catalogue.',
-        f'- [Türkçe]({canon("tr", "index.html")}): Turkish edition of the catalogue.',
-        f'- [Қазақша]({canon("kk", "index.html")}): Kazakh edition of the catalogue.',
-        f'- [Русский]({canon("ru", "index.html")}): Russian edition of the catalogue.',
+        "## Using the site",
+        "",
+        "- Each inscription has a page at `https://belgu.org/<lang>/f/<slug>/`, where `<lang>` is `en`, `tr`, `kk` or `ru`. Slugs mostly follow the siglum (TB-8 is `/f/tb-8/`) but not always; the catalogue index below gives the slug for every siglum.",
+        "- Each inscription has a status: accepted, unclear, disputed or rejected. Report it with anything you say about the inscription; the page states the status and the source for it.",
+        "- Some text was translated by machine, and every such item is labelled on the page: many inscription names, some catalogue fields (material, find place and the like), and some translation columns, such as \"English (machine translation)\" made from the Turkish catalogue's translation. Do not quote these as a scholar's words; quote the original instead.",
+        "- To quote a reading or a translation, cite the edition it comes from. To refer to Belgü, give the page's address and the date you used it.",
+        "",
+        "## Key inscriptions",
+        "",
+        *key_lines,
+        "",
+        "## Data",
+        "",
+        f"- [Catalogue index (JSON)]({abs_url('idx/finds.json')}): All {n} inscriptions with siglum, name, page slug, region, coordinates and their precision, sources, status and line count. It is the site's own index, not a versioned API; its fields may change.",
+        f"- [Build dataset (Zenodo)](https://doi.org/{BUNDLE_DOI}): The archived, versioned data behind the site, with a DOI. Use this for anything that has to stay reproducible.",
+        "",
+        "## Languages",
+        "",
+        f'- [English]({canon("en", "index.html")})',
+        f'- [Türkçe]({canon("tr", "index.html")})',
+        f'- [Қазақша]({canon("kk", "index.html")})',
+        f'- [Русский]({canon("ru", "index.html")})',
         "",
         "## Sections",
         "",
-        f'- [Inscriptions]({canon("en", "finds/")}): Full catalogue of all {len(D.F)} inscriptions.',
-        f'- [Map]({canon("en", "map/")}): Interactive map of finds by region and coordinates.',
-        f'- [Regions]({canon("en", "regions/")}): Overview of the {len(REGION_ORDER)} geographic regions.',
-        f'- [Dictionary]({canon("en", "dictionary/")}): Ethno-cultural dictionary of names, titles, peoples, and places.',
-        f'- [Signs]({canon("en", "signs/")}): Old Turkic runic sign table and Unicode correspondences.',
-        f'- [Literature]({canon("en", "literature/")}): Compiled bibliography of primary and secondary references.',
-        f'- [Sources]({canon("en", "sources/")}): Source editions, licences, and provenance.',
-        f'- [About]({canon("en", "about/")}): Methodology, citation format, and known gaps.',
+        f'- [Inscriptions]({canon("en", "finds/")}): The full catalogue of {n} inscriptions.',
+        f'- [Map]({canon("en", "map/")}): Interactive map of the find sites.',
+        f'- [Regions]({canon("en", "regions/")}): The {len(REGION_ORDER)} regions, with an overview of each.',
+        f'- [Dictionary]({canon("en", "dictionary/")}): Names, titles, peoples and places in the inscriptions.',
+        f'- [Signs]({canon("en", "signs/")}): The runic signs and their Unicode characters.',
+        f'- [Literature]({canon("en", "literature/")}): Bibliography of editions and studies.',
+        f'- [Sources]({canon("en", "sources/")}): The source editions, their licences and how each record is traced back to them.',
+        f'- [About]({canon("en", "about/")}): What the site is, how it was made and how to cite it.',
         "",
         "## Regions",
         "",
@@ -2343,9 +2365,8 @@ def write_root_pages(D):
         "",
         "## Optional",
         "",
-        f"- [Source Code & Offline Releases]({GITHUB_REPO}): MIT-licensed site code and downloadable offline snapshots.",
-        f"- [Build Dataset (Zenodo)](https://doi.org/{BUNDLE_DOI}): Archived build data with DOI.",
-        f"- [Sitemap]({abs_url('sitemap.xml')}): Complete list of all pages across all four languages.",
+        f"- [Source code and offline copies]({GITHUB_REPO}): The site's code (MIT licence) and offline snapshots of the whole site to download.",
+        f"- [Sitemap]({abs_url('sitemap.xml')}): Every page in all four languages.",
         "- [Author](https://humanova.space/): Emir Erbasan (humanova).",
     ]
     (DIST / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
@@ -2821,6 +2842,11 @@ COOL_ADD = {
     "f/uppsala-avar-bone-plates/": "img/runiform/SzalontaiK_roly2013375b_ff32d9dd.jpg",
     "f/tb-19/": "img/bitig/sizes/30.gif",                    # the tortoise base
 }
+LLMS_KEY = (("TB-8", "Kül Tegin", "The memorial complex of Kül Tegin on the Orkhon, 732"),     # llms.txt: the best-known texts
+            ("TB-10", "Bilge Kagan", "The memorial complex of Bilge Kagan, 735"),
+            ("TB-12", "Tonyukuk", "The memorial complex of the counsellor Tonyukuk"),
+            ("TB-18", "Moyun Chur", "The Uyghur kagan El etmish Bilge (Shine Usu)"),
+            ("TB-170", "Irk Bitig", "The Book of Omens, a runic manuscript from Dunhuang"))
 COOL_SKIP = ("f/tb-463/", "f/tb-1/", "f/tb-427/",               # strip with printed caption, dimension diagram, graffiti panel
              "f/tb-278/", "f/tb-364/", "f/tb-365/", "f/tb-366/", "f/tb-373/", "f/tb-374/", "f/tb-73/",
              "f/tb-75/", "f/tb-625/", "f/tb-641/", "f/tb-602/", "f/tb-626/", "f/tb-473/",
