@@ -2307,6 +2307,48 @@ def write_root_pages(D):
     (DIST / "robots.txt").write_text(
         "User-agent: *\nAllow: /\nDisallow: /*/search/?\n\n"
         f"Sitemap: {abs_url('sitemap.xml')}\n", encoding="utf-8")
+    reg_lines = [
+        f'- [{REGIONS[k]["name"]["en"]}]({canon("en", region_path(k))}): '
+        f'{len(D.by_region.get(k, []))} inscriptions ({REGIONS[k]["span"]["en"]}) — {REGIONS[k]["desc"]["en"]}'
+        for k in REGION_ORDER
+    ]
+    llms = [
+        f"# {SITE_NAME}",
+        "",
+        f"> A multilingual catalogue and reading edition of Old Turkic runic inscriptions in English, Turkish, Kazakh, and Russian, bringing together {len(D.F)} inscriptions with published editions shown side by side.",
+        "",
+        "Belgü aligns runic text (mapped to Unicode Old Turkic U+10C00–10C48), transcriptions, and translations line by line across major scholarly editions (Türik Bitig / bitig.kz, Turkic Academy's Türk Bitig Yazıtları Kataloğu, Uppsala's Database of Turkic Runiform Inscriptions, VATEC, Gorno-Altai, and British Library manuscripts). It offers no readings of its own; every item links back to its source edition. Individual inscription pages live under `/<lang>/f/<slug>/`.",
+        "",
+        "## Editions",
+        "",
+        f'- [English]({canon("en", "index.html")}): Primary English edition of the catalogue.',
+        f'- [Türkçe]({canon("tr", "index.html")}): Turkish edition of the catalogue.',
+        f'- [Қазақша]({canon("kk", "index.html")}): Kazakh edition of the catalogue.',
+        f'- [Русский]({canon("ru", "index.html")}): Russian edition of the catalogue.',
+        "",
+        "## Sections",
+        "",
+        f'- [Inscriptions]({canon("en", "finds/")}): Full catalogue of all {len(D.F)} inscriptions.',
+        f'- [Map]({canon("en", "map/")}): Interactive map of finds by region and coordinates.',
+        f'- [Regions]({canon("en", "regions/")}): Overview of the {len(REGION_ORDER)} geographic regions.',
+        f'- [Dictionary]({canon("en", "dictionary/")}): Ethno-cultural dictionary of names, titles, peoples, and places.',
+        f'- [Signs]({canon("en", "signs/")}): Old Turkic runic sign table and Unicode correspondences.',
+        f'- [Literature]({canon("en", "literature/")}): Compiled bibliography of primary and secondary references.',
+        f'- [Sources]({canon("en", "sources/")}): Source editions, licences, and provenance.',
+        f'- [About]({canon("en", "about/")}): Methodology, citation format, and known gaps.',
+        "",
+        "## Regions",
+        "",
+        *reg_lines,
+        "",
+        "## Optional",
+        "",
+        f"- [Source Code & Offline Releases]({GITHUB_REPO}): MIT-licensed site code and downloadable offline snapshots.",
+        f"- [Build Dataset (Zenodo)](https://doi.org/{BUNDLE_DOI}): Archived build data with DOI.",
+        f"- [Sitemap]({abs_url('sitemap.xml')}): Complete list of all pages across all four languages.",
+        "- [Author](https://humanova.space/): Emir Erbasan (humanova).",
+    ]
+    (DIST / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
 
 
 def redirect_page(target_rel, keep_hash=False):

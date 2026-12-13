@@ -27,7 +27,7 @@ DATE = datetime.date.today().isoformat()
 NAME = f"belgu-offline-{DATE}"
 OUT = OUT_ROOT / NAME
 SKIP = ("img/bbaw/", "img/thumb/bbaw/", "img/og/")      # og: link-preview cards, only used on the web
-WEB_ONLY = ("404.html", "sitemap.xml", "robots.txt")      # only meaningful on the web server
+WEB_ONLY = ("404.html", "sitemap.xml", "robots.txt", "llms.txt")      # only meaningful on the web server
 
 # href="…" / src="…" / action="…" / meta refresh url=… / location.replace("…"
 ATTR = re.compile(r'''(\b(?:href|src|action)=")([^"]*)(")|(content="\d+;\s*url=)([^"]*)(")|(location\.replace\(")([^"]*)(")''')
